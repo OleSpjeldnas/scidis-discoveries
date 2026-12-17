@@ -1,0 +1,20 @@
+# History
+
+All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
+
+## [0.1.0] - 2026-12-17
+
+- Initial public repository scaffold.
+- Added shared Lean 4 (`v4.36.0`) and Mathlib workspace configuration.
+- Added canonical discovery templates (`templates/README.md`, `templates/paper.md`, `templates/discovery.yaml`, `templates/verification.md`).
+- Added uniform verification CLI (`tools/verify.py`), catalog generator (`tools/generate_catalog.py`), and automated tool tests (`tests/test_tools.py`).
+- Published `authenticated-ba-predictions-optimal-resilience`: deterministic authenticated Byzantine Agreement with predictions at optimal resilience $t = \lfloor (n-1)/2 \rfloor$ with no $\varepsilon$ gap, deciding in $O(\min\{f, B/n\} + 1)$ rounds (analytical proof + exact finite census).
+- Published `balla-odd-reciprocal-counterexample`: Lean 4 infinite counterexample family refuting Balla's odd-reciprocal equiangular lines conjecture (Ge–Liu Conjecture 5.1) for $k = 2^{m+1}$ ($m \ge 2$) via symplectic generalized quadrangles $W(2^{2m+1})$, with analytical $4/3$ ratio corollary.
+- Published `binary-locally-dense-code-pi2-complete`: $\Pi_2^p$-completeness of recognizing binary locally dense codes ($\alpha$-LDCP) for every constant rational $\alpha \in (1/2, 1)$ (analytical proof + exact census).
+- Published `boolean-quantum-query-lower-bound`: Lean 4 proof that for every $n \ge 10$, some total $n$-bit Boolean function requires at least $n/2 + \sqrt{n}/4$ bounded-error quantum bit queries at error $\le 1/12000$.
+- Published `c3-inverse-free-choi-tester`: Lean 4 formalization of an inverse-free, one-sided-error $O(1/\varepsilon)$ tester for the third level of the qubit Clifford hierarchy via random-Pauli Choi states.
+- Published `kautz-singleton-dd-threshold`: Lean 4 formalization of the Definite Defectives achievability threshold for explicit Kautz–Singleton group-testing designs, settling the Tran–Scarlett open question.
+- Published `mr-grid-h2-single-exponential`: Lean 4 formalization of the single-exponential field-size upper bound $q(n, n, 1, 1, 2) \le 2^{32n}$ for square maximally recoverable grid codes with two global parities.
+- Published `putinar-transversal-corner-lower-bound`: Lean 4 formalization (`workspace: local`, Lean `v4.35.0`) of an $\Omega(\varepsilon^{-1/4})$ Putinar Positivstellensatz degree lower bound for $g_1 g_2 + \varepsilon$ at transversal corners, with an analytical $\Theta(\varepsilon^{-1/4})$ corollary.
+- Published `single-head-attention-circuit-lower-bound`: Lean 4 formalization proving an $N^{\omega_{\mathbb{R}}(1, a, 1) - \varepsilon}$ gate lower bound for exact everywhere-defined $\{+, -, \times, /, \exp, \ln\}$ circuits computing single-head rectangular attention.
+- Published `switched-debruijn-lmi-necessity`: proof of asymptotic necessity of De Bruijn-graph LMIs (13) for mode-independent robust feedback stabilization (Conjecture 1 of Della Rossa et al., *Automatica* 2024), with exact rational certificate verification.

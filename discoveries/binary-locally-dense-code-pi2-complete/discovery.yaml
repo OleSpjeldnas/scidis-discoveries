@@ -1,0 +1,53 @@
+id: binary-locally-dense-code-pi2-complete
+title: "The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)"
+version: "1.0.0"
+published: 2026-12-17
+status: active
+category: research-result
+fields:
+  - coding-theory
+  - computational-complexity
+review_status: internally-reviewed
+summary: >-
+  For every fixed rational α in (1/2, 1), deciding whether a binary linear code has
+  minimum distance at least ℓ while its coset s + C reaches every read-out value u with a
+  vector of weight at most αℓ is Π₂ᵖ-complete, by a deterministic many-one reduction from
+  McLoughlin's covering-radius problem using a degree-t one-hot tensor gadget with an exact
+  coset floor. The proof is a hand proof, not machine-checked; a finite census on idealized
+  rows is sanity evidence only.
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every constant rational α in (1/2, 1), α-LDCP is Π₂ᵖ-complete under deterministic
+      polynomial-time many-one reductions (membership by a direct ∀∀∃ predicate; hardness
+      by reduction from binary covering radius using a degree-t tensor gadget with t >= 4).
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Hand-written proof in paper §4: exact coset floor (Lemma A), minimum-distance
+          bound via Reed-Muller duality, alternating forms and small-bias multisets
+          (Lemma B, Corollary B'), threshold and correctness (Lemma 7.1, Theorem 7.2),
+          parameters and membership (§4.7). Relies on McLoughlin's cited theorem.
+  - id: C1
+    kind: construction
+    statement: >-
+      A deterministic exact-arithmetic and exhaustive census confirms the Lemma B constants,
+      the choice of t(alpha) on a grid of 24 alphas, the gadget on small parameters, and the
+      end-to-end reduction on 470 small instances at each of alpha = 3/4 and alpha = 3/5.
+      Sanity evidence on idealized rows only; it does not prove T1.
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/census.py"]
+        expected:
+          stdout_lines:
+            - "== SUMMARY: ALL PASS =="
+            - "  alpha=3/4: instances=470 CRP-YES=336 agree=470 cond1_held=470"
+            - "  alpha=3/5: instances=470 CRP-YES=336 agree=470 cond1_held=470"
+            - "[PASS] alpha=3/4: alpha-LDCP answer == CRP answer on all instances :: 470/470"
+            - "[PASS] alpha=3/5: alpha-LDCP answer == CRP answer on all instances :: 470/470"
+            - "[PASS] closed form: 4(1-(1-P_2)^2) >= 2 :: 9812895/4194304 = 2.339576"
+            - "[PASS] closed form: 8 P_3 >= 2 :: 80135/32768 = 2.445526"
+            - "[PASS] every grid alpha: chosen t gives beta < alpha (gamma > 0) :: 24 alphas"

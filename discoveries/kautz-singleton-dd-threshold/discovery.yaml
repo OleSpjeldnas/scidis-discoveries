@@ -1,0 +1,51 @@
+id: kautz-singleton-dd-threshold
+title: "Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant"
+version: "1.0.0"
+published: 2026-12-17
+status: active
+category: research-result
+fields:
+  - group-testing
+  - coding-theory
+  - formal-verification
+review_status: internally-reviewed
+summary: >-
+  For fixed k ≥ 2 and d/q → ln 2, Definite Defectives on the explicit Kautz–Singleton
+  design recovers a uniform d-subset of q^k items with vanishing error at the
+  random near-constant-column achievability constant. The uniform finite-field
+  bound underlying this comparison is formalized in Lean.
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every integer k ≥ 2 and real ε > 0 there is a block-length rule m(q)
+      such that for every real δ > 0 there are Q₀ and ξ > 0 with the following
+      property. For every finite field F of size q ≥ Q₀ and natural d with
+      |d/q − ln 2| ≤ ξ, m(q) ≤ q and m(q)q ≤ ((1 − 1/k)/ln 2 + ε) d log₂(q^k).
+      For every injective evaluation map from m(q) coordinates into F, the exact
+      Definite Defectives error probability on the Kautz–Singleton design under
+      the uniform d-subset law is at most δ.
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: KautzSingletonDD
+        declaration: KautzSingletonDD.ks_dd_achievability
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+  - id: T2
+    kind: theorem
+    statement: >-
+      For every fixed integer k ≥ 2 and ε > 0, along any sequence of prime
+      powers q → ∞ with d/q → ln 2, the block-length rule from T1 yields
+      vanishing Definite Defectives error uniformly over injective evaluation
+      maps with eventually at most ((1 − 1/k)/ln 2 + ε) d log₂ N tests for
+      N = q^k. The leading sufficient coefficient equals the published random
+      near-constant-column coefficient at sparsity exponent θ = 1/k and is
+      half the previous Kautz–Singleton sufficient coefficient at k = 2.
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof

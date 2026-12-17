@@ -1,0 +1,55 @@
+id: single-head-attention-circuit-lower-bound
+title: "Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent"
+version: "1.0.0"
+published: 2026-12-17
+status: active
+category: research-result
+fields:
+  - theoretical-computer-science
+  - circuit-complexity
+  - formal-verification
+review_status: internally-reviewed
+summary: "For every fixed a in (0, 1) and eps > 0, any everywhere-defined nonuniform real straight-line circuit over {+, -, *, /, exp, ln} with arbitrary real constants computing exact single-head softmax attention X + softmax_row((XQ)(XK)^T)(XV) at width m = ceil(N^a) requires at least N^(omega_R(1, a, 1) - eps) gates for all sufficiently large N, matching the rectangular matrix multiplication upper bound. Lean 4 proves the asymptotic theorem, the finite-size half-block bilinear rank reduction, and the underlying differential-algebraic log-derivative structure theorem."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every fixed a in (0, 1) and every eps > 0, let m = ceil(N^a) (mOf a N) and let omega_R(1, a, 1) (omegaR a) be the infimum of beta for which arbitrary real N x m by m x N matrix products have size O(N^beta) arithmetic circuits over {+, -, *} with arbitrary real constants. There exists an integer N_0(a, eps) such that for all integers N >= N_0, every nonuniform real straight-line circuit C over {+, -, *, /, exp, ln} with arbitrary real constants, defined on all real inputs (X, Q, K, V) in R^(N x m) x (R^(m x m))^3 (C.DefinedEverywhere) and computing X + softmax_row((XQ)(XK)^T)(XV) exactly (AttentionComputes N (mOf a N) C), satisfies N^(omegaR a - eps) <= C.size."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: SingleHeadAttentionLB
+        declaration: SingleHeadAttentionLB.main_theorem
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T2
+    kind: theorem
+    statement: "For all integers N >= 4 and m >= 5, every nonuniform real straight-line circuit C over {+, -, *, /, exp, ln} with arbitrary real constants that is defined on all real inputs (C.DefinedEverywhere) and computes exact single-head softmax attention of height N and width m (AttentionComputes N m C) satisfies HasBilinearRank (N / 2) ((m - 1) / 2) (2 * C.size)."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: SingleHeadAttentionLB
+        declaration: SingleHeadAttentionLB.hasBilinearRank_of_attentionComputes
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T3
+    kind: theorem
+    statement: "Over a differential tower L_0 <= L_1 <= ... <= L_t of algebraically closed subfields inside the algebraic closure of the meromorphic field M_omega(d) of globally real-analytic functions on R^d, if each step k < t adjoins a generator g_k that either lies in L_k, satisfies d(g_k) = d(u_k) * g_k with u_k in L_k and g_k != 0 (exp gate, gen_k = u_k), or satisfies d(g_k) = d(w_k) / w_k with w_k in L_k \\ {0} (log gate, gen_k = g_k), then any Q in L_k lying in M_omega(d) whose coordinate partial derivatives equal a C-linear combination sum_j c_j * (d(v_j) / v_j) with v_j in L_k \\ {0} admits constants c_0 and alpha_r in C such that Q = c_0 + sum_{r < k} alpha_r * gen_r."
+    paper_anchor: "#t3"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: SingleHeadAttentionLB
+        declaration: SingleHeadAttentionLB.elementary_log_deriv_structure
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound

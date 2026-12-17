@@ -1,0 +1,65 @@
+id: mr-grid-h2-single-exponential
+title: "Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities"
+version: "1.0.0"
+published: 2026-12-17
+status: active
+category: research-result
+fields:
+  - coding-theory
+  - combinatorics
+  - formal-verification
+review_status: internally-reviewed
+summary: "Every n x n maximally recoverable grid code with one row parity, one column parity, and h = 2 global parities exists over a characteristic-2 finite field of size at most 2^{32n} for all n >= 2, improving the Gopalan et al. (2017) n^{O(n)} upper bound to single-exponential 2^{O(n)} (machine-checked in Lean 4) and matching the published 2^{Omega(n)} lower bound up to the exponent constant."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "There exists an integer C > 1 (explicitly C = 2^32, proved in MrGridH2.mr_grid_h2_explicit_bound) such that for every integer n >= 2, there exists a finite field F (specifically GaloisField 2 (gammaDim k) with k = ceil(log_2 n) - 1) satisfying |F| <= C^n and global parity-check rows g : Fin 2 -> Fin n x Fin n -> F forming a maximally recoverable MR(n, n, 1, 1, 2) grid code (MrGridH2.IsMRGridCode n 2 F g)."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: MRGridH2Square
+        declaration: mr_grid_h2_exponential_threshold
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T2
+    kind: theorem
+    statement: "Over any field F of characteristic 2, if an edge labeling gamma : Fin n x Fin n -> F satisfies MrGridH2.GoodLabeling n F gamma (nonzero label sum on every simple cycle in K_{n,n} and on every pair of edge-disjoint simple cycles sharing at most one vertex), then the two Gabidulin global parity-check rows g_0(e) = gamma(e) and g_1(e) = gamma(e)^2 yield an MR(n, n, 1, 1, 2) grid code (MrGridH2.IsMRGridCode n 2 F)."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: MRGridH2Square
+        declaration: MrGridH2.goodLabeling_implies_isMRGridCode
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: C1
+    kind: construction
+    statement: "For every integer k >= 0, the explicit deterministic 4-block recursive labeling MrGridH2.gammaLabel k : Fin (2^(k+1)) x Fin (2^(k+1)) -> GammaSpace k satisfies MrGridH2.GoodLabeling (2^(k+1)) (GammaSpace k) (gammaLabel k), with F_2-dimension MrGridH2.gammaDim k <= 16 * 2^(k+1) (extending the embedded Kane-Lovett-Rao simple-cycle-free labeling klrLabel k of dimension klrDim k <= 3 * 2^(k+1))."
+    paper_anchor: "#c1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: MRGridH2Square
+        declaration: MrGridH2.gammaLabel_good
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T3
+    kind: theorem
+    statement: "Combining the Lean-formalized upper bound q(n, n, 1, 1, 2) <= 2^{32n} (T1) with the published 2^{Omega(n)} lower bound (via reduction from h = 2 to the h = 1 bound of Kane-Lovett-Rao, FOCS 2017, as recorded in Brakensiek-Dhar-Gopi, 2025/2026) establishes q(n, n, 1, 1, 2) = 2^{Theta(n)} up to the constant in the exponent, settling the exponential vs. super-exponential threshold for square grids with h = 2. Furthermore, the underlying F_2-vector labeling gammaLabel restricted to Fin n x Fin n uses gammaDim(ceil(log_2 n) - 1) <= 32n bits and is deterministically computable in poly(n) time (analytical complexity claim; the Lean formalization embeds GammaSpace k into GaloisField 2 (gammaDim k) noncomputably)."
+    paper_anchor: "#t3"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/check_bounds.py"]
+        expected:
+          stdout_exact: "ALL CHECKS PASSED: dim_bounds_n_2_to_4096=OK good_labeling_n_2_to_4=OK"

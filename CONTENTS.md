@@ -1,0 +1,82 @@
+# Contents
+
+Catalog of published Exoweight discoveries. Generated deterministically by `python3 tools/generate_catalog.py`.
+
+## Summary
+
+- **Discoveries:** 10
+- **Total claims:** 31
+- **By category:** `research-result`: 10
+- **By status:** `active`: 10
+
+## By Field
+
+| Field | Discovery | Category | Published | Status | Claims |
+| :--- | :--- | :--- | :--- | :--- | ---: |
+| `byzantine-agreement` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `circuit-complexity` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `coding-theory` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `coding-theory` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `coding-theory` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `research-result` | 2026-12-17 | `active` | 4 |
+| `combinatorics` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `combinatorics` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `research-result` | 2026-12-17 | `active` | 4 |
+| `computational-complexity` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `control-theory` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `distributed-computing` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `formal-verification` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `formal-verification` | [A square-root quantum query lower bound above n/2 for total Boolean functions](discoveries/boolean-quantum-query-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 1 |
+| `formal-verification` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `research-result` | 2026-12-17 | `active` | 9 |
+| `formal-verification` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `formal-verification` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `research-result` | 2026-12-17 | `active` | 4 |
+| `formal-verification` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `formal-verification` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `group-testing` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `linear-matrix-inequalities` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `optimization` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `polynomial-optimization` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `property-testing` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `research-result` | 2026-12-17 | `active` | 9 |
+| `quantum-information` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `research-result` | 2026-12-17 | `active` | 9 |
+| `quantum-query-complexity` | [A square-root quantum query lower bound above n/2 for total Boolean functions](discoveries/boolean-quantum-query-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 1 |
+| `spectral-graph-theory` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `sum-of-squares` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `switched-systems` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `theoretical-computer-science` | [A square-root quantum query lower bound above n/2 for total Boolean functions](discoveries/boolean-quantum-query-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 1 |
+| `theoretical-computer-science` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+
+## By Evidence Method
+
+| Evidence Method | Discovery | Claims Using Method | Published |
+| :--- | :--- | :--- | :--- |
+| `lean-formalized` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `T1`, `C1` | 2026-12-17 |
+| `lean-formalized` | [A square-root quantum query lower bound above n/2 for total Boolean functions](discoveries/boolean-quantum-query-lower-bound/README.md) | `T1` | 2026-12-17 |
+| `lean-formalized` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `T1`, `T2`, `T3`, `T4`, `T5`, `T6`, `T7` | 2026-12-17 |
+| `lean-formalized` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `T1` | 2026-12-17 |
+| `lean-formalized` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `T1`, `T2`, `C1` | 2026-12-17 |
+| `lean-formalized` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `T1` | 2026-12-17 |
+| `lean-formalized` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `T1`, `T2`, `T3` | 2026-12-17 |
+| `analytical-proof` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `T1` | 2026-12-17 |
+| `analytical-proof` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `T2` | 2026-12-17 |
+| `analytical-proof` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `T1` | 2026-12-17 |
+| `analytical-proof` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `A1`, `N1` | 2026-12-17 |
+| `analytical-proof` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `T2` | 2026-12-17 |
+| `analytical-proof` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `T3` | 2026-12-17 |
+| `analytical-proof` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `T2` | 2026-12-17 |
+| `analytical-proof` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `T1`, `T2` | 2026-12-17 |
+| `exact-computation` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `C1` | 2026-12-17 |
+| `exact-computation` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `C1` | 2026-12-17 |
+| `exact-computation` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `C1` | 2026-12-17 |
+
+## By Publication Date
+
+| Published | Discovery | Fields | Evidence Methods | Version |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-17 | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `control-theory`, `switched-systems`, `linear-matrix-inequalities` | `analytical-proof`, `exact-computation` | `1.0.0` |
+| 2026-12-17 | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `theoretical-computer-science`, `circuit-complexity`, `formal-verification` | `lean-formalized` | `1.0.0` |
+| 2026-12-17 | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `optimization`, `polynomial-optimization`, `sum-of-squares`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
+| 2026-12-17 | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `coding-theory`, `combinatorics`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
+| 2026-12-17 | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `group-testing`, `coding-theory`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
+| 2026-12-17 | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `quantum-information`, `property-testing`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
+| 2026-12-17 | [A square-root quantum query lower bound above n/2 for total Boolean functions](discoveries/boolean-quantum-query-lower-bound/README.md) | `quantum-query-complexity`, `theoretical-computer-science`, `formal-verification` | `lean-formalized` | `1.0.0` |
+| 2026-12-17 | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `coding-theory`, `computational-complexity` | `analytical-proof`, `exact-computation` | `1.0.0` |
+| 2026-12-17 | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `combinatorics`, `spectral-graph-theory`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
+| 2026-12-17 | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `distributed-computing`, `byzantine-agreement` | `analytical-proof`, `exact-computation` | `1.0.0` |

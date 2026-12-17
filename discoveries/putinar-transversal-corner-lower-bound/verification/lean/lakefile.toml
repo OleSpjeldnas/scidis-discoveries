@@ -1,0 +1,15 @@
+name = "PutinarCornerLB"
+version = "0.1.0"
+defaultTargets = ["PutinarCornerLB"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "OptimalConvergenceRates"
+git = "https://github.com/Lucas-Slot/OptimalConvergenceRates"
+rev = "f1bdf2466c1816f1036275d10931b73e04b359bb"
+
+[[lean_lib]]
+name = "PutinarCornerLB"

@@ -1,0 +1,53 @@
+id: putinar-transversal-corner-lower-bound
+title: "Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners"
+version: "1.0.0"
+published: 2026-12-17
+status: active
+category: research-result
+fields:
+  - optimization
+  - polynomial-optimization
+  - sum-of-squares
+  - formal-verification
+review_status: internally-reviewed
+summary: >-
+  If two polynomial constraints g₁, g₂ meet transversally at a point z where all
+  other constraints are positive, then any Putinar certificate of g₁g₂ + ε needs
+  degree at least c·ε^{-1/4} for all small ε > 0. This is the lower half of
+  Conjecture 2 of Baldi and Kočvara. The statement is formalized in Lean without
+  an Archimedean hypothesis. Combined with a published upper bound, it gives a
+  Θ(ε^{-1/4}) rate for Archimedean quadratic modules.
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      Let g = (g₁, …, g_{m+2}) be real polynomials in n variables and let z be a
+      transversal corner: g₁(z) = g₂(z) = 0, the gradients ∇g₁(z) and ∇g₂(z) are
+      linearly independent, and gⱼ(z) > 0 for every j ≥ 3. Then there are
+      constants c > 0 and ε₀ > 0, depending on g and z, such that for every
+      ε ∈ (0, ε₀) and every d, if g₁g₂ + ε lies in the degree-d truncated
+      quadratic module Q_d(g), then d ≥ c·ε^{-1/4}. No Archimedean hypothesis is
+      assumed.
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: PutinarCornerLB
+        declaration: PutinarCornerLB.localBranchA_holds
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+  - id: T2
+    kind: theorem
+    statement: >-
+      Let g be as in T1 with n ≥ 2 and suppose the quadratic module Q(g) is
+      Archimedean. Then the minimal Putinar degree of g₁g₂ + ε is Θ(ε^{-1/4}) as
+      ε → 0⁺. The lower bound is T1. The upper bound follows from the published
+      O(ε^{-1/4}) bound of Blomenhofer et al. for the quarter-disk by
+      substituting g₁, g₂ for the coordinates and using a fixed Archimedean
+      certificate for the radius constraint.
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof

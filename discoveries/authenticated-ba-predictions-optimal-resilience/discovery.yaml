@@ -1,0 +1,55 @@
+id: authenticated-ba-predictions-optimal-resilience
+title: "Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋"
+version: "1.0.0"
+published: 2026-12-17
+status: active
+category: research-result
+fields:
+  - distributed-computing
+  - byzantine-agreement
+review_status: internally-reviewed
+summary: >-
+  In the deterministic authenticated synchronous model with classification predictions, an
+  explicit phase-king protocol tolerates the optimal t = ⌊(n−1)/2⌋ Byzantine processes and
+  decides within 10752·(min{f, B/n}+1) rounds using O(n⁵κ) honest bits, for every n ≥ 3,
+  f ≤ t and B ≤ n². This removes the ε slack (t < (1/2 − ε)n) left open in earlier work. The
+  proof is a hand proof, not machine-checked; an exact finite census checks the arithmetic
+  and combinatorial lemmas on bounded domains and does not prove the theorem. Static adversary
+  and binary inputs only; communication efficiency at optimal resilience is open.
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every n ≥ 3 and t = ⌊(n−1)/2⌋, the deterministic authenticated synchronous protocol
+      Π_n satisfies Agreement, Strong Unanimity and Termination against any static Byzantine
+      adversary corrupting f ≤ t processes, for every prediction assignment (B ≤ n² wrong
+      prediction bits held by honest processes) and every binary input assignment. Every
+      honest process decides by round 10752·(min{f, B/n}+1), halts at most 7 rounds later, and
+      honest processes send O(n⁵κ) bits in total.
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Hand-written proof in paper §4: prediction-independent safety shell (Lemmas 2–4,
+          valid for any king assignment), counting and local-classification lemmas (Lemmas 1,
+          5), window counting and existence of a good window (Lemmas 6, 7), two-candidate
+          king selection (Lemma 8), round bound (Lemma 9) and bit count. Not machine-checked.
+          Two blind automated re-derivations by independent model families found no blocking
+          defect; they are internal checks, not external review.
+  - id: C1
+    kind: construction
+    statement: >-
+      An exact-integer finite census (26,999,098 cases) confirms Lemma 2 by exhaustive
+      adversary enumeration in an abstract message model (n ∈ {3, 4}), Lemma 3 over all
+      interface-allowed output profiles, Lemma 6 for all labelings with n ≤ 9, the inequalities
+      behind Lemmas 7 and 9 (n ≤ 5000), the explicit round bound 10752·(min{f, B/n}+1) (all n ≤ 80
+      exhaustively; n ≤ 3000 at every breakpoint), and 48 proposal-layer sanity simulations at
+      n ∈ {65, 129}. Sanity and arithmetic evidence on bounded domains; it does not prove T1.
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/census.py"]
+        expected:
+          stdout_lines:
+            - 'CHECKS {"ADM": true, "END": true, "FALL": true, "GC3": true, "GC_n3_f0": true, "GC_n3_f1": true, "GC_n4_f0": true, "GC_n4_f1": true, "SIM": true, "WIN": true}'
+          stdout_regex: '"cases_checked": 26999098, .*"endpoint_holds": true\}'

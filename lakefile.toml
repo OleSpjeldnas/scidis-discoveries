@@ -1,0 +1,38 @@
+name = "exoweight_discoveries"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+# Discoveries that use the shared Lean workspace (`workspace: root` in
+# discovery.yaml) register their Lean library target below, for example:
+#
+# [[lean_lib]]
+# name = "MyDiscovery"
+# srcDir = "discoveries/<slug>/verification/lean"
+
+[[lean_lib]]
+name = "BallaOddReciprocal"
+srcDir = "discoveries/balla-odd-reciprocal-counterexample/verification/lean"
+
+[[lean_lib]]
+name = "KautzSingletonDD"
+srcDir = "discoveries/kautz-singleton-dd-threshold/verification/lean"
+
+[[lean_lib]]
+name = "MRGridH2Square"
+srcDir = "discoveries/mr-grid-h2-single-exponential/verification/lean"
+
+[[lean_lib]]
+name = "C3ChoiTester"
+srcDir = "discoveries/c3-inverse-free-choi-tester/verification/lean"
+
+[[lean_lib]]
+name = "SingleHeadAttentionLB"
+srcDir = "discoveries/single-head-attention-circuit-lower-bound/verification/lean"
+
+[[lean_lib]]
+name = "BooleanQuantumQueryLB"
+srcDir = "discoveries/boolean-quantum-query-lower-bound/verification/lean"

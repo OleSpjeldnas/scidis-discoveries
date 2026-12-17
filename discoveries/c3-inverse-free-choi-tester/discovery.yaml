@@ -1,0 +1,136 @@
+id: c3-inverse-free-choi-tester
+title: "Forward-only testing for the third qubit Clifford-hierarchy level"
+version: "1.0.0"
+published: 2026-12-17
+status: active
+category: research-result
+fields:
+  - quantum-information
+  - property-testing
+  - formal-verification
+review_status: internally-reviewed
+summary: "A random-Pauli Choi-state tester distinguishes third-level qubit Clifford-hierarchy unitaries from far instances using a dimension-independent number of forward queries. Lean checks the algebraic and moment bounds with explicit hypotheses, and the manuscript derives the circuit and connects the hypotheses to the cited results."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every natural n, every regular affine action a ↦ f_a of the
+      additive group of F₂ⁿ on itself, and every Boolean function g, if
+      g(y) + g(f_a(y)) has degree at most one in y for every a, then g
+      has degree at most two.
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: C3ChoiTester
+        declaration: C3.sublemma_4b
+        allowed_axioms: [propext, Classical.choice, Quot.sound]
+  - id: T2
+    kind: theorem
+    statement: >-
+      For every natural n, every such action, and Boolean functions p, s, γ
+      on F₂ⁿ, suppose p(y) + p(f_a(y)) = γ(a) for all a, y and
+      s(y) + s(f_a(y)) + γ(a)p(y) has degree at most one in y for every a.
+      Then p has degree at most one.
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: C3ChoiTester
+        declaration: C3.sublemma_4a
+        allowed_axioms: [propext, Classical.choice, Quot.sound]
+  - id: T3
+    kind: theorem
+    statement: >-
+      For every natural n, phase function d on F₂ⁿ with |d(y)| = 1,
+      and permutation π of F₂ⁿ, if D P_π belongs to the third qubit
+      Clifford-hierarchy level for D = diag(d), then D² belongs to
+      the diagonal class D₂ defined in the paper.
+    paper_anchor: "#t3"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: C3ChoiTester
+        declaration: C3.monomial_c3_diagonal_square_in_d2
+        allowed_axioms: [propext, Classical.choice, Quot.sound]
+  - id: T4
+    kind: theorem
+    statement: >-
+      For every natural n and every n-qubit Clifford C, CCᵀ is Pauli
+      up to unit phase.
+    paper_anchor: "#t4"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: C3ChoiTester
+        declaration: C3.clifford_mul_transpose_pauli
+        allowed_axioms: [propext, Classical.choice, Quot.sound]
+  - id: T5
+    kind: theorem
+    statement: >-
+      For every natural n, assume BeigiShorThm11 n. If U belongs to
+      the third qubit Clifford-hierarchy level, then UUᵀ and UP_xUᵀ
+      for every Pauli label x are Clifford.
+    paper_anchor: "#t5"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: C3ChoiTester
+        declaration: C3.c3_mul_transpose_in_c2
+        allowed_axioms: [propext, Classical.choice, Quot.sound]
+  - id: T6
+    kind: theorem
+    statement: >-
+      For n ≥ 1 and real L and 0 < ε ≤ 1/2, assume BeigiShorThm11 n,
+      GNWStabilityHyp n, and BaoP4InverseHyp n L. The defined query count
+      is 12⌈256L ln(3)/ε⌉. For every U in the third qubit Clifford-hierarchy
+      level, the fourth-moment proxy P₄ is 1 and at least 2/3. For every
+      unitary U at distance at least ε from each member of that level,
+      1 − P₄ is at least 2/3.
+    paper_anchor: "#t6"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: C3ChoiTester
+        declaration: C3.inverse_free_c3_tester_completeness_soundness
+        allowed_axioms: [propext, Classical.choice, Quot.sound]
+  - id: T7
+    kind: theorem
+    statement: >-
+      For n ≥ 1 and real L and 0 < ε ≤ 1/2 under the three hypotheses
+      in T6, fix a unitary U. If U belongs to the third qubit
+      Clifford-hierarchy level, the amplified sixth-moment expression
+      P₆ is 1 and at least 2/3. The single-trial expressions obey
+      0 ≤ p₆ ≤ p₄. If U is at distance at least ε from each member
+      of that level, P₆ is at most 1/3. The defined query count is
+      12 times the defined trial count.
+    paper_anchor: "#t7"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: C3ChoiTester
+        declaration: C3.six_copy_circuit_completeness_soundness
+        allowed_axioms: [propext, Classical.choice, Quot.sound]
+  - id: A1
+    kind: algorithm
+    statement: >-
+      For every n ≥ 1 and 0 < ε ≤ 1/2, the random-Pauli Choi tester
+      uses 12⌈256L ln(3)/ε⌉ forward calls to U with no inverse,
+      complex-conjugate, or controlled calls, where L > 1 is a universal
+      constant from Bao et al. It accepts every member of the third
+      qubit Clifford-hierarchy level with probability one and rejects
+      every unitary at distance at least ε from each member with
+      probability at least 2/3.
+    paper_anchor: "#a1"
+    evidence:
+      - method: analytical-proof
+  - id: N1
+    kind: negative
+    statement: >-
+      On one qubit, replacing the random Pauli by the identity in every
+      trial makes the test accept a unitary at positive distance from the
+      third Clifford-hierarchy level with probability one.
+    paper_anchor: "#n1"
+    evidence:
+      - method: analytical-proof

@@ -1,0 +1,35 @@
+id: boolean-quantum-query-lower-bound
+title: "A square-root quantum query lower bound above n/2 for total Boolean functions"
+version: "1.0.0"
+published: 2026-12-17
+status: active
+category: research-result
+fields:
+  - quantum-query-complexity
+  - theoretical-computer-science
+  - formal-verification
+review_status: internally-reviewed
+summary: >-
+  For every integer n ≥ 10, some total n-bit Boolean function requires at least
+  n/2 + √n/4 quantum bit queries at worst-case error at most 1/12000.
+  The lower bound is formalized in Lean 4.
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every natural number n ≥ 10, there exists a total Boolean function f
+      on n bits such that every natural query count T sufficient to compute f
+      in the finite-workspace bit-oracle model with worst-case error at most
+      1/12000 satisfies T ≥ n/2 + √n/4. Its minimum query count Q_{1/12000}(f)
+      also satisfies Q_{1/12000}(f) ≥ n/2 + √n/4. Both inequalities are over the reals.
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: BooleanQuantumQueryLB
+        declaration: BooleanQuantumQueryLB.main
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound

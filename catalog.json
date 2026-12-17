@@ -1,0 +1,512 @@
+{
+  "count": 10,
+  "discoveries": [
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every n \u2265 3 and t = \u230a(n\u22121)/2\u230b, the deterministic authenticated synchronous protocol \u03a0_n satisfies Agreement, Strong Unanimity and Termination against any static Byzantine adversary corrupting f \u2264 t processes, for every prediction assignment (B \u2264 n\u00b2 wrong prediction bits held by honest processes) and every binary input assignment. Every honest process decides by round 10752\u00b7(min{f, B/n}+1), halts at most 7 rounds later, and honest processes send O(n\u2075\u03ba) bits in total."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "An exact-integer finite census (26,999,098 cases) confirms Lemma 2 by exhaustive adversary enumeration in an abstract message model (n \u2208 {3, 4}), Lemma 3 over all interface-allowed output profiles, Lemma 6 for all labelings with n \u2264 9, the inequalities behind Lemmas 7 and 9 (n \u2264 5000), the explicit round bound 10752\u00b7(min{f, B/n}+1) (all n \u2264 80 exhaustively; n \u2264 3000 at every breakpoint), and 48 proposal-layer sanity simulations at n \u2208 {65, 129}. Sanity and arithmetic evidence on bounded domains; it does not prove T1."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "distributed-computing",
+        "byzantine-agreement"
+      ],
+      "id": "authenticated-ba-predictions-optimal-resilience",
+      "path": "discoveries/authenticated-ba-predictions-optimal-resilience",
+      "published": "2026-12-17",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "In the deterministic authenticated synchronous model with classification predictions, an explicit phase-king protocol tolerates the optimal t = \u230a(n\u22121)/2\u230b Byzantine processes and decides within 10752\u00b7(min{f, B/n}+1) rounds using O(n\u2075\u03ba) honest bits, for every n \u2265 3, f \u2264 t and B \u2264 n\u00b2. This removes the \u03b5 slack (t < (1/2 \u2212 \u03b5)n) left open in earlier work. The proof is a hand proof, not machine-checked; an exact finite census checks the arithmetic and combinatorial lemmas on bounded domains and does not prove the theorem. Static adversary and binary inputs only; communication efficiency at optimal resilience is open.",
+      "title": "Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = \u230a(n\u22121)/2\u230b",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 3,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every integer m >= 2, setting k = 2^(m+1), we have k >= 3 and there exist integers d >= 1 and n such that R^d contains n unit vectors with pairwise inner products +/- 1/(2k+1) (Balla.HasEquiangularLines d (1 / (2 * k + 1)) n) and max(binom(4k^2 + 4k, 2), floor((k+1)(d-1)/k)) < n."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "For any finite field F of order q and natural number k satisfying k^2 = 2q and 2 | q(q+1)^2, the bipartite point-line incidence graph of the symplectic generalized quadrangle W(F) yields n = 2(q+1)(q^2+1) equiangular unit vectors in R^d of dimension d = n - q(q+1)^2/2 with common inner product absolute value 1/(2k+1) (representing n distinct lines whenever k >= 1)."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Hand-derived consequences of the closed-form parameters q = 2^(2m+1), k = 2^(m+1), n = 2(q+1)(q^2+1), and d = n - q(q+1)^2/2 (not formalized in Lean): (i) k = 2^(m+1) is strictly increasing across m >= 2, giving infinitely many distinct odd reciprocals 1/(2k+1); (ii) as m -> infinity, n/d -> 4/3 while (k+1)/k -> 1 and binom(4k^2+4k, 2)/d -> 0, so the ratio of n to max(binom(4k^2+4k, 2), floor((k+1)(d-1)/k)) tends to 4/3 and the additive gap n - floor((k+1)(d-1)/k) grows linearly in d (~ d/3); (iii) by isometric embedding R^d -> R^(d'), the same n lines refute the conjectured bound in every dimension d' >= d with floor((k+1)(d'-1)/k) < n (for m=2, k=8: 50,226 <= d' <= 60,134)."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "combinatorics",
+        "spectral-graph-theory",
+        "formal-verification"
+      ],
+      "id": "balla-odd-reciprocal-counterexample",
+      "path": "discoveries/balla-odd-reciprocal-counterexample",
+      "published": "2026-12-17",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every m >= 2, the bipartite incidence graph of the symplectic generalized quadrangle W(2^{2m+1}) yields n = 2(q+1)(q^2+1) equiangular lines at angle arccos(1/(2k+1)) (k = 2^{m+1} >= 8) in dimension d = n - q(q+1)^2/2, refuting Balla's odd-reciprocal conjecture (Ge-Liu Conjecture 5.1) for infinitely many k. Lean 4 proves the strict violation for every m >= 2; the 4/3 asymptotic ratio to the conjectured maximum and embedding intervals follow separately from the closed-form counts.",
+      "title": "Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every constant rational \u03b1 in (1/2, 1), \u03b1-LDCP is \u03a0\u2082\u1d56-complete under deterministic polynomial-time many-one reductions (membership by a direct \u2200\u2200\u2203 predicate; hardness by reduction from binary covering radius using a degree-t tensor gadget with t >= 4)."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "A deterministic exact-arithmetic and exhaustive census confirms the Lemma B constants, the choice of t(alpha) on a grid of 24 alphas, the gadget on small parameters, and the end-to-end reduction on 470 small instances at each of alpha = 3/4 and alpha = 3/5. Sanity evidence on idealized rows only; it does not prove T1."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "coding-theory",
+        "computational-complexity"
+      ],
+      "id": "binary-locally-dense-code-pi2-complete",
+      "path": "discoveries/binary-locally-dense-code-pi2-complete",
+      "published": "2026-12-17",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every fixed rational \u03b1 in (1/2, 1), deciding whether a binary linear code has minimum distance at least \u2113 while its coset s + C reaches every read-out value u with a vector of weight at most \u03b1\u2113 is \u03a0\u2082\u1d56-complete, by a deterministic many-one reduction from McLoughlin's covering-radius problem using a degree-t one-hot tensor gadget with an exact coset floor. The proof is a hand proof, not machine-checked; a finite census on idealized rows is sanity evidence only.",
+      "title": "The binary locally dense code recognition problem (\u03b1-LDCP) is \u03a0\u2082\u1d56-complete for every rational \u03b1 in (1/2, 1)",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every natural number n \u2265 10, there exists a total Boolean function f on n bits such that every natural query count T sufficient to compute f in the finite-workspace bit-oracle model with worst-case error at most 1/12000 satisfies T \u2265 n/2 + \u221an/4. Its minimum query count Q_{1/12000}(f) also satisfies Q_{1/12000}(f) \u2265 n/2 + \u221an/4. Both inequalities are over the reals."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "quantum-query-complexity",
+        "theoretical-computer-science",
+        "formal-verification"
+      ],
+      "id": "boolean-quantum-query-lower-bound",
+      "path": "discoveries/boolean-quantum-query-lower-bound",
+      "published": "2026-12-17",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every integer n \u2265 10, some total n-bit Boolean function requires at least n/2 + \u221an/4 quantum bit queries at worst-case error at most 1/12000. The lower bound is formalized in Lean 4.",
+      "title": "A square-root quantum query lower bound above n/2 for total Boolean functions",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 9,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every natural n, every regular affine action a \u21a6 f_a of the additive group of F\u2082\u207f on itself, and every Boolean function g, if g(y) + g(f_a(y)) has degree at most one in y for every a, then g has degree at most two."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For every natural n, every such action, and Boolean functions p, s, \u03b3 on F\u2082\u207f, suppose p(y) + p(f_a(y)) = \u03b3(a) for all a, y and s(y) + s(f_a(y)) + \u03b3(a)p(y) has degree at most one in y for every a. Then p has degree at most one."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "For every natural n, phase function d on F\u2082\u207f with |d(y)| = 1, and permutation \u03c0 of F\u2082\u207f, if D P_\u03c0 belongs to the third qubit Clifford-hierarchy level for D = diag(d), then D\u00b2 belongs to the diagonal class D\u2082 defined in the paper."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "For every natural n and every n-qubit Clifford C, CC\u1d40 is Pauli up to unit phase."
+        },
+        {
+          "id": "T5",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t5",
+          "statement": "For every natural n, assume BeigiShorThm11 n. If U belongs to the third qubit Clifford-hierarchy level, then UU\u1d40 and UP_xU\u1d40 for every Pauli label x are Clifford."
+        },
+        {
+          "id": "T6",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t6",
+          "statement": "For n \u2265 1 and real L and 0 < \u03b5 \u2264 1/2, assume BeigiShorThm11 n, GNWStabilityHyp n, and BaoP4InverseHyp n L. The defined query count is 12\u2308256L ln(3)/\u03b5\u2309. For every U in the third qubit Clifford-hierarchy level, the fourth-moment proxy P\u2084 is 1 and at least 2/3. For every unitary U at distance at least \u03b5 from each member of that level, 1 \u2212 P\u2084 is at least 2/3."
+        },
+        {
+          "id": "T7",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t7",
+          "statement": "For n \u2265 1 and real L and 0 < \u03b5 \u2264 1/2 under the three hypotheses in T6, fix a unitary U. If U belongs to the third qubit Clifford-hierarchy level, the amplified sixth-moment expression P\u2086 is 1 and at least 2/3. The single-trial expressions obey 0 \u2264 p\u2086 \u2264 p\u2084. If U is at distance at least \u03b5 from each member of that level, P\u2086 is at most 1/3. The defined query count is 12 times the defined trial count."
+        },
+        {
+          "id": "A1",
+          "kind": "algorithm",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#a1",
+          "statement": "For every n \u2265 1 and 0 < \u03b5 \u2264 1/2, the random-Pauli Choi tester uses 12\u2308256L ln(3)/\u03b5\u2309 forward calls to U with no inverse, complex-conjugate, or controlled calls, where L > 1 is a universal constant from Bao et al. It accepts every member of the third qubit Clifford-hierarchy level with probability one and rejects every unitary at distance at least \u03b5 from each member with probability at least 2/3."
+        },
+        {
+          "id": "N1",
+          "kind": "negative",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#n1",
+          "statement": "On one qubit, replacing the random Pauli by the identity in every trial makes the test accept a unitary at positive distance from the third Clifford-hierarchy level with probability one."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "quantum-information",
+        "property-testing",
+        "formal-verification"
+      ],
+      "id": "c3-inverse-free-choi-tester",
+      "path": "discoveries/c3-inverse-free-choi-tester",
+      "published": "2026-12-17",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "A random-Pauli Choi-state tester distinguishes third-level qubit Clifford-hierarchy unitaries from far instances using a dimension-independent number of forward queries. Lean checks the algebraic and moment bounds with explicit hypotheses, and the manuscript derives the circuit and connects the hypotheses to the cited results.",
+      "title": "Forward-only testing for the third qubit Clifford-hierarchy level",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every integer k \u2265 2 and real \u03b5 > 0 there is a block-length rule m(q) such that for every real \u03b4 > 0 there are Q\u2080 and \u03be > 0 with the following property. For every finite field F of size q \u2265 Q\u2080 and natural d with |d/q \u2212 ln 2| \u2264 \u03be, m(q) \u2264 q and m(q)q \u2264 ((1 \u2212 1/k)/ln 2 + \u03b5) d log\u2082(q^k). For every injective evaluation map from m(q) coordinates into F, the exact Definite Defectives error probability on the Kautz\u2013Singleton design under the uniform d-subset law is at most \u03b4."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For every fixed integer k \u2265 2 and \u03b5 > 0, along any sequence of prime powers q \u2192 \u221e with d/q \u2192 ln 2, the block-length rule from T1 yields vanishing Definite Defectives error uniformly over injective evaluation maps with eventually at most ((1 \u2212 1/k)/ln 2 + \u03b5) d log\u2082 N tests for N = q^k. The leading sufficient coefficient equals the published random near-constant-column coefficient at sparsity exponent \u03b8 = 1/k and is half the previous Kautz\u2013Singleton sufficient coefficient at k = 2."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "group-testing",
+        "coding-theory",
+        "formal-verification"
+      ],
+      "id": "kautz-singleton-dd-threshold",
+      "path": "discoveries/kautz-singleton-dd-threshold",
+      "published": "2026-12-17",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For fixed k \u2265 2 and d/q \u2192 ln 2, Definite Defectives on the explicit Kautz\u2013Singleton design recovers a uniform d-subset of q^k items with vanishing error at the random near-constant-column achievability constant. The uniform finite-field bound underlying this comparison is formalized in Lean.",
+      "title": "Definite Defectives on Kautz\u2013Singleton Matches the Random-Design Achievability Constant",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 4,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "There exists an integer C > 1 (explicitly C = 2^32, proved in MrGridH2.mr_grid_h2_explicit_bound) such that for every integer n >= 2, there exists a finite field F (specifically GaloisField 2 (gammaDim k) with k = ceil(log_2 n) - 1) satisfying |F| <= C^n and global parity-check rows g : Fin 2 -> Fin n x Fin n -> F forming a maximally recoverable MR(n, n, 1, 1, 2) grid code (MrGridH2.IsMRGridCode n 2 F g)."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Over any field F of characteristic 2, if an edge labeling gamma : Fin n x Fin n -> F satisfies MrGridH2.GoodLabeling n F gamma (nonzero label sum on every simple cycle in K_{n,n} and on every pair of edge-disjoint simple cycles sharing at most one vertex), then the two Gabidulin global parity-check rows g_0(e) = gamma(e) and g_1(e) = gamma(e)^2 yield an MR(n, n, 1, 1, 2) grid code (MrGridH2.IsMRGridCode n 2 F)."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "For every integer k >= 0, the explicit deterministic 4-block recursive labeling MrGridH2.gammaLabel k : Fin (2^(k+1)) x Fin (2^(k+1)) -> GammaSpace k satisfies MrGridH2.GoodLabeling (2^(k+1)) (GammaSpace k) (gammaLabel k), with F_2-dimension MrGridH2.gammaDim k <= 16 * 2^(k+1) (extending the embedded Kane-Lovett-Rao simple-cycle-free labeling klrLabel k of dimension klrDim k <= 3 * 2^(k+1))."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "Combining the Lean-formalized upper bound q(n, n, 1, 1, 2) <= 2^{32n} (T1) with the published 2^{Omega(n)} lower bound (via reduction from h = 2 to the h = 1 bound of Kane-Lovett-Rao, FOCS 2017, as recorded in Brakensiek-Dhar-Gopi, 2025/2026) establishes q(n, n, 1, 1, 2) = 2^{Theta(n)} up to the constant in the exponent, settling the exponential vs. super-exponential threshold for square grids with h = 2. Furthermore, the underlying F_2-vector labeling gammaLabel restricted to Fin n x Fin n uses gammaDim(ceil(log_2 n) - 1) <= 32n bits and is deterministically computable in poly(n) time (analytical complexity claim; the Lean formalization embeds GammaSpace k into GaloisField 2 (gammaDim k) noncomputably)."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "coding-theory",
+        "combinatorics",
+        "formal-verification"
+      ],
+      "id": "mr-grid-h2-single-exponential",
+      "path": "discoveries/mr-grid-h2-single-exponential",
+      "published": "2026-12-17",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Every n x n maximally recoverable grid code with one row parity, one column parity, and h = 2 global parities exists over a characteristic-2 finite field of size at most 2^{32n} for all n >= 2, improving the Gopalan et al. (2017) n^{O(n)} upper bound to single-exponential 2^{O(n)} (machine-checked in Lean 4) and matching the published 2^{Omega(n)} lower bound up to the exponent constant.",
+      "title": "Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "Let g = (g\u2081, \u2026, g_{m+2}) be real polynomials in n variables and let z be a transversal corner: g\u2081(z) = g\u2082(z) = 0, the gradients \u2207g\u2081(z) and \u2207g\u2082(z) are linearly independent, and g\u2c7c(z) > 0 for every j \u2265 3. Then there are constants c > 0 and \u03b5\u2080 > 0, depending on g and z, such that for every \u03b5 \u2208 (0, \u03b5\u2080) and every d, if g\u2081g\u2082 + \u03b5 lies in the degree-d truncated quadratic module Q_d(g), then d \u2265 c\u00b7\u03b5^{-1/4}. No Archimedean hypothesis is assumed."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Let g be as in T1 with n \u2265 2 and suppose the quadratic module Q(g) is Archimedean. Then the minimal Putinar degree of g\u2081g\u2082 + \u03b5 is \u0398(\u03b5^{-1/4}) as \u03b5 \u2192 0\u207a. The lower bound is T1. The upper bound follows from the published O(\u03b5^{-1/4}) bound of Blomenhofer et al. for the quarter-disk by substituting g\u2081, g\u2082 for the coordinates and using a fixed Archimedean certificate for the radius constraint."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "optimization",
+        "polynomial-optimization",
+        "sum-of-squares",
+        "formal-verification"
+      ],
+      "id": "putinar-transversal-corner-lower-bound",
+      "path": "discoveries/putinar-transversal-corner-lower-bound",
+      "published": "2026-12-17",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "If two polynomial constraints g\u2081, g\u2082 meet transversally at a point z where all other constraints are positive, then any Putinar certificate of g\u2081g\u2082 + \u03b5 needs degree at least c\u00b7\u03b5^{-1/4} for all small \u03b5 > 0. This is the lower half of Conjecture 2 of Baldi and Ko\u010dvara. The statement is formalized in Lean without an Archimedean hypothesis. Combined with a published upper bound, it gives a \u0398(\u03b5^{-1/4}) rate for Archimedean quadratic modules.",
+      "title": "Putinar Degree Lower Bound \u03a9(\u03b5^{-1/4}) for g\u2081g\u2082 + \u03b5 at Transversal Corners",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 3,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every fixed a in (0, 1) and every eps > 0, let m = ceil(N^a) (mOf a N) and let omega_R(1, a, 1) (omegaR a) be the infimum of beta for which arbitrary real N x m by m x N matrix products have size O(N^beta) arithmetic circuits over {+, -, *} with arbitrary real constants. There exists an integer N_0(a, eps) such that for all integers N >= N_0, every nonuniform real straight-line circuit C over {+, -, *, /, exp, ln} with arbitrary real constants, defined on all real inputs (X, Q, K, V) in R^(N x m) x (R^(m x m))^3 (C.DefinedEverywhere) and computing X + softmax_row((XQ)(XK)^T)(XV) exactly (AttentionComputes N (mOf a N) C), satisfies N^(omegaR a - eps) <= C.size."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For all integers N >= 4 and m >= 5, every nonuniform real straight-line circuit C over {+, -, *, /, exp, ln} with arbitrary real constants that is defined on all real inputs (C.DefinedEverywhere) and computes exact single-head softmax attention of height N and width m (AttentionComputes N m C) satisfies HasBilinearRank (N / 2) ((m - 1) / 2) (2 * C.size)."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "Over a differential tower L_0 <= L_1 <= ... <= L_t of algebraically closed subfields inside the algebraic closure of the meromorphic field M_omega(d) of globally real-analytic functions on R^d, if each step k < t adjoins a generator g_k that either lies in L_k, satisfies d(g_k) = d(u_k) * g_k with u_k in L_k and g_k != 0 (exp gate, gen_k = u_k), or satisfies d(g_k) = d(w_k) / w_k with w_k in L_k \\ {0} (log gate, gen_k = g_k), then any Q in L_k lying in M_omega(d) whose coordinate partial derivatives equal a C-linear combination sum_j c_j * (d(v_j) / v_j) with v_j in L_k \\ {0} admits constants c_0 and alpha_r in C such that Q = c_0 + sum_{r < k} alpha_r * gen_r."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "theoretical-computer-science",
+        "circuit-complexity",
+        "formal-verification"
+      ],
+      "id": "single-head-attention-circuit-lower-bound",
+      "path": "discoveries/single-head-attention-circuit-lower-bound",
+      "published": "2026-12-17",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every fixed a in (0, 1) and eps > 0, any everywhere-defined nonuniform real straight-line circuit over {+, -, *, /, exp, ln} with arbitrary real constants computing exact single-head softmax attention X + softmax_row((XQ)(XK)^T)(XV) at width m = ceil(N^a) requires at least N^(omega_R(1, a, 1) - eps) gates for all sufficiently large N, matching the rectangular matrix multiplication upper bound. Lean 4 proves the asymptotic theorem, the finite-size half-block bilinear rank reduction, and the underlying differential-algebraic log-derivative structure theorem.",
+      "title": "Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 3,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every positive integer M, every state dimension n >= 1, every input dimension m >= 1, and every finite family F = {(A_h, B_h)}_{h in <M>} of real matrices with arbitrary input matrices B_h (including any mix of zero and nonzero B_h), mode-independent robust feedback stabilizability (RFS, existence of a possibly nonlinear or discontinuous map Phi: R^n -> R^m rendering the closed-loop system uniformly globally asymptotically stable with KL-decay bound beta over all switching signals) implies strict feasibility of the source-indexed De Bruijn LMIs (13) of Corollary 1 of Della Rossa et al. (Automatica 2024) at every order l >= T, where T is any nonnegative integer satisfying n * beta(1, T+1)^2 <= 1/2. An explicit feasible certificate is given by cyclic phase averaging of trajectory-covariance FTG(T) matrices constructed from standard-basis closed-loop trajectories."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Applying the same trajectory-covariance and cyclic phase-averaging construction with mode-dependent gains K_{(w,h)} = U_{w,h} X_w^T (equivalently, applying T1 via the block-input embedding Btilde_h = [0, ..., B_h, ..., 0]) proves that mode-dependent feedback stabilizability (MDFS, Definition 2) implies strict feasibility of the mode-dependent covariance-form De Bruijn LMIs (18) of Corollary 2 of Della Rossa et al. (Automatica 2024) at every order l >= T. Scope reconciliation with Remark 5 of that paper\u2014which attributes a counterexample for Corollary 2 to Lee and Khargonekar (IEEE TAC 2009), whose paywalled full text was not inspected\u2014remains unresolved."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "An exact rational (fractions.Fraction) certificate verifier confirms the construction on three concrete systems (I1_mixed_B1_zero with T=3: 30 FTG and 16 De Bruijn LMIs; I2_mode_dependent_embedding with T=1: 6 FTG and 4 De Bruijn LMIs; I3_M3_mixed with T=4: 363 FTG and 243 De Bruijn LMIs), checks interior FTG LMI positivity across 60 seeded random systems with discontinuous piecewise-linear feedback (261 non-leaf LMIs), and verifies the l=0 fixed-order converse counterexample matrices. Finite sanity and certificate evidence only; does not prove T1 or T2."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "control-theory",
+        "switched-systems",
+        "linear-matrix-inequalities"
+      ],
+      "id": "switched-debruijn-lmi-necessity",
+      "path": "discoveries/switched-debruijn-lmi-necessity",
+      "published": "2026-12-17",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Mode-independent robust feedback stabilizability (RFS) of any discrete-time switched linear system under arbitrary switching implies strict feasibility of the source-indexed De Bruijn LMIs (13) at every order l >= T, where T is a uniform basis-contraction horizon, settling Conjecture 1 of Della Rossa, Alves Lima, Jungers, and Jungers (Automatica 2024). The proof is elementary and hand-written (not machine-checked), and an analogous mode-dependent implication conflicts with a Remark 5 citation to an uninspected paywalled paper (Lee and Khargonekar 2009).",
+      "title": "Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems",
+      "version": "1.0.0"
+    }
+  ],
+  "schema_version": "1.0"
+}

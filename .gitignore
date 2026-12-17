@@ -1,0 +1,20 @@
+# Lean / Lake build outputs
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+*.hash
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+*.swp
+*~

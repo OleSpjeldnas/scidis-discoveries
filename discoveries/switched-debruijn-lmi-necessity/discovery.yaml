@@ -1,0 +1,134 @@
+id: switched-debruijn-lmi-necessity
+title: "Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems"
+version: "1.0.0"
+published: 2026-12-17
+status: active
+category: research-result
+fields:
+  - control-theory
+  - switched-systems
+  - linear-matrix-inequalities
+review_status: internally-reviewed
+summary: >-
+  Mode-independent robust feedback stabilizability (RFS) of any discrete-time
+  switched linear system under arbitrary switching implies strict feasibility of
+  the source-indexed De Bruijn LMIs (13) at every order l >= T, where T is a
+  uniform basis-contraction horizon, settling Conjecture 1 of Della Rossa,
+  Alves Lima, Jungers, and Jungers (Automatica 2024). The proof is elementary
+  and hand-written (not machine-checked), and an analogous mode-dependent
+  implication conflicts with a Remark 5 citation to an uninspected paywalled
+  paper (Lee and Khargonekar 2009).
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every positive integer M, every state dimension n >= 1, every input
+      dimension m >= 1, and every finite family F = {(A_h, B_h)}_{h in <M>} of
+      real matrices with arbitrary input matrices B_h (including any mix of zero
+      and nonzero B_h), mode-independent robust feedback stabilizability (RFS,
+      existence of a possibly nonlinear or discontinuous map Phi: R^n -> R^m
+      rendering the closed-loop system uniformly globally asymptotically stable
+      with KL-decay bound beta over all switching signals) implies strict
+      feasibility of the source-indexed De Bruijn LMIs (13) of Corollary 1 of
+      Della Rossa et al. (Automatica 2024) at every order l >= T, where T is any
+      nonnegative integer satisfying n * beta(1, T+1)^2 <= 1/2. An explicit
+      feasible certificate is given by cyclic phase averaging of
+      trajectory-covariance FTG(T) matrices constructed from standard-basis
+      closed-loop trajectories.
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+
+  - id: T2
+    kind: theorem
+    statement: >-
+      Applying the same trajectory-covariance and cyclic phase-averaging
+      construction with mode-dependent gains K_{(w,h)} = U_{w,h} X_w^T
+      (equivalently, applying T1 via the block-input embedding
+      Btilde_h = [0, ..., B_h, ..., 0]) proves that mode-dependent feedback
+      stabilizability (MDFS, Definition 2) implies strict feasibility of the
+      mode-dependent covariance-form De Bruijn LMIs (18) of Corollary 2 of Della
+      Rossa et al. (Automatica 2024) at every order l >= T. Scope reconciliation
+      with Remark 5 of that paper—which attributes a counterexample for
+      Corollary 2 to Lee and Khargonekar (IEEE TAC 2009), whose paywalled full
+      text was not inspected—remains unresolved.
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+
+  - id: C1
+    kind: construction
+    statement: >-
+      An exact rational (fractions.Fraction) certificate verifier confirms the
+      construction on three concrete systems (I1_mixed_B1_zero with T=3: 30 FTG
+      and 16 De Bruijn LMIs; I2_mode_dependent_embedding with T=1: 6 FTG and 4
+      De Bruijn LMIs; I3_M3_mixed with T=4: 363 FTG and 243 De Bruijn LMIs),
+      checks interior FTG LMI positivity across 60 seeded random systems with
+      discontinuous piecewise-linear feedback (261 non-leaf LMIs), and verifies
+      the l=0 fixed-order converse counterexample matrices. Finite sanity and
+      certificate evidence only; does not prove T1 or T2.
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_certificates.py"]
+        expected:
+          json_assertions:
+            - key: "all_pass"
+              equals: true
+            - key: "instances.0.name"
+              equals: "I1_mixed_B1_zero"
+            - key: "instances.0.T_basis_contraction"
+              equals: 3
+            - key: "instances.0.ftg_lmis_checked"
+              equals: 30
+            - key: "instances.0.debruijn_lmis_checked"
+              equals: 16
+            - key: "instances.0.debruijn_solution_sha256"
+              equals: "e93375ce42b0382b8c1e5eae98d130c48d9f26d66b2cea2f39aa5dea9e81b1ff"
+            - key: "instances.0.pass"
+              equals: true
+            - key: "instances.1.name"
+              equals: "I2_mode_dependent_embedding"
+            - key: "instances.1.T_basis_contraction"
+              equals: 1
+            - key: "instances.1.ftg_lmis_checked"
+              equals: 6
+            - key: "instances.1.debruijn_lmis_checked"
+              equals: 4
+            - key: "instances.1.debruijn_solution_sha256"
+              equals: "7c28c86078ea727007dfacd83a5d037a19cb03ad869bfc0d6d63910e98eee5a3"
+            - key: "instances.1.pass"
+              equals: true
+            - key: "instances.2.name"
+              equals: "I3_M3_mixed"
+            - key: "instances.2.T_basis_contraction"
+              equals: 4
+            - key: "instances.2.ftg_lmis_checked"
+              equals: 363
+            - key: "instances.2.debruijn_lmis_checked"
+              equals: 243
+            - key: "instances.2.debruijn_solution_sha256"
+              equals: "19aece41e6982844022aae036bb6ddb81eb8c512d91539b532e4b86f0b659eb5"
+            - key: "instances.2.pass"
+              equals: true
+            - key: "lemma_L1_random_stress.trials"
+              equals: 60
+            - key: "lemma_L1_random_stress.trials_all_pd"
+              equals: 60
+            - key: "lemma_L1_random_stress.nonleaf_lmis_checked"
+              equals: 261
+            - key: "lemma_L1_random_stress.pass"
+              equals: true
+            - key: "l0_counterexample.pass"
+              equals: true
+            - key: "l0_counterexample.inf_norm_A1"
+              equals: "3/4"
+            - key: "l0_counterexample.inf_norm_A2"
+              equals: "3/4"
+            - key: "l0_counterexample.sq_spectral_bound_A1"
+              equals: "9/8"
+            - key: "l0_counterexample.rotation_swaps_modes"
+              equals: true
+            - key: "l0_counterexample.identity_minus_A1A1T_not_pd"
+              equals: true

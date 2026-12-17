@@ -1,0 +1,51 @@
+id: balla-odd-reciprocal-counterexample
+title: "Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles"
+version: "1.0.0"
+published: 2026-12-17
+status: active
+category: research-result
+fields:
+  - combinatorics
+  - spectral-graph-theory
+  - formal-verification
+review_status: internally-reviewed
+summary: "For every m >= 2, the bipartite incidence graph of the symplectic generalized quadrangle W(2^{2m+1}) yields n = 2(q+1)(q^2+1) equiangular lines at angle arccos(1/(2k+1)) (k = 2^{m+1} >= 8) in dimension d = n - q(q+1)^2/2, refuting Balla's odd-reciprocal conjecture (Ge-Liu Conjecture 5.1) for infinitely many k. Lean 4 proves the strict violation for every m >= 2; the 4/3 asymptotic ratio to the conjectured maximum and embedding intervals follow separately from the closed-form counts."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every integer m >= 2, setting k = 2^(m+1), we have k >= 3 and there exist integers d >= 1 and n such that R^d contains n unit vectors with pairwise inner products +/- 1/(2k+1) (Balla.HasEquiangularLines d (1 / (2 * k + 1)) n) and max(binom(4k^2 + 4k, 2), floor((k+1)(d-1)/k)) < n."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: BallaOddReciprocal
+        declaration: balla_odd_reciprocal_counterexample_infinite
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: C1
+    kind: construction
+    statement: "For any finite field F of order q and natural number k satisfying k^2 = 2q and 2 | q(q+1)^2, the bipartite point-line incidence graph of the symplectic generalized quadrangle W(F) yields n = 2(q+1)(q^2+1) equiangular unit vectors in R^d of dimension d = n - q(q+1)^2/2 with common inner product absolute value 1/(2k+1) (representing n distinct lines whenever k >= 1)."
+    paper_anchor: "#c1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: BallaOddReciprocal
+        declaration: Balla.SymplecticGQ.hasEquiangularLines_of_symplecticGQ
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T2
+    kind: theorem
+    statement: "Hand-derived consequences of the closed-form parameters q = 2^(2m+1), k = 2^(m+1), n = 2(q+1)(q^2+1), and d = n - q(q+1)^2/2 (not formalized in Lean): (i) k = 2^(m+1) is strictly increasing across m >= 2, giving infinitely many distinct odd reciprocals 1/(2k+1); (ii) as m -> infinity, n/d -> 4/3 while (k+1)/k -> 1 and binom(4k^2+4k, 2)/d -> 0, so the ratio of n to max(binom(4k^2+4k, 2), floor((k+1)(d-1)/k)) tends to 4/3 and the additive gap n - floor((k+1)(d-1)/k) grows linearly in d (~ d/3); (iii) by isometric embedding R^d -> R^(d'), the same n lines refute the conjectured bound in every dimension d' >= d with floor((k+1)(d'-1)/k) < n (for m=2, k=8: 50,226 <= d' <= 60,134)."
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/check_instances.py"]
+        expected:
+          stdout_regex: "^ALL CHECKS PASSED:"

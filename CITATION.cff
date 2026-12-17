@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use results or verification tools from this repository, please cite it as below."
+title: "Exoweight Discoveries"
+abstract: "Public repository of verified scientific and mathematical discoveries, including manuscripts, machine-checked proofs, reproducible artifacts, and uniform verification tooling."
+authors:
+  - name: "Exoweight"
+date-released: 2026-12-17
+version: "0.1.0"
+license: MIT
