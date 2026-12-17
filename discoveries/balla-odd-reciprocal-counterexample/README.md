@@ -43,12 +43,12 @@ See [verification/README.md](verification/README.md) for direct Lean commands an
 Developed via AI-assisted research and formalization (`review_status: internally-reviewed`: automated Lean checks and blinded internal refereeing; no external reproduction or peer review performed). Manuscript text: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); verification code: MIT.
 
 ```bibtex
-@misc{exoweight_balla_odd_reciprocal_counterexample_2026,
+@misc{scidis_balla_odd_reciprocal_counterexample_2026,
   title  = {Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles},
-  author = {Exoweight},
+  author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {Exoweight Discoveries, version 1.0.0, published 2026-12-17}
+  note   = {scidis Discoveries, version 1.0.0, published 2026-12-17}
 }
 ```
 

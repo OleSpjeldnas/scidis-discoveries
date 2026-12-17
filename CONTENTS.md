@@ -1,6 +1,6 @@
 # Contents
 
-Catalog of published Exoweight discoveries. Generated deterministically by `python3 tools/generate_catalog.py`.
+Catalog of published scidis discoveries. Generated deterministically by `python3 tools/generate_catalog.py`.
 
 ## Summary
 

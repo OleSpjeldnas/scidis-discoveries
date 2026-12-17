@@ -1,4 +1,4 @@
-name = "exoweight_discoveries"
+name = "scidis_discoveries"
 version = "0.1.0"
 
 [[require]]

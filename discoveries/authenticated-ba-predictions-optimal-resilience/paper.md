@@ -209,7 +209,7 @@ The total is O(n⁵κ). ∎
 
 ### 6.1 Provenance and review
 
-The protocol, the proofs and the checker were produced by an automated research workflow and are published by Exoweight Discoveries. Two blind re-derivations of the proof by automated referees from different model families found no blocking defects; they raised the two errata of §5, which are fixed. These are internal automated checks. **No human, peer or external review has taken place.** The related literature was not searched by the authors, and the citing-work screen was partial.
+The protocol, the proofs and the checker were produced by an automated research workflow and are published by scidis Discoveries. Two blind re-derivations of the proof by automated referees from different model families found no blocking defects; they raised the two errata of §5, which are fixed. These are internal automated checks. **No human, peer or external review has taken place.** The related literature was not searched by the authors, and the citing-work screen was partial.
 
 ### 6.2 Verification summary
 

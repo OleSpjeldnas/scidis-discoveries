@@ -1,10 +1,10 @@
-# Exoweight Discoveries
+# scidis Discoveries
 
-This repository publishes verified mathematical, algorithmic, and scientific discoveries from Exoweight, starting `2026-12-17`. Every published entry pairs a readable extended abstract and full manuscript with machine-readable claim metadata and executable verification recipes.
+This repository publishes verified mathematical, algorithmic, and scientific discoveries from scidis (Scientific Discovery System), starting `2026-12-17`. Every published entry pairs a readable extended abstract and full manuscript with machine-readable claim metadata and executable verification recipes.
 
-## 1. What Exoweight publishes
+## 1. What scidis publishes
 
-Each entry under `discoveries/<slug>/` is a self-contained record of a concrete research output—such as a theorem, algorithm, explicit construction, quantitative measurement, or documented negative result. Rather than publishing prose summaries alone, Exoweight attaches claim-level evidence and reproducible checks so any reader can inspect both what is claimed and how tightly it is verified.
+Each entry under `discoveries/<slug>/` is a self-contained record of a concrete research output—such as a theorem, algorithm, explicit construction, quantitative measurement, or documented negative result. Rather than publishing prose summaries alone, scidis attaches claim-level evidence and reproducible checks so any reader can inspect both what is claimed and how tightly it is verified.
 
 Entries fall into two categories:
 

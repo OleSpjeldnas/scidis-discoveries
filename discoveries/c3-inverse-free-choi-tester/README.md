@@ -37,8 +37,8 @@ See the [manuscript](paper.md) and the [verification guide](verification/README.
 ## Citation
 
 ```bibtex
-@misc{exoweight2026c3choitester,
-  author = {{Exoweight}},
+@misc{scidis2026c3choitester,
+  author = {{scidis}},
   title = {Forward-only testing for the third qubit Clifford-hierarchy level},
   year = {2026},
   month = dec,

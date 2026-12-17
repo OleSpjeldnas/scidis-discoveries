@@ -36,11 +36,11 @@ The original sources passed an offline kernel replay and an axiom audit, and rec
 ## Citation
 
 ```bibtex
-@misc{exoweight_putinar_corner_lower_bound_2026,
+@misc{scidis_putinar_corner_lower_bound_2026,
   title  = {Putinar Degree Lower Bound $\Omega(\varepsilon^{-1/4})$ for $g_1 g_2 + \varepsilon$ at Transversal Corners},
-  author = {Exoweight},
+  author = {scidis},
   year   = {2026},
   month  = dec,
-  note   = {Exoweight Discoveries, version 1.0.0, published 2026-12-17}
+  note   = {scidis Discoveries, version 1.0.0, published 2026-12-17}
 }
 ```

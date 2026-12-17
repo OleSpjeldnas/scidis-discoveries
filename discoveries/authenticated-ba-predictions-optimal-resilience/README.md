@@ -41,12 +41,12 @@ This runs the census (`C1`, about 18 s) and reports the analytical claim (`T1`) 
 ## Citation, provenance, and history
 
 ```bibtex
-@misc{exoweight_authenticated_ba_predictions_optimal_resilience_2026,
+@misc{scidis_authenticated_ba_predictions_optimal_resilience_2026,
   title={Authenticated Byzantine Agreement with predictions needs no resilience gap: $O(\min\{f, B/n\}+1)$ rounds at $t = \lfloor (n-1)/2 \rfloor$},
-  author={{Exoweight Discoveries}},
+  author={{scidis Discoveries}},
   year={2026},
   month={12},
-  note={Exoweight Discoveries, version 1.0.0, published 2026-12-17}
+  note={scidis Discoveries, version 1.0.0, published 2026-12-17}
 }
 ```
 

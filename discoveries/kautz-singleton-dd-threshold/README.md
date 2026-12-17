@@ -36,11 +36,11 @@ The original formalization passed automated kernel replay and an axiom audit, an
 ## Citation
 
 ```bibtex
-@misc{exoweight_kautz_singleton_dd_2026,
+@misc{scidis_kautz_singleton_dd_2026,
   title  = {Definite Defectives on {Kautz–Singleton} Matches the Random-Design Achievability Constant},
-  author = {Exoweight},
+  author = {scidis},
   year   = {2026},
   month  = dec,
-  note   = {Exoweight Discoveries, version 1.0.0, published 2026-12-17}
+  note   = {scidis Discoveries, version 1.0.0, published 2026-12-17}
 }
 ```

@@ -39,11 +39,11 @@ python3 tools/verify.py boolean-quantum-query-lower-bound
 The AI-assisted proof received two internal model-assisted reviews. Automated verification of the original formalization included an isolated build, kernel checking, and an axiom audit.
 
 ```bibtex
-@misc{exoweight_boolean_quantum_query_lower_bound_2026,
+@misc{scidis_boolean_quantum_query_lower_bound_2026,
   title  = {A square-root quantum query lower bound above n/2 for total Boolean functions},
-  author = {Exoweight},
+  author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {Exoweight Discoveries, version 1.0.0, published 2026-12-17}
+  note   = {scidis Discoveries, version 1.0.0, published 2026-12-17}
 }
 ```

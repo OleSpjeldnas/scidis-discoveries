@@ -45,12 +45,12 @@ See [verification/README.md](verification/README.md) for direct `lake` commands.
 Developed via AI-assisted research and formalization (`review_status: internally-reviewed`: automated Lean checks and blinded internal refereeing; no external reproduction or peer review performed). Text: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); verification code: MIT.
 
 ```bibtex
-@misc{exoweight_single_head_attention_circuit_lower_bound_2026,
+@misc{scidis_single_head_attention_circuit_lower_bound_2026,
   title  = {Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent},
-  author = {Exoweight},
+  author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {Exoweight Discoveries, version 1.0.0, published 2026-12-17}
+  note   = {scidis Discoveries, version 1.0.0, published 2026-12-17}
 }
 ```
 

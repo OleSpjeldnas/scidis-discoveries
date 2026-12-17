@@ -40,12 +40,12 @@ This runs the census (`C1`) and reports the analytical claim (`T1`) as requiring
 ## Citation, provenance, and history
 
 ```bibtex
-@misc{exoweight_binary_locally_dense_code_pi2_complete_2026,
+@misc{scidis_binary_locally_dense_code_pi2_complete_2026,
   title={The binary locally dense code recognition problem is $\Pi_2^p$-complete for every rational $\alpha \in (1/2,1)$},
-  author={{Exoweight Discoveries}},
+  author={{scidis Discoveries}},
   year={2026},
   month={12},
-  note={Exoweight Discoveries, version 1.0.0, published 2026-12-17}
+  note={scidis Discoveries, version 1.0.0, published 2026-12-17}
 }
 ```
 

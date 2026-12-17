@@ -41,11 +41,11 @@ See [paper.md](paper.md), [discovery.yaml](discovery.yaml), and [verification/RE
 Produced via AI-assisted research and internal automated review (`internally-reviewed`, including two blind automated referee checks and exact rational replay; not externally peer-reviewed or human-refereed). Released under CC-BY-4.0 (text) and MIT (code).
 
 ```bibtex
-@misc{exoweight_switched_debruijn_lmi_necessity_2026,
+@misc{scidis_switched_debruijn_lmi_necessity_2026,
   title  = {Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems},
-  author = {Exoweight},
+  author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {Exoweight Discoveries, version 1.0.0, published 2026-12-17}
+  note   = {scidis Discoveries, version 1.0.0, published 2026-12-17}
 }
 ```

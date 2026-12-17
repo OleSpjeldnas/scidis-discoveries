@@ -50,12 +50,12 @@ lake build <TargetLibrary>
 This discovery was developed through AI-assisted research and formalization and verified according to the declared `evidence` methods and `review_status` (`[internally-reviewed | externally-reproduced | peer-reviewed]`) in [discovery.yaml](discovery.yaml): automated formal/computational checks where declared, plus internal review, with external reproduction and peer review reported separately only when performed. It is released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) for manuscript text and the repository MIT license for verification code.
 
 ```bibtex
-@misc{exoweight_<slug>_2026,
+@misc{scidis_<slug>_2026,
   title  = {[Discovery Title]},
-  author = {Exoweight},
+  author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {Exoweight Discoveries, version 1.0.0, published 2026-12-17}
+  note   = {scidis Discoveries, version 1.0.0, published 2026-12-17}
 }
 ```
 

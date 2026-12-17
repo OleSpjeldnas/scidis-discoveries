@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Uniform verification CLI for Exoweight public discoveries."""
+"""Uniform verification CLI for scidis public discoveries."""
 
 from __future__ import annotations
 
@@ -356,7 +356,7 @@ def parse_lean_audit_output(
     )
     stop_re = re.compile(
         rf"^(?:<stdin>:\d+:\d+:\s*(?:info|warning|error):\s*)?"
-        rf"(?:'?{escaped_decl}'?\s+(?:depends on axioms|does not depend)|EXOWEIGHT_AUDIT_|@)"
+        rf"(?:'?{escaped_decl}'?\s+(?:depends on axioms|does not depend)|SCIDIS_AUDIT_|@)"
     )
 
     sig_lines: list[str] = []
@@ -373,7 +373,7 @@ def parse_lean_audit_output(
                 break
             if not cont[0].isspace() and stop_re.match(cont):
                 break
-            if cont.lstrip().startswith("EXOWEIGHT_AUDIT_"):
+            if cont.lstrip().startswith("SCIDIS_AUDIT_"):
                 break
             sig_lines.append(cont.strip())
         break
@@ -387,8 +387,8 @@ def parse_lean_audit_output(
             f"Missing or empty `#check` type signature for '{declaration}'.",
         )
 
-    is_prop_match = re.search(r"^EXOWEIGHT_AUDIT_IS_PROP=(true|false)\s*$", stdout, re.MULTILINE)
-    mod_match = re.search(r"^EXOWEIGHT_AUDIT_MODULE=(.+?)\s*$", stdout, re.MULTILINE)
+    is_prop_match = re.search(r"^SCIDIS_AUDIT_IS_PROP=(true|false)\s*$", stdout, re.MULTILINE)
+    mod_match = re.search(r"^SCIDIS_AUDIT_MODULE=(.+?)\s*$", stdout, re.MULTILINE)
 
     if require_audit_metadata and (not is_prop_match or not mod_match):
         return (
@@ -1218,13 +1218,13 @@ def _run_lean_evidence(
         f"  let some cinfo := env.find? declName\n"
         f"    | throwError \"Declaration '{declaration}' not found in environment\"\n"
         f"  let isProp ← liftTermElabM <| Meta.isProp cinfo.type\n"
-        f"  IO.println s!\"EXOWEIGHT_AUDIT_IS_PROP={{isProp}}\"\n"
+        f"  IO.println s!\"SCIDIS_AUDIT_IS_PROP={{isProp}}\"\n"
         f"  match env.getModuleIdxFor? declName with\n"
         f"  | some idx =>\n"
         f"    let modName := env.allImportedModuleNames[idx]!\n"
-        f"    IO.println s!\"EXOWEIGHT_AUDIT_MODULE={{modName}}\"\n"
+        f"    IO.println s!\"SCIDIS_AUDIT_MODULE={{modName}}\"\n"
         f"  | none =>\n"
-        f"    IO.println \"EXOWEIGHT_AUDIT_MODULE=<current>\"\n"
+        f"    IO.println \"SCIDIS_AUDIT_MODULE=<current>\"\n"
         f"end\n"
     )
     try:
@@ -1511,7 +1511,7 @@ def format_report(report: dict[str, Any]) -> str:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Verify one or all Exoweight public discoveries."
+        description="Verify one or all scidis public discoveries."
     )
     parser.add_argument(
         "slug",

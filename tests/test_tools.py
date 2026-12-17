@@ -609,8 +609,8 @@ class TestVerifyTool(unittest.TestCase):
             "  ∀ {α : Type u} (n : Nat),\n"
             "    n + 0 = n\n"
             "'Demo.thm' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
-            "EXOWEIGHT_AUDIT_IS_PROP=true\n"
-            "EXOWEIGHT_AUDIT_MODULE=Demo.Sub\n"
+            "SCIDIS_AUDIT_IS_PROP=true\n"
+            "SCIDIS_AUDIT_MODULE=Demo.Sub\n"
         )
         ok, sig, axioms, err = verify.parse_lean_audit_output(
             multiline_stdout,
@@ -635,8 +635,8 @@ class TestVerifyTool(unittest.TestCase):
         non_prop_stdout = (
             "@Demo.val : Nat\n"
             "'Demo.val' does not depend on any axioms\n"
-            "EXOWEIGHT_AUDIT_IS_PROP=false\n"
-            "EXOWEIGHT_AUDIT_MODULE=Demo\n"
+            "SCIDIS_AUDIT_IS_PROP=false\n"
+            "SCIDIS_AUDIT_MODULE=Demo\n"
         )
         ok, _, _, err = verify.parse_lean_audit_output(
             non_prop_stdout, "", "Demo.val", expected_target="Demo", require_audit_metadata=True
@@ -648,8 +648,8 @@ class TestVerifyTool(unittest.TestCase):
         ext_mod_stdout = (
             "@Nat.add_comm : ∀ (n m : Nat), n + m = m + n\n"
             "'Nat.add_comm' depends on axioms: [propext]\n"
-            "EXOWEIGHT_AUDIT_IS_PROP=true\n"
-            "EXOWEIGHT_AUDIT_MODULE=Init.Data.Nat.Basic\n"
+            "SCIDIS_AUDIT_IS_PROP=true\n"
+            "SCIDIS_AUDIT_MODULE=Init.Data.Nat.Basic\n"
         )
         ok, _, _, err = verify.parse_lean_audit_output(
             ext_mod_stdout, "", "Nat.add_comm", expected_target="Demo", require_audit_metadata=True
@@ -760,8 +760,8 @@ class TestVerifyTool(unittest.TestCase):
                 stdout=(
                     "@LocalDemo.thm : True\n"
                     "'LocalDemo.thm' depends on axioms: [propext]\n"
-                    "EXOWEIGHT_AUDIT_IS_PROP=true\n"
-                    "EXOWEIGHT_AUDIT_MODULE=LocalDemo.Main\n"
+                    "SCIDIS_AUDIT_IS_PROP=true\n"
+                    "SCIDIS_AUDIT_MODULE=LocalDemo.Main\n"
                 ),
                 stderr="",
             )

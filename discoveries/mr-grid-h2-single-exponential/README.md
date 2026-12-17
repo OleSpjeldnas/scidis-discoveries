@@ -46,12 +46,12 @@ See [verification/README.md](verification/README.md) and [`verification/check_bo
 Developed via AI-assisted research and formalization (`review_status: internally-reviewed`: automated Lean checks and blinded internal refereeing; no external reproduction or peer review performed). Manuscript: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); verification code: MIT.
 
 ```bibtex
-@misc{exoweight_mr_grid_h2_single_exponential_2026,
+@misc{scidis_mr_grid_h2_single_exponential_2026,
   title  = {Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities},
-  author = {Exoweight},
+  author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {Exoweight Discoveries, version 1.0.0, published 2026-12-17}
+  note   = {scidis Discoveries, version 1.0.0, published 2026-12-17}
 }
 ```
 
