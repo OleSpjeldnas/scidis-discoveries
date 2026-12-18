@@ -1,0 +1,13 @@
+{
+ "small": "Hchain/chain_4_O_R3.6_sto6g",
+ "ed_total": -1.9265819147413679,
+ "state_total": -1.9265819147402372,
+ "sigma_total": 0.0,
+ "how": "full sum over the sector",
+ "delta_total": 1.1306511282782594e-12,
+ "delta_per_site": 2.8266278206956486e-13,
+ "rel": 5.868689618785519e-13,
+ "rtol": 0.001,
+ "pass": true,
+ "framework": "jax"
+}

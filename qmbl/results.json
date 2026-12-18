@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "paths_relative_to": "qmbl/",
+  "margin_definition": "prior variational energy per site minus combined energy per site, null without an incumbent",
+  "results": [
+    {
+      "pilot_target": 1,
+      "instance_id": "Hchain/chain_20_O_R3.6_sto6g",
+      "verifier": "op-verify 1 (qrec_verify v1.14)",
+      "measurements": [
+        {
+          "seed": 1,
+          "energy_per_site": -0.48197917360989395,
+          "sigma_per_site": 1.1375889381676498e-07,
+          "status": "warn",
+          "qualified": true,
+          "n_samples": 131072,
+          "wall_s": 5174.446955711,
+          "state_hash": "d265240ae97fb0d0",
+          "variant": "first",
+          "verifier": "op-verify 1 (qrec_verify v1.13)"
+        },
+        {
+          "seed": 2,
+          "energy_per_site": -0.481977610505707,
+          "sigma_per_site": 1.4679361864387154e-06,
+          "status": "warn",
+          "qualified": true,
+          "n_samples": 131072,
+          "wall_s": 1662.9649648100021,
+          "state_hash": "d265240ae97fb0d0",
+          "variant": "second",
+          "verifier": "op-verify 1 (qrec_verify v1.14)"
+        }
+      ],
+      "variants": [
+        "first",
+        "second"
+      ],
+      "second_sampler": true,
+      "agreement_sigmas": 1.0616480120584924,
+      "energy_per_site": -0.4819791642785564,
+      "sigma_per_site": 1.134188295909452e-07,
+      "energy_total": -9.639583285571128,
+      "sigma_total": 2.268376591818904e-06,
+      "target": null,
+      "gap": null,
+      "new_record": null,
+      "first_state_candidate": true,
+      "below_estimates": [
+        {
+          "energy_per_site": -0.48197799999999996,
+          "bound_type": "projected",
+          "method": "FCIQMC"
+        }
+      ],
+      "problems": [],
+      "verified": true,
+      "claim_ready": true,
+      "prior_record": null,
+      "margin_per_site": null,
+      "state_hash": "d265240ae97fb0d0",
+      "checkpoint": "h20_chi64.npz",
+      "checkpoint_sha256": "854b7bc10344b5a0cd54b17684ff8def6d0d321cc6204f360d16b6196a30e0fd",
+      "state_spec": "jax:code/target1_hchain/mps_jax.py:build",
+      "instance_file": "code/instances/Hchain/chain_20_O_R3.6_sto6g.json",
+      "winning_code": {
+        "model": "code/target1_hchain/mps_jax.py",
+        "trainer": "code/target1_hchain/run_dmrg_hchain.py"
+      },
+      "receipt_paths": {
+        "combined.json": "pilot_receipts/target1_hchain20/combined.json",
+        "ed_gate_h4.json": "pilot_receipts/target1_hchain20/ed_gate_h4.json",
+        "logpsi_check.json": "pilot_receipts/target1_hchain20/logpsi_check.json",
+        "score_1.json": "pilot_receipts/target1_hchain20/score_1.json",
+        "score_2.json": "pilot_receipts/target1_hchain20/score_2.json",
+        "sha256.txt": "pilot_receipts/target1_hchain20/sha256.txt"
+      }
+    },
+    {
+      "pilot_target": 2,
+      "instance_id": "Heisenberg/honeycomb-7x7_98_P",
+      "verifier": "op-verify 1 (qrec_verify v1.13)",
+      "measurements": [
+        {
+          "seed": 1,
+          "energy_per_site": -0.5460125651830231,
+          "sigma_per_site": 1.5198584528727316e-06,
+          "status": "warn",
+          "qualified": true,
+          "n_samples": 131072,
+          "wall_s": 1189.132368016999,
+          "state_hash": "6cd2d0ff0aa10dae",
+          "variant": "first",
+          "verifier": "op-verify 1 (qrec_verify v1.13)"
+        },
+        {
+          "seed": 2,
+          "energy_per_site": -0.5460126620830584,
+          "sigma_per_site": 1.0803330805039319e-06,
+          "status": "warn",
+          "qualified": true,
+          "n_samples": 262144,
+          "wall_s": 462.58466481899995,
+          "state_hash": "6cd2d0ff0aa10dae",
+          "variant": "second",
+          "verifier": "op-verify 1 (qrec_verify v1.13)"
+        }
+      ],
+      "variants": [
+        "first",
+        "second"
+      ],
+      "second_sampler": true,
+      "agreement_sigmas": 0.051965608161221234,
+      "energy_per_site": -0.5460126295575988,
+      "sigma_per_site": 8.805477197157627e-07,
+      "energy_total": -214.03695078657873,
+      "sigma_total": 0.00034517470612857896,
+      "target": {
+        "energy_per_site": -0.5421,
+        "sigma_per_site": 0.00039999999999999996,
+        "method": "VMC",
+        "reference": "Fu, Zhang, Zhang, Ling, Xu & Ji, Lattice Convolutional Networks for Learning Ground States of Quantum Many-Body Systems, Proc. 2024 SIAM Int. Conf. on Data Mining (SDM), pp. 490-498 (2024), arXiv:2206.07370"
+      },
+      "gap": -0.007217542072678003,
+      "new_record": true,
+      "below_estimates": [],
+      "problems": [],
+      "verified": true,
+      "claim_ready": true,
+      "first_state_candidate": false,
+      "prior_record": {
+        "energy_per_site": -0.5421,
+        "sigma_per_site": 0.00039999999999999996,
+        "method": "VMC",
+        "reference": "Fu, Zhang, Zhang, Ling, Xu & Ji, Lattice Convolutional Networks for Learning Ground States of Quantum Many-Body Systems, Proc. 2024 SIAM Int. Conf. on Data Mining (SDM), pp. 490-498 (2024), arXiv:2206.07370"
+      },
+      "margin_per_site": 0.003912629557598746,
+      "state_hash": "6cd2d0ff0aa10dae",
+      "checkpoint": "state_last.msgpack",
+      "checkpoint_sha256": null,
+      "state_spec": "flax:code/spin_nqs/models.py:build_model",
+      "instance_file": "code/instances/Heisenberg/honeycomb-7x7_98_P.json",
+      "winning_code": {
+        "model": "code/spin_nqs/models.py",
+        "trainer": "code/spin_nqs/train_spin.py"
+      },
+      "receipt_paths": {
+        "combined.json": "pilot_receipts/target2_honeycomb98/combined.json",
+        "logpsi_check.json": "pilot_receipts/target2_honeycomb98/logpsi_check.json",
+        "score_1.json": "pilot_receipts/target2_honeycomb98/score_1.json",
+        "score_2.json": "pilot_receipts/target2_honeycomb98/score_2.json",
+        "sha256.txt": "pilot_receipts/target2_honeycomb98/sha256.txt"
+      }
+    },
+    {
+      "pilot_target": 3,
+      "instance_id": "J1J2/triangular_64_P_0.125",
+      "verifier": "op-verify 1 (qrec_verify v1.14)",
+      "measurements": [
+        {
+          "seed": 1,
+          "energy_per_site": -0.5124998541985657,
+          "sigma_per_site": 4.308968700626723e-05,
+          "status": "warn",
+          "qualified": true,
+          "n_samples": 65536,
+          "wall_s": 344.7574010979988,
+          "state_hash": "e6d66f544a97d0ef",
+          "variant": "first",
+          "verifier": "op-verify 1 (qrec_verify v1.14)"
+        },
+        {
+          "seed": 2,
+          "energy_per_site": -0.5125169559941971,
+          "sigma_per_site": 2.8086315380890408e-05,
+          "status": "warn",
+          "qualified": true,
+          "n_samples": 65536,
+          "wall_s": 327.00776251400384,
+          "state_hash": "e6d66f544a97d0ef",
+          "variant": "second",
+          "verifier": "op-verify 1 (qrec_verify v1.14)"
+        }
+      ],
+      "variants": [
+        "first",
+        "second"
+      ],
+      "second_sampler": true,
+      "agreement_sigmas": 0.3324931640513338,
+      "energy_per_site": -0.512511856662462,
+      "sigma_per_site": 2.3529305915605084e-05,
+      "energy_total": -131.20303530559028,
+      "sigma_total": 0.006023502314394902,
+      "target": {
+        "energy_per_site": -0.51195,
+        "sigma_per_site": 4e-06,
+        "method": "VMC",
+        "reference": "Iqbal, Hu, Thomale, Poilblanc & Becca, Spin liquid nature in the Heisenberg J1-J2 triangular antiferromagnet, Phys. Rev. B 93, 144411 (2016), arXiv:1601.06018"
+      },
+      "gap": -0.0010974834699912128,
+      "new_record": true,
+      "below_estimates": [],
+      "problems": [],
+      "verified": true,
+      "claim_ready": true,
+      "first_state_candidate": false,
+      "prior_record": {
+        "energy_per_site": -0.51195,
+        "sigma_per_site": 4e-06,
+        "method": "VMC",
+        "reference": "Iqbal, Hu, Thomale, Poilblanc & Becca, Spin liquid nature in the Heisenberg J1-J2 triangular antiferromagnet, Phys. Rev. B 93, 144411 (2016), arXiv:1601.06018"
+      },
+      "margin_per_site": 0.0005618566624620014,
+      "state_hash": "e6d66f544a97d0ef",
+      "checkpoint": "state_best.msgpack",
+      "checkpoint_sha256": "9483bb5d89ae4bc730ac54a19968e382dcb9e4fb70deb80f87b6fcd965af5f5f",
+      "state_spec": "flax:code/spin_nqs/models_dsl_lanczos_v2.py:build_two_ls",
+      "instance_file": "code/instances/J1J2/triangular_64_P_0.125.json",
+      "winning_code": {
+        "model": "code/spin_nqs/models_dsl_lanczos_v2.py",
+        "trainer": "code/spin_nqs/train_dsl_lanczos_v2.py"
+      },
+      "receipt_paths": {
+        "combined.json": "pilot_receipts/target3_triangular64/combined.json",
+        "logpsi_check.json": "pilot_receipts/target3_triangular64/logpsi_check.json",
+        "score_1.json": "pilot_receipts/target3_triangular64/score_1.json",
+        "score_2.json": "pilot_receipts/target3_triangular64/score_2.json",
+        "sha256.txt": "pilot_receipts/target3_triangular64/sha256.txt"
+      }
+    },
+    {
+      "pilot_target": 4,
+      "instance_id": "tJ/square_64_P_h8_J0.4",
+      "verifier": "op-verify 1 (qrec_verify v1.14)",
+      "measurements": [
+        {
+          "seed": 1,
+          "energy_per_site": -0.6634563669459248,
+          "sigma_per_site": 7.917943292529003e-05,
+          "status": "warn",
+          "qualified": true,
+          "n_samples": 131072,
+          "wall_s": 995.8994282399999,
+          "state_hash": "c986d1a20fcdca9c",
+          "variant": "first",
+          "verifier": "op-verify 1 (qrec_verify v1.14)"
+        },
+        {
+          "seed": 2,
+          "energy_per_site": -0.663277025825723,
+          "sigma_per_site": 7.922030923765048e-05,
+          "status": "warn",
+          "qualified": true,
+          "n_samples": 131072,
+          "wall_s": 1709.6113783420003,
+          "state_hash": "c986d1a20fcdca9c",
+          "variant": "second",
+          "verifier": "op-verify 1 (qrec_verify v1.14)"
+        }
+      ],
+      "variants": [
+        "first",
+        "second"
+      ],
+      "second_sampler": true,
+      "agreement_sigmas": 1.6011808641371863,
+      "energy_per_site": -0.6633667426662222,
+      "sigma_per_site": 5.6002760316643924e-05,
+      "energy_total": -42.45547153063822,
+      "sigma_total": 0.003584176660265211,
+      "target": {
+        "energy_per_site": -0.64266,
+        "sigma_per_site": 8e-05,
+        "method": "VMC",
+        "reference": "Sorella, Martins, Becca, Gazza, Capriotti, Parola & Dagotto, Superconductivity in the two-dimensional t-J model, Phys. Rev. Lett. 88, 117002 (2002), doi:10.1103/PhysRevLett.88.117002, arXiv:cond-mat/0110460"
+      },
+      "gap": -0.03222036950521612,
+      "new_record": true,
+      "below_estimates": [],
+      "problems": [],
+      "verified": true,
+      "claim_ready": true,
+      "first_state_candidate": false,
+      "prior_record": {
+        "energy_per_site": -0.64266,
+        "sigma_per_site": 8e-05,
+        "method": "VMC",
+        "reference": "Sorella, Martins, Becca, Gazza, Capriotti, Parola & Dagotto, Superconductivity in the two-dimensional t-J model, Phys. Rev. Lett. 88, 117002 (2002), doi:10.1103/PhysRevLett.88.117002, arXiv:cond-mat/0110460"
+      },
+      "margin_per_site": 0.02070674266622219,
+      "state_hash": "c986d1a20fcdca9c",
+      "checkpoint": "ls2.msgpack",
+      "checkpoint_sha256": null,
+      "state_spec": "flax:code/fermion_nqs/models_tj_lanczos_v2.py:build_two_ls",
+      "instance_file": "code/instances/tJ/square_64_P_h8_J0.4.json",
+      "winning_code": {
+        "model": "code/fermion_nqs/models_tj_lanczos_v2.py",
+        "trainer": "code/fermion_nqs/train_tj_lanczos_v2.py"
+      },
+      "receipt_paths": {
+        "benchmark.json": "pilot_receipts/target4_tj64/benchmark.json",
+        "check2.json": "pilot_receipts/target4_tj64/check2.json",
+        "combined.json": "pilot_receipts/target4_tj64/combined.json",
+        "energy.json": "pilot_receipts/target4_tj64/energy.json",
+        "score_1.json": "pilot_receipts/target4_tj64/score_1.json",
+        "score_2.json": "pilot_receipts/target4_tj64/score_2.json"
+      }
+    },
+    {
+      "pilot_target": 5,
+      "instance_id": "Hubbard/square_64_P_25_8",
+      "verifier": "op-verify 1 (qrec_verify v1.14)",
+      "measurements": [
+        {
+          "seed": 1,
+          "energy_per_site": -0.9148529445337756,
+          "sigma_per_site": 6.977829918415817e-05,
+          "status": "warn",
+          "qualified": true,
+          "n_samples": 131072,
+          "wall_s": 17544.541352823002,
+          "state_hash": "fd434027d8ca3c28",
+          "variant": "first",
+          "verifier": "op-verify 1 (qrec_verify v1.14)"
+        },
+        {
+          "seed": 2,
+          "energy_per_site": -0.9150660300695661,
+          "sigma_per_site": 6.874594127485658e-05,
+          "status": "warn",
+          "qualified": true,
+          "n_samples": 131072,
+          "wall_s": 13572.330677853002,
+          "state_hash": "fd434027d8ca3c28",
+          "variant": "second",
+          "verifier": "op-verify 1 (qrec_verify v1.14)"
+        }
+      ],
+      "variants": [
+        "first",
+        "second"
+      ],
+      "second_sampler": true,
+      "agreement_sigmas": 2.1753599622941238,
+      "energy_per_site": -0.9149610752426722,
+      "sigma_per_site": 4.897163482944322e-05,
+      "energy_total": -58.55750881553102,
+      "sigma_total": 0.003134184629084366,
+      "target": {
+        "energy_per_site": -0.914828125,
+        "sigma_per_site": 1.6109375e-05,
+        "method": "VMC",
+        "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_25_8/mVMC/mVMC.sh)"
+      },
+      "gap": -0.00014532811031824826,
+      "new_record": true,
+      "below_estimates": [
+        {
+          "energy_per_site": -0.913753125,
+          "bound_type": "projected",
+          "method": "FN-GFMC"
+        }
+      ],
+      "problems": [],
+      "verified": true,
+      "claim_ready": true,
+      "first_state_candidate": false,
+      "prior_record": {
+        "energy_per_site": -0.914828125,
+        "sigma_per_site": 1.6109375e-05,
+        "method": "VMC",
+        "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_25_8/mVMC/mVMC.sh)"
+      },
+      "margin_per_site": 0.0001329502426722362,
+      "state_hash": "fd434027d8ca3c28",
+      "checkpoint": "ls3_v4.msgpack",
+      "checkpoint_sha256": null,
+      "state_spec": "flax:code/fermion_nqs/models_hubbard_lanczos_v4.py:build_v4_three",
+      "instance_file": "code/instances/Hubbard/square_64_P_25_8.json",
+      "winning_code": {
+        "model": "code/fermion_nqs/models_hubbard_lanczos_v4.py",
+        "trainer": "code/fermion_nqs/train_hubbard_lanczos_v4.py"
+      },
+      "receipt_paths": {
+        "ls2_v4_check.json": "pilot_receipts/target5_hubbard64/ls2_v4_check.json",
+        "ls3_v4_check.json": "pilot_receipts/target5_hubbard64/ls3_v4_check.json",
+        "ls3_v4_combined.json": "pilot_receipts/target5_hubbard64/ls3_v4_combined.json",
+        "ls3_v4_score_1.json": "pilot_receipts/target5_hubbard64/ls3_v4_score_1.json",
+        "ls3_v4_score_2.json": "pilot_receipts/target5_hubbard64/ls3_v4_score_2.json",
+        "summary.json": "pilot_receipts/target5_hubbard64/summary.json"
+      }
+    }
+  ]
+}

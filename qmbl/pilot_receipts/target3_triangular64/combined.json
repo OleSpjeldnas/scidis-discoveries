@@ -1,0 +1,52 @@
+{
+ "instance_id": "J1J2/triangular_64_P_0.125",
+ "verifier": "op-verify 1 (qrec_verify v1.14)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.5124998541985657,
+   "sigma_per_site": 4.308968700626723e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 344.7574010979988,
+   "state_hash": "e6d66f544a97d0ef",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14)"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -0.5125169559941971,
+   "sigma_per_site": 2.8086315380890408e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 327.00776251400384,
+   "state_hash": "e6d66f544a97d0ef",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.3324931640513338,
+ "energy_per_site": -0.512511856662462,
+ "sigma_per_site": 2.3529305915605084e-05,
+ "energy_total": -131.20303530559028,
+ "sigma_total": 0.006023502314394902,
+ "target": {
+  "energy_per_site": -0.51195,
+  "sigma_per_site": 4e-06,
+  "method": "VMC",
+  "reference": "Iqbal, Hu, Thomale, Poilblanc & Becca, Spin liquid nature in the Heisenberg J1-J2 triangular antiferromagnet, Phys. Rev. B 93, 144411 (2016), arXiv:1601.06018"
+ },
+ "gap": -0.0010974834699912128,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

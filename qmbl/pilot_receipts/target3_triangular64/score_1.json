@@ -1,0 +1,273 @@
+{
+ "instance_id": "J1J2/triangular_64_P_0.125",
+ "state": "runs/v2_target3_lanczos_tri64_two/state_best.msgpack",
+ "sampler": "PT exchange J1+J2 bonds, 256 chains x 16 replicas",
+ "energy_total": -131.19996267483282,
+ "sigma_total": 0.011030959873604411,
+ "energy_per_site": -0.5124998541985657,
+ "sigma_per_site": 4.308968700626723e-05,
+ "variance_total": 7.246927329374762,
+ "v_score": 0.026944272206803913,
+ "einf": 0.0,
+ "dof": 64,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 256"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0092"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 62161, tail 63227, IAT 0.98"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.06"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +1.28, halves z -1.37, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 1.89 (sqrt-n 1.99, 0.1% 1.89); below 2: variance infinite, sigma unreliable"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9915, chain min 0.9727, last/first 1.01, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0014311906346718,
+  "e_rhat_bulk": 1.0004783732412657,
+  "e_rhat_folded": 1.0014311906346718,
+  "logabs_rhat": 1.009176086257384,
+  "logabs_rhat_bulk": 1.009176086257384,
+  "logabs_rhat_folded": 1.0022893470533096,
+  "ess_bulk": 62161.46055783658,
+  "ess_tail": 63226.970806746845,
+  "ess_raw": 66567.12387331546,
+  "iat": 0.9845100131518705,
+  "tau_netket": -0.007744993424064761,
+  "sigma": 0.011030959873604411,
+  "sigma_iat": 0.010433909287418964,
+  "sigma_blocking": 0.010517910603550715,
+  "sigma_chain_means": 0.011030959873604411,
+  "sigma_ratio_max_min": 1.0572221369516182,
+  "blocking_out_of_levels": false,
+  "geweke_z": 1.2844023860283358,
+  "halves_z": -1.3668064017408206,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 1.887425701260097,
+  "alpha_sqrt_n": 1.9877953343816122,
+  "alpha_0p1pct": 1.887425701260097,
+  "trim_1e-4_shift_iid_sigma": -0.14313947153555925,
+  "acceptance_mean": 0.9914703369140625,
+  "acceptance_chain_min": 0.97265625,
+  "acceptance_last_over_first": 1.0147589986299663,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.2133399878544537
+ },
+ "n_chains": 256,
+ "n_steps": 256,
+ "n_samples": 65536,
+ "imag_max": 1.2603042891448618e-12,
+ "wall_s": 344.7574010979988,
+ "device": "cuda:0",
+ "netket": "3.22.4",
+ "jax": "0.8.3",
+ "host": "redacted",
+ "seed": 1,
+ "n_burn": 4096,
+ "record": {
+  "energy_total": -131.0592,
+  "sigma_total": 0.001024,
+  "energy_per_site": -0.51195,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Iqbal, Hu, Thomale, Poilblanc & Becca, Spin liquid nature in the Heisenberg J1-J2 triangular antiferromagnet, Phys. Rev. B 93, 144411 (2016), arXiv:1601.06018"
+ },
+ "margin_per_site": 0.0005498541985656802,
+ "z_vs_record": 12.706062599715382,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": -0.5133,
+  "bound_type": "extrapolated",
+  "method": "DMRG"
+ },
+ "state_hash": "e6d66f544a97d0ef",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 6.252776074688882e-13,
+   "max_rel": 4.757050121968897e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080801e-13,
+   "max_rel": 4.314193842331279e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.968558980384842e-13,
+   "max_rel": 4.54442808426263e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.126388037344441e-13,
+   "max_rel": 2.4492161040813473e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 2.1802962693490186e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 4"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.7053025658242404e-13,
+   "max_rel": 1.2974007096948499e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 5"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 2.180813896351105e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 6"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.3926637620897964e-12,
+   "max_rel": 9.870303579335107e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 7"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.4210854715202004e-13,
+   "max_rel": 1.071640249124631e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 8"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 4.3167071496886355e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 9"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 2.1654834594641816e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 10"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.4210854715202004e-13,
+   "max_rel": 1.0831851010618985e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 11"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.410605131648481e-13,
+   "max_rel": 2.6411914783233794e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 12"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 2.1784556541152148e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 13"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.4210854715202004e-13,
+   "max_rel": 1.0811562370056582e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 14"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 2.284592866153085e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 15"
+  }
+ ],
+ "repeat_check": {
+  "n": 736,
+  "max_diff": 2.2054976462819477e-16,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "netket generic, cross-checked",
+ "variant": "first",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.5124998541985657,
+ "scorer": "qrec_verify.score v1.12",
+ "verifier": "op-verify 1 (qrec_verify v1.14)",
+ "state_spec": "flax:code/spin_nqs/models_dsl_lanczos_v2.py:build_two_ls",
+ "state_framework": "flax",
+ "isolation": {
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+  "transport": "jax.export (StableHLO), symbolic batch",
+  "variables_from": "the parameter file, read by the scorer"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "instance_id": "tJ/square_64_P_h8_J0.4",
+ "verifier": "op-verify 1 (qrec_verify v1.14)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.6634563669459248,
+   "sigma_per_site": 7.917943292529003e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 995.8994282399999,
+   "state_hash": "c986d1a20fcdca9c",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14)"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -0.663277025825723,
+   "sigma_per_site": 7.922030923765048e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 1709.6113783420003,
+   "state_hash": "c986d1a20fcdca9c",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 1.6011808641371863,
+ "energy_per_site": -0.6633667426662222,
+ "sigma_per_site": 5.6002760316643924e-05,
+ "energy_total": -42.45547153063822,
+ "sigma_total": 0.003584176660265211,
+ "target": {
+  "energy_per_site": -0.64266,
+  "sigma_per_site": 8e-05,
+  "method": "VMC",
+  "reference": "Sorella, Martins, Becca, Gazza, Capriotti, Parola & Dagotto, Superconductivity in the two-dimensional t-J model, Phys. Rev. Lett. 88, 117002 (2002), doi:10.1103/PhysRevLett.88.117002, arXiv:cond-mat/0110460"
+ },
+ "gap": -0.03222036950521612,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

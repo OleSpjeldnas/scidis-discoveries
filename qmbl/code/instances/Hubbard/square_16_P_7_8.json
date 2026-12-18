@@ -1,0 +1,889 @@
+{
+  "model": "Hubbard",
+  "lattice": "square",
+  "n_sites": 16,
+  "boundary": "P",
+  "params": {
+    "Nf": 7,
+    "U": 8
+  },
+  "instance_id": "Hubbard/square_16_P_7_8",
+  "rows": [
+    {
+      "energy": -11.8544,
+      "sigma": 0.0016,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "HFDS",
+      "method_detail": "full hidden sub-matrix",
+      "method_as_published": "HFDS (fully parametrized hidden sub-matrix)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "J. Robledo Moreno, G. Carleo, A. Georges & J. Stokes, Fermionic Wave Functions from Neural-Network Constrained Hidden States, Proc. Natl. Acad. Sci. 119, e2122059119 (2022), arXiv:2111.10420, doi:10.1073/pnas.2122059119",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:2111.10420 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.7409(1)",
+        "note": "Appendix H Table IV, L=4, column \"Energy per site HFDS (PBC-PBC)\"; sources/2111.10420.txt line 1253; version read: arXiv:2111.10420v2 text, Appendix H (sources/2111.10420.txt); the PNAS SI (Cloudflare 403 on 2026-10-16) was read for this paper's earlier rows on 2026-09-29 | Eq. (1): H = -sum t_ij (c+c + h.c.) + U sum n_up n_dn, t = 1. Tables I-III print totals on the 4x4 torus (ED -17.698 on 16 sites); Tables IV and V print 'energy per site'. The U of each row is the label printed in its table; the instance's U value is the one set by the relabel recorded on the instance.",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            " The rounded U of the tables (0.6, 2.15, 3.6, 7.75) are the grid 10^(k/9): QMBL's ED at U = 0.59948425 gives -19.47476333 and at 2.15443469 (n = 1/2) -18.40532088, the printed ED values, against -19.47434179 at U = 0.6 and -18.40534078 at U = 2.1544 (checks/hubbard-u-labels/results-2026-10-16/, run_fermions.mjs).",
+            " The U of each row is the label printed in its table; the instance's U value is the one set by the relabel recorded on the instance."
+          ],
+          "reported_as": "none (text field)",
+          "location": "sources/2111.10420.txt:1246-1247 \"1/8 hole doping (n = 7/8) and U = 8\"; 1252-1253 \"L ... 4 -0.7409(1)\"",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (qmbl-ed-1)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/qmbl-ed-1 (keep-reword)",
+          "from": "Appendix H Table IV, L=4, column \"Energy per site HFDS (PBC-PBC)\"; sources/2111.10420.txt line 1253; version read: arXiv:2111.10420v2 text, Appendix H (sources/2111.10420.txt); the PNAS SI (Cloudflare 403 on 2026-10-16) was read for this paper's earlier rows on 2026-09-29 | Eq. (1): H = -sum t_ij (c+c + h.c.) + U sum n_up n_dn, t = 1. Tables I-III print totals on the 4x4 torus (ED -17.698 on 16 sites); Tables IV and V print 'energy per site'. The rounded U of the tables (0.6, 2.15, 3.6, 7.75) are the grid 10^(k/9): QMBL's ED at U = 0.59948425 gives -19.47476333 and at 2.15443469 (n = 1/2) -18.40532088, the printed ED values, against -19.47434179 at U = 0.6 and -18.40534078 at U = 2.1544 (checks/hubbard-u-labels/results-2026-10-16/, run_fermions.mjs).",
+          "to": "Appendix H Table IV, L=4, column \"Energy per site HFDS (PBC-PBC)\"; sources/2111.10420.txt line 1253; version read: arXiv:2111.10420v2 text, Appendix H (sources/2111.10420.txt); the PNAS SI (Cloudflare 403 on 2026-10-16) was read for this paper's earlier rows on 2026-09-29 | Eq. (1): H = -sum t_ij (c+c + h.c.) + U sum n_up n_dn, t = 1. Tables I-III print totals on the 4x4 torus (ED -17.698 on 16 sites); Tables IV and V print 'energy per site'. The U of each row is the label printed in its table; the instance's U value is the one set by the relabel recorded on the instance."
+        }
+      ],
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "NetKet",
+            "version": null,
+            "url": "https://www.netket.org/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "We use the Python library NetKet45 for the implementation (see the SI36 for details), where gradients of the wave function amplitudes with respect to the variational parameters are computed by the so called automatic differentiation implemented in the Python library Jax46.",
+          "location": "arXiv:2111.10420 (sources/2111.10420.txt), Sec. II, subsection 'Parametrized constraint function, practical implementation'; SI Appendix G describes the NetKet implementation",
+          "checked_on": "2026-10-23",
+          "pass": "passes/code/libraries-2026-10-23.json"
+        }
+      }
+    },
+    {
+      "energy": -11.86832,
+      "sigma": 0.0008,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "HFPS",
+      "method_detail": "GCNN",
+      "method_as_published": "HFPS + GCNN (Table IV)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "A. Chen, Z.-Q. Wan, A. Sengupta, A. Georges & C. Roth, Neural Network-Augmented Pfaffian Wave-functions for Scalable Simulations of Interacting Fermions, Proc. Natl. Acad. Sci. 123, e2535288123 (2026), arXiv:2507.10705, doi:10.1073/pnas.2535288123",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:2507.10705 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.74177(5)",
+        "note": "TABLE IV, 4x4 row; sources/2507.10705.txt line 968; version read: arXiv v1 (sources/2507.10705.txt); PNAS copy not reached (Cloudflare 403, 2026-10-16) | Eq. (15): H = -t sum_<ij> + U sum n_up n_dn, t = 1, t' = 0, periodic; all tables per site (E/Nsite).",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "Quantax",
+            "version": null,
+            "url": "https://github.com/ChenAo-Phys/quantax"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The NQS simulations are performed by Quantax [90], in which the scalable ANNs are implemented by JAX [91] and Equinox [92], and the LRU is implemented by lrux [93].",
+          "location": "arXiv:2507.10705 (sources/2507.10705.txt and .html), Acknowledgements",
+          "checked_on": "2026-10-23",
+          "pass": "passes/code/libraries-2026-10-23.json"
+        }
+      }
+    },
+    {
+      "energy": -11.792,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "HB",
+      "method_detail": "K = 1",
+      "method_as_published": "HB K = 1",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Zhou, Zhou & Liu, Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:2606.00924 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.7370",
+        "note": "Table III; version read: arXiv 2606.00924v1 text (sources/2606.00924.txt); no journal version (arXiv metadata, 2026-11-11) | per site; ED -0.7418 = catalogue exact",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "arXiv:2606.00924v1 (only version; no journal reference on arXiv abs page 2026-11-11), cached PDF qmbl/sources/2606.00924.pdf, pypdf layout + plain re-extraction (sources/RP3/2606.00924.layout.txt)",
+          "location": "Table III (4 × 4, nh = 0.125, U = 8, PBC), column K = 1",
+          "reported_as": "−0.7370 per site",
+          "conversion": "-0.7370 × 16 = -11.792",
+          "note": "U = 8, PBC (table captions), 16 sites, nh = 0.125 -> 14 electrons, Nf = 7. Hubbard convention: Eq. (1) generic t c†c + U n n; Table III ED −0.7418 × 16 = −11.8688 agrees with the stored 4x4 exact −11.8688355696, so no constant shift. VMC energy: variational. Sigma stays null: the only error statement is table-wide ('energy sampling errors are around 0.0003', Tables II and IV captions), not a row sigma. Not a duplicate of any other row on the instance. Row created from passes/rows/sweep-rows-2026-11-11-ketboard.json (applied by scripts/add_allresults_rows.mjs) line 1044.",
+          "source_entry": "RP3-hubbard-j1j2-tfising-heisenberg#5 (qmbl-verify 2026-11-11)"
+        }
+      }
+    },
+    {
+      "energy": -11.816,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "HB",
+      "method_detail": "K = 2",
+      "method_as_published": "HB K = 2",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Zhou, Zhou & Liu, Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:2606.00924 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.7385",
+        "note": "Table III; version read: arXiv 2606.00924v1 text (sources/2606.00924.txt); no journal version (arXiv metadata, 2026-11-11) | per site",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "arXiv:2606.00924v1 (only version; no journal reference on arXiv abs page 2026-11-11), cached PDF qmbl/sources/2606.00924.pdf, pypdf layout + plain re-extraction (sources/RP3/2606.00924.layout.txt)",
+          "location": "Table III (4 × 4, nh = 0.125, U = 8, PBC), column K = 2",
+          "reported_as": "−0.7385 per site",
+          "conversion": "-0.7385 × 16 = -11.816",
+          "note": "U = 8, PBC (table captions), 16 sites, nh = 0.125 -> 14 electrons, Nf = 7. Hubbard convention: Eq. (1) generic t c†c + U n n; Table III ED −0.7418 × 16 = −11.8688 agrees with the stored 4x4 exact −11.8688355696, so no constant shift. VMC energy: variational. Sigma stays null: the only error statement is table-wide ('energy sampling errors are around 0.0003', Tables II and IV captions), not a row sigma. Not a duplicate of any other row on the instance. Row created from passes/rows/sweep-rows-2026-11-11-ketboard.json (applied by scripts/add_allresults_rows.mjs) line 1064.",
+          "source_entry": "RP3-hubbard-j1j2-tfising-heisenberg#6 (qmbl-verify 2026-11-11)"
+        }
+      }
+    },
+    {
+      "energy": -11.824,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "HB",
+      "method_detail": "K = 3",
+      "method_as_published": "HB K = 3",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Zhou, Zhou & Liu, Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:2606.00924 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.7390",
+        "note": "Table III; version read: arXiv 2606.00924v1 text (sources/2606.00924.txt); no journal version (arXiv metadata, 2026-11-11) | per site",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "arXiv:2606.00924v1 (only version; no journal reference on arXiv abs page 2026-11-11), cached PDF qmbl/sources/2606.00924.pdf, pypdf layout + plain re-extraction (sources/RP3/2606.00924.layout.txt)",
+          "location": "Table III (4 × 4, nh = 0.125, U = 8, PBC), column K = 3",
+          "reported_as": "−0.7390 per site",
+          "conversion": "-0.7390 × 16 = -11.824",
+          "note": "U = 8, PBC (table captions), 16 sites, nh = 0.125 -> 14 electrons, Nf = 7. Hubbard convention: Eq. (1) generic t c†c + U n n; Table III ED −0.7418 × 16 = −11.8688 agrees with the stored 4x4 exact −11.8688355696, so no constant shift. VMC energy: variational. Sigma stays null: the only error statement is table-wide ('energy sampling errors are around 0.0003', Tables II and IV captions), not a row sigma. Not a duplicate of any other row on the instance. Row created from passes/rows/sweep-rows-2026-11-11-ketboard.json (applied by scripts/add_allresults_rows.mjs) line 1084.",
+          "source_entry": "RP3-hubbard-j1j2-tfising-heisenberg#7 (qmbl-verify 2026-11-11)"
+        }
+      }
+    },
+    {
+      "energy": -11.832,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "residual HB",
+      "method_detail": "5 determinants, 16 neurons",
+      "method_as_published": "RHB (Ndet = 5, Nneuron = 16)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Zhou, Zhou & Liu, Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:2606.00924 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.7395",
+        "note": "Table III; version read: arXiv 2606.00924v1 text (sources/2606.00924.txt); no journal version (arXiv metadata, 2026-11-11) | per site; column assignment inferred from the Nneuron row (16, 80, 100, 160 under Ndet=5; 80 under Ndet=16)",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "arXiv:2606.00924v1 (only version; no journal reference on arXiv abs page 2026-11-11), cached PDF qmbl/sources/2606.00924.pdf, pypdf layout + plain re-extraction (sources/RP3/2606.00924.layout.txt)",
+          "location": "Table III (4 × 4, nh = 0.125, U = 8, PBC), column R(Ndet = 5, Nneuron = 16)",
+          "reported_as": "−0.7395 per site",
+          "conversion": "-0.7395 × 16 = -11.832",
+          "note": "U = 8, PBC (table captions), 16 sites, nh = 0.125 -> 14 electrons, Nf = 7. Hubbard convention: Eq. (1) generic t c†c + U n n; Table III ED −0.7418 × 16 = −11.8688 agrees with the stored 4x4 exact −11.8688355696, so no constant shift. VMC energy: variational. Sigma stays null: the only error statement is table-wide ('energy sampling errors are around 0.0003', Tables II and IV captions), not a row sigma. Not a duplicate of any other row on the instance. Row created from passes/rows/sweep-rows-2026-11-11-ketboard.json (applied by scripts/add_allresults_rows.mjs) line 1104.",
+          "source_entry": "RP3-hubbard-j1j2-tfising-heisenberg#8 (qmbl-verify 2026-11-11)"
+        }
+      }
+    },
+    {
+      "energy": -11.8448,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "residual HB",
+      "method_detail": "5 determinants, 100 neurons",
+      "method_as_published": "RHB (Ndet = 5, Nneuron = 100)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Zhou, Zhou & Liu, Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:2606.00924 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.7403",
+        "note": "Table III and text (Ndet=5, Nneuron=100 gives -0.7403); version read: arXiv 2606.00924v1 text (sources/2606.00924.txt); no journal version (arXiv metadata, 2026-11-11) | per site",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "arXiv:2606.00924v1 (only version; no journal reference on arXiv abs page 2026-11-11), cached PDF qmbl/sources/2606.00924.pdf, pypdf layout + plain re-extraction (sources/RP3/2606.00924.layout.txt)",
+          "location": "Table III (4 × 4, nh = 0.125, U = 8, PBC), column R(Ndet = 5, Nneuron = 100)",
+          "reported_as": "−0.7403 per site",
+          "conversion": "-0.7403 × 16 = -11.8448",
+          "note": "U = 8, PBC (table captions), 16 sites, nh = 0.125 -> 14 electrons, Nf = 7. Hubbard convention: Eq. (1) generic t c†c + U n n; Table III ED −0.7418 × 16 = −11.8688 agrees with the stored 4x4 exact −11.8688355696, so no constant shift. VMC energy: variational. Sigma stays null: the only error statement is table-wide ('energy sampling errors are around 0.0003', Tables II and IV captions), not a row sigma. Not a duplicate of any other row on the instance. Row created from passes/rows/sweep-rows-2026-11-11-ketboard.json (applied by scripts/add_allresults_rows.mjs) line 1144.",
+          "source_entry": "RP3-hubbard-j1j2-tfising-heisenberg#9 (qmbl-verify 2026-11-11)"
+        }
+      }
+    },
+    {
+      "energy": -11.8416,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "residual HB",
+      "method_detail": "5 determinants, 160 neurons",
+      "method_as_published": "RHB (Ndet = 5, Nneuron = 160)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Zhou, Zhou & Liu, Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:2606.00924 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.7401",
+        "note": "Table III; version read: arXiv 2606.00924v1 text (sources/2606.00924.txt); no journal version (arXiv metadata, 2026-11-11) | per site; column assignment inferred from the Nneuron row",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "arXiv:2606.00924v1 (only version; no journal reference on arXiv abs page 2026-11-11), cached PDF qmbl/sources/2606.00924.pdf, pypdf layout + plain re-extraction (sources/RP3/2606.00924.layout.txt)",
+          "location": "Table III (4 × 4, nh = 0.125, U = 8, PBC), column R(Ndet = 5, Nneuron = 160)",
+          "reported_as": "−0.7401 per site",
+          "conversion": "-0.7401 × 16 = -11.8416",
+          "note": "U = 8, PBC (table captions), 16 sites, nh = 0.125 -> 14 electrons, Nf = 7. Hubbard convention: Eq. (1) generic t c†c + U n n; Table III ED −0.7418 × 16 = −11.8688 agrees with the stored 4x4 exact −11.8688355696, so no constant shift. VMC energy: variational. Sigma stays null: the only error statement is table-wide ('energy sampling errors are around 0.0003', Tables II and IV captions), not a row sigma. Not a duplicate of any other row on the instance. Row created from passes/rows/sweep-rows-2026-11-11-ketboard.json (applied by scripts/add_allresults_rows.mjs) line 1164.",
+          "source_entry": "RP3-hubbard-j1j2-tfising-heisenberg#10 (qmbl-verify 2026-11-11)"
+        }
+      }
+    },
+    {
+      "energy": -11.856,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "residual HB",
+      "method_detail": "16 determinants, 80 neurons",
+      "method_as_published": "RHB (Ndet = 16, Nneuron = 80)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Zhou, Zhou & Liu, Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:2606.00924 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.7410",
+        "note": "Table III and text (Ndet=16, Nneuron=80, error 1.1e-3); version read: arXiv 2606.00924v1 text (sources/2606.00924.txt); no journal version (arXiv metadata, 2026-11-11) | per site",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "arXiv:2606.00924v1 (only version; no journal reference on arXiv abs page 2026-11-11), cached PDF qmbl/sources/2606.00924.pdf, pypdf layout + plain re-extraction (sources/RP3/2606.00924.layout.txt)",
+          "location": "Table III (4 × 4, nh = 0.125, U = 8, PBC), column R(Ndet = 16, Nneuron = 80)",
+          "reported_as": "−0.7410 per site",
+          "conversion": "-0.7410 × 16 = -11.856",
+          "note": "U = 8, PBC (table captions), 16 sites, nh = 0.125 -> 14 electrons, Nf = 7. Hubbard convention: Eq. (1) generic t c†c + U n n; Table III ED −0.7418 × 16 = −11.8688 agrees with the stored 4x4 exact −11.8688355696, so no constant shift. VMC energy: variational. Sigma stays null: the only error statement is table-wide ('energy sampling errors are around 0.0003', Tables II and IV captions), not a row sigma. Not a duplicate of any other row on the instance. Row created from passes/rows/sweep-rows-2026-11-11-ketboard.json (applied by scripts/add_allresults_rows.mjs) line 1184.",
+          "source_entry": "RP3-hubbard-j1j2-tfising-heisenberg#11 (qmbl-verify 2026-11-11)"
+        }
+      }
+    },
+    {
+      "energy": -10.0352,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "HF",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "HB K = 0",
+      "family": "mean field",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Zhou, Zhou & Liu, Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:2606.00924 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.6272",
+        "note": "Table IV, 4 x 4; version read: arXiv 2606.00924v1 text (sources/2606.00924.txt); no journal version (arXiv metadata, 2026-11-11) | per site; nh=0.125 U=8 PBC; table-wide sampling error about 0.0003 is not a row sigma",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "arXiv:2606.00924v1 (only version; no journal reference on arXiv abs page 2026-11-11), cached PDF qmbl/sources/2606.00924.pdf, pypdf layout + plain re-extraction (sources/RP3/2606.00924.layout.txt)",
+          "location": "Table IV, row 4 × 4, column K = 0",
+          "reported_as": "−0.6272 per site",
+          "conversion": "-0.6272 × 16 = -10.0352",
+          "note": "U = 8, PBC (table captions), 16 sites, nh = 0.125 -> 14 electrons, Nf = 7. Hubbard convention: Eq. (1) generic t c†c + U n n; Table III ED −0.7418 × 16 = −11.8688 agrees with the stored 4x4 exact −11.8688355696, so no constant shift. VMC energy: variational. Sigma stays null: the only error statement is table-wide ('energy sampling errors are around 0.0003', Tables II and IV captions), not a row sigma. Not a duplicate of any other row on the instance. Row created from passes/rows/sweep-rows-2026-11-11-ketboard.json (applied by scripts/add_allresults_rows.mjs) line 1204.",
+          "source_entry": "RP3-hubbard-j1j2-tfising-heisenberg#12 (qmbl-verify 2026-11-11)"
+        }
+      }
+    },
+    {
+      "energy": -11.232,
+      "sigma": 0.00016,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJ",
+      "method_detail": "",
+      "method_as_published": "Slater-Jastrow",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Luo & Clark, Backflow Transformations via Neural Networks for Quantum Many-Body Wave Functions, Phys. Rev. Lett. 122, 226401 (2019), arXiv:1807.10770, doi:10.1103/PhysRevLett.122.226401",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:1807.10770 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.702 ± 10^-5",
+        "note": "Table III row '4x4, U/t=8, n=0.875', column Slater-Jastrow (Slater-Jastrow rel. error 5.4% in Table II consistent); version read: arXiv text (sources/1807.10770.txt); journal version (Phys. Rev. Lett. 122, 226401 (2019)) not read in this pass | Per-site; exact -11.868/16 = instance exact; relative error 5.4% consistent with -0.702",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "sigma",
+          "to": 0.00016,
+          "reported_as": "−0.702 ± 10−5",
+          "location": "PRL SM Table II 'Finite size effect study of Neural Network Backflow' (= arXiv v2 Table III), row '4 × 4, U/t=8, n=0.875', column 'Slater-Jastrow'",
+          "version_read": "Phys. Rev. Lett. 122, 226401 (2019) published PDF + Supplemental Material (cached qmbl-runs/qmbl-verify-2026-09-29/sources/journal/, ETH subscription copy of 2026-10-03; the APS PDF/SM URLs return HTTP 401 from this machine on 2026-11-11), pypdf layout mode, re-extracted into the run's sources/ as Luo-Clark-PRL-122-226401{,-SM}.layout.txt; arXiv:1807.10770v2 (2019-06-12) pypdf layout mode; arXiv v1 (2018-07-27) has no SM tables (all these numbers first appear in v2)",
+          "conversion": "1e-5 per site x 16 = 1.6e-4 total",
+          "checked_on": "2026-11-12",
+          "reason": "The table prints a statistical bar for this cell (same table whose 8 x 4 and 16 x 4 NNB bars are already stored as sigma). Value -0.702 x 16 = -11.232 agrees; Table I (5.4 ± 2e-3)% vs the stored ED -11.8688355696/16 = -0.741802 gives -0.70174, consistent. Note: the printed value is rounded to 1e-3 per site, so the rounding (±8e-3 total) dominates the bar. Exact -11.868 quoted in the main text (Fig. 2 caption) equals the stored periodic ED, so PBC, Nf = 7 per spin (n = 0.875 x 16 = 14), U = 8 are settled.",
+          "source_entry": "RP2-arxiv-1807-10770#0",
+          "from": null
+        }
+      ]
+    },
+    {
+      "energy": -11.68,
+      "sigma": 0.000128,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "NNBF",
+      "method_detail": "backflow on a Slater determinant (Ψ_SN)",
+      "method_as_published": "NNB",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Luo & Clark, Backflow Transformations via Neural Networks for Quantum Many-Body Wave Functions, Phys. Rev. Lett. 122, 226401 (2019), arXiv:1807.10770, doi:10.1103/PhysRevLett.122.226401",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:1807.10770 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.730 ± 8x10^-6",
+        "note": "Table III row '4x4, U/t=8, n=0.875', column NNB; version read: arXiv text (sources/1807.10770.txt); journal version (Phys. Rev. Lett. 122, 226401 (2019)) not read in this pass | Per-site. Caution: Table II gives NNB relative error 1.156% which implies about -0.733, not -0.730; likely different nh or a table inconsistency",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-12",
+          "scope": "value",
+          "method": "Phys. Rev. Lett. 122, 226401 (2019) published PDF + Supplemental Material (cached qmbl-runs/qmbl-verify-2026-09-29/sources/journal/, ETH subscription copy of 2026-10-03; the APS PDF/SM URLs return HTTP 401 from this machine on 2026-11-11), pypdf layout mode, re-extracted into the run's sources/ as Luo-Clark-PRL-122-226401{,-SM}.layout.txt; arXiv:1807.10770v2 (2019-06-12) pypdf layout mode; arXiv v1 (2018-07-27) has no SM tables (all these numbers first appear in v2)",
+          "location": "PRL SM Table II 'Finite size effect study of Neural Network Backflow', row '4 × 4, U/t=8, n=0.875', column 'NNB'",
+          "reported_as": "−0.730 ± 8 × 10−6",
+          "conversion": "-0.730 x 16 = -11.68; sigma 8e-6 x 16 = 1.28e-4",
+          "note": "Kept as printed (ruling 2026-11-12). The same paper's SM Table I prints the NNB relative error on this system as (1.156 ± 2 × 10−3)%, which against the exact -11.868 implies -0.7332 per site; -0.730 corresponds to 1.591%. One of the two cells is a misprint and the source does not say which; the discrepancy, 0.0032 per site, is 400 times the printed bar. Identical in arXiv:1807.10770v2 and the published SM.",
+          "source_entry": "RP2-arxiv-1807-10770#1 (qmbl-verify 2026-11-11, quoted; ambiguous, kept)"
+        }
+      },
+      "corrections": [
+        {
+          "field": "sigma",
+          "to": 0.000128,
+          "reported_as": "−0.730 ± 8 × 10−6",
+          "location": "PRL SM Table II, row '4 × 4, U/t=8, n=0.875', column 'NNB'",
+          "version_read": "Phys. Rev. Lett. 122, 226401 (2019) published PDF + Supplemental Material (cached qmbl-runs/qmbl-verify-2026-09-29/sources/journal/, ETH subscription copy of 2026-10-03; the APS PDF/SM URLs return HTTP 401 from this machine on 2026-11-11), pypdf layout mode, re-extracted into the run's sources/ as Luo-Clark-PRL-122-226401{,-SM}.layout.txt; arXiv:1807.10770v2 (2019-06-12) pypdf layout mode; arXiv v1 (2018-07-27) has no SM tables (all these numbers first appear in v2)",
+          "conversion": "8e-6 x 16 = 1.28e-4",
+          "checked_on": "2026-11-12",
+          "reason": "The printed bar, missing from the pass row, as for the other cells of the same table.",
+          "source_entry": "RP2-arxiv-1807-10770#1",
+          "from": null
+        },
+        {
+          "field": "method",
+          "to": "NNB",
+          "reported_as": "column 'NNB'",
+          "location": "PRL SM Table II, column 'NNB'",
+          "version_read": "Phys. Rev. Lett. 122, 226401 (2019) published PDF + Supplemental Material (cached qmbl-runs/qmbl-verify-2026-09-29/sources/journal/, ETH subscription copy of 2026-10-03; the APS PDF/SM URLs return HTTP 401 from this machine on 2026-11-11), pypdf layout mode, re-extracted into the run's sources/ as Luo-Clark-PRL-122-226401{,-SM}.layout.txt; arXiv:1807.10770v2 (2019-06-12) pypdf layout mode; arXiv v1 (2018-07-27) has no SM tables (all these numbers first appear in v2)",
+          "checked_on": "2026-11-12",
+          "reason": "The printed column name is 'NNB', as for the other sizes of the same table; 'neural network backflow, SN' was the reader's gloss (SM Sec. IV says the SN form was optimized on these systems).",
+          "source_entry": "RP2-arxiv-1807-10770#1",
+          "from": "NNB (neural network backflow, SN)"
+        }
+      ]
+    },
+    {
+      "energy": -11.744,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "NNBF",
+      "method_detail": "backflow on a Slater determinant (Ψ_SN); extrapolated: variance → 0",
+      "method_as_published": "NNB variance extrapolation",
+      "family": "backflow / Pfaffian",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "zero-variance or bond-dimension extrapolation; not an upper bound (assigned during source reading)",
+      "reference": "Luo & Clark, Backflow Transformations via Neural Networks for Quantum Many-Body Wave Functions, Phys. Rev. Lett. 122, 226401 (2019), arXiv:1807.10770, doi:10.1103/PhysRevLett.122.226401",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:1807.10770 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.734",
+        "note": "Table III row '4x4, U/t=8, n=0.875', column NNB variance extrapolation; version read: arXiv text (sources/1807.10770.txt); journal version (Phys. Rev. Lett. 122, 226401 (2019)) not read in this pass | Per-site; Table II variance-extrapolated error 1.101% consistent with -0.734",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "Phys. Rev. Lett. 122, 226401 (2019) published PDF + Supplemental Material (cached qmbl-runs/qmbl-verify-2026-09-29/sources/journal/, ETH subscription copy of 2026-10-03; the APS PDF/SM URLs return HTTP 401 from this machine on 2026-11-11), pypdf layout mode, re-extracted into the run's sources/ as Luo-Clark-PRL-122-226401{,-SM}.layout.txt; arXiv:1807.10770v2 (2019-06-12) pypdf layout mode; arXiv v1 (2018-07-27) has no SM tables (all these numbers first appear in v2)",
+          "location": "PRL SM Table II 'Finite size effect study of Neural Network Backflow' (= arXiv v2 Table III), row '4 × 4, U/t=8, n=0.875', column 'NNB variance extrapolation'",
+          "reported_as": "-0.734 (energy per site, no error bar)",
+          "conversion": "-0.734 x 16 = -11.744",
+          "note": "Value agrees in PRL SM and arXiv v2. SM Table I variance-extrapolated relative error 1.101% gives -0.73363, consistent. bound_type extrapolated correct (energy vs variance extrapolation of ΨSN, SM Fig. 5/10 right panels). PBC settled by the exact -11.868 comparison; Nf 7, U 8. Not a duplicate: no other extrapolated row on the instance.",
+          "source_entry": "RP2-arxiv-1807-10770#2"
+        }
+      }
+    },
+    {
+      "energy": -11.7776,
+      "sigma": 0.0016,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "CP-AFQMC",
+      "ansatz": "free electron",
+      "method_detail": "",
+      "method_as_published": "CP/FE",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-30",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-30",
+        "method": "source text of arXiv:1307.2147 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading; convention re-read 2026-11-29: implied",
+        "reported_as": "-0.7361(1)",
+        "note": "T I 4x4 (7,7,8) | implied: Table I caption: \"Computed ground-state energy per site (E/L) from CP ... compared with release-constraint (RC/SYM) and exact diagonalization results. ... The symmetry of the ground state is given in the last column.\" Column header \"(S2, Kx, Ky)\" with entries such as (0,2,2) on 4x4 and (0.75,0,1) on (Sec. I-II (Eq. 1 and text below it); Table I caption and last column; Fig. 4 caption); Normalisation is printed (caption: energy per site E/L, L = number of sites). Boundary is implied: the ground state is labelled by crystal momentum (Kx,Ky) with integer indices that run over the L-point Brillouin zone (Ky=2 on a 4-site side, Ky=1 on a 2-site side), which exists only for a translatio",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "peer_reviewed",
+          "to": true,
+          "reported_as": "-0.7361(1)",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (7, 7, 8), column CP/FE",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.7361 x 16 = -11.7776; sigma 0.0001 x 16 = 0.0016",
+          "checked_on": "2026-12-01",
+          "reason": "Published: Phys. Rev. B 88, 125132 (2013), DOI 10.1103/PhysRevB.88.125132 (arXiv abs page journal-ref 'Phys. Rev. B 88, 125132 (2013)'; Crossref title 'Symmetry in auxiliary-field quantum Monte Carlo calculations', authors Hao Shi, Shiwei Zhang, issued 2013-09-23). The publisher PDF was read. Value check passed: printed -0.7361(1) per site (E/L, t = 1) in all four versions; -0.7361 x 16 = -11.7776; sigma 0.0001 x 16 = 0.0016; stored energy -11.7776, sigma 0.0016. 4 x 4 torus, N_up = N_dn = 7, U = 8, t = 1, H = -t sum c+c + U sum n_up n_dn (Eq. 1): the paper's own ED column (-0.7418) equals QMBL's stored torus ED -0.7418022231 per site to its printed digits, which settles boundary, filling and the absence of a constant shift for this row. Row sits 5.70e-3 per site from the stored ED (57.0 sigma). Bound type projected: constrained-path AFQMC, mixed estimate Eq. 16, 'the mixed estimate in Eq. (16) is not variational' (Sec. II B). Method string matches the column header. Own computation.",
+          "source_entry": "RP1-arxiv-1307-2147#36",
+          "from": false
+        },
+        {
+          "field": "reference",
+          "to": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+          "reported_as": "-0.7361(1)",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (7, 7, 8), column CP/FE",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.7361 x 16 = -11.7776; sigma 0.0001 x 16 = 0.0016",
+          "checked_on": "2026-12-01",
+          "reason": "The bare arXiv id omits the journal version; format as the 2026-11-29 journal-reference corrections (authors, title, journal, arXiv id). Title, authors and venue from Crossref 10.1103/PhysRevB.88.125132 (2026-12-01). The instances' VarBench rows already cite the same paper by its APS link.",
+          "source_entry": "RP1-arxiv-1307-2147#37",
+          "from": "arXiv:1307.2147"
+        }
+      ]
+    },
+    {
+      "energy": -11.9376,
+      "sigma": 0.0016,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "CP-AFQMC",
+      "ansatz": "S² and K of the ground state",
+      "method_detail": "B1 irrep",
+      "method_as_published": "CP/SYM (footnote a: B1 symmetry also used in trial)",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-30",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-30",
+        "method": "source text of arXiv:1307.2147 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading; convention re-read 2026-11-29: implied",
+        "reported_as": "-0.7461(1)a",
+        "note": "T I 4x4 (7,7,8) | implied: Table I caption: \"Computed ground-state energy per site (E/L) from CP ... compared with release-constraint (RC/SYM) and exact diagonalization results. ... The symmetry of the ground state is given in the last column.\" Column header \"(S2, Kx, Ky)\" with entries such as (0,2,2) on 4x4 and (0.75,0,1) on (Sec. I-II (Eq. 1 and text below it); Table I caption and last column; Fig. 4 caption); Normalisation is printed (caption: energy per site E/L, L = number of sites). Boundary is implied: the ground state is labelled by crystal momentum (Kx,Ky) with integer indices that run over the L-point Brillouin zone (Ky=2 on a 4-site side, Ky=1 on a 2-site side), which exists only for a translatio",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "peer_reviewed",
+          "to": true,
+          "reported_as": "-0.7461(1)a",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (7, 7, 8), column CP/SYM",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.7461 x 16 = -11.9376; sigma 0.0001 x 16 = 0.0016",
+          "checked_on": "2026-12-01",
+          "reason": "Published: Phys. Rev. B 88, 125132 (2013), DOI 10.1103/PhysRevB.88.125132 (arXiv abs page journal-ref 'Phys. Rev. B 88, 125132 (2013)'; Crossref title 'Symmetry in auxiliary-field quantum Monte Carlo calculations', authors Hao Shi, Shiwei Zhang, issued 2013-09-23). The publisher PDF was read. Value check passed: printed -0.7461(1)a per site (E/L, t = 1) in all four versions; -0.7461 x 16 = -11.9376; sigma 0.0001 x 16 = 0.0016; stored energy -11.9376, sigma 0.0016. 4 x 4 torus, N_up = N_dn = 7, U = 8, t = 1, H = -t sum c+c + U sum n_up n_dn (Eq. 1): the paper's own ED column (-0.7418) equals QMBL's stored torus ED -0.7418022231 per site to its printed digits, which settles boundary, filling and the absence of a constant shift for this row. Row sits -4.30e-3 per site from the stored ED (-43.0 sigma). Bound type projected: constrained-path AFQMC, mixed estimate Eq. 16, 'the mixed estimate in Eq. (16) is not variational' (Sec. II B). Method string matches the column header and its footnote (Table I footnote a: B1 symmetry is also used in |psi_T>). Own computation.",
+          "source_entry": "RP1-arxiv-1307-2147#38",
+          "from": false
+        },
+        {
+          "field": "reference",
+          "to": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+          "reported_as": "-0.7461(1)a",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (7, 7, 8), column CP/SYM",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.7461 x 16 = -11.9376; sigma 0.0001 x 16 = 0.0016",
+          "checked_on": "2026-12-01",
+          "reason": "The bare arXiv id omits the journal version; format as the 2026-11-29 journal-reference corrections (authors, title, journal, arXiv id). Title, authors and venue from Crossref 10.1103/PhysRevB.88.125132 (2026-12-01). The instances' VarBench rows already cite the same paper by its APS link.",
+          "source_entry": "RP1-arxiv-1307-2147#39",
+          "from": "arXiv:1307.2147"
+        }
+      ]
+    },
+    {
+      "energy": -11.8672,
+      "sigma": 0.0128,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "CP-AFQMC",
+      "ansatz": "S² and K of the ground state",
+      "method_detail": "constraint release",
+      "method_as_published": "RC/SYM",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-30",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-30",
+        "method": "source text of arXiv:1307.2147 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading; convention re-read 2026-11-29: implied",
+        "reported_as": "-0.7417(8)",
+        "note": "T I 4x4 (7,7,8) | implied: Table I caption: \"Computed ground-state energy per site (E/L) from CP ... compared with release-constraint (RC/SYM) and exact diagonalization results. ... The symmetry of the ground state is given in the last column.\" Column header \"(S2, Kx, Ky)\" with entries such as (0,2,2) on 4x4 and (0.75,0,1) on (Sec. I-II (Eq. 1 and text below it); Table I caption and last column; Fig. 4 caption); Normalisation is printed (caption: energy per site E/L, L = number of sites). Boundary is implied: the ground state is labelled by crystal momentum (Kx,Ky) with integer indices that run over the L-point Brillouin zone (Ky=2 on a 4-site side, Ky=1 on a 2-site side), which exists only for a translatio",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "peer_reviewed",
+          "to": true,
+          "reported_as": "-0.7417(8)",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (7, 7, 8), column RC/SYM",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.7417 x 16 = -11.8672; sigma 0.0008 x 16 = 0.0128",
+          "checked_on": "2026-12-01",
+          "reason": "Published: Phys. Rev. B 88, 125132 (2013), DOI 10.1103/PhysRevB.88.125132 (arXiv abs page journal-ref 'Phys. Rev. B 88, 125132 (2013)'; Crossref title 'Symmetry in auxiliary-field quantum Monte Carlo calculations', authors Hao Shi, Shiwei Zhang, issued 2013-09-23). The publisher PDF was read. Value check passed: printed -0.7417(8) per site (E/L, t = 1) in all four versions; -0.7417 x 16 = -11.8672; sigma 0.0008 x 16 = 0.0128; stored energy -11.8672, sigma 0.0128. 4 x 4 torus, N_up = N_dn = 7, U = 8, t = 1, H = -t sum c+c + U sum n_up n_dn (Eq. 1): the paper's own ED column (-0.7418) equals QMBL's stored torus ED -0.7418022231 per site to its printed digits, which settles boundary, filling and the absence of a constant shift for this row. Row sits 1.02e-4 per site from the stored ED (0.1 sigma). Bound type projected: release-constraint (RC) from a CP population, mixed estimator Eq. 17, 'The RC energy will asymptotically converge to the exact ground-state energy. However, it can converge from below or above' (Sec. II C); RULES.md 4 lists constraint-release schemes as projected. Method string matches the column header. Own computation.",
+          "source_entry": "RP1-arxiv-1307-2147#40",
+          "from": false
+        },
+        {
+          "field": "reference",
+          "to": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+          "reported_as": "-0.7417(8)",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (7, 7, 8), column RC/SYM",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.7417 x 16 = -11.8672; sigma 0.0008 x 16 = 0.0128",
+          "checked_on": "2026-12-01",
+          "reason": "The bare arXiv id omits the journal version; format as the 2026-11-29 journal-reference corrections (authors, title, journal, arXiv id). Title, authors and venue from Crossref 10.1103/PhysRevB.88.125132 (2026-12-01). The instances' VarBench rows already cite the same paper by its APS link.",
+          "source_entry": "RP1-arxiv-1307-2147#41",
+          "from": "arXiv:1307.2147"
+        }
+      ]
+    },
+    {
+      "energy": -11.86884,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "exact diagonalization",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "Liao, Wang, He & Lu, Optimization dynamics of Transformer backflow neural quantum states for the two-dimensional Hubbard model, arXiv:2607.14875 (no journal reference on the arXiv abs page)",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-12-01",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-01",
+        "method": "source text of arXiv:2607.14875 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading 2026-12-01",
+        "reported_as": "-11.86884 (E_ref, total energy)",
+        "note": "sources/2607.14875.txt line 305 (Table I caption area, two-column text): 'For the main 4x4 doped PBC benchmark at U = 8 and Ne = 14, we use E_ref = -11.86884, which is from exact diagonalization.' Lines 65-71 (4x4 cluster, PBC, doped regime Ne = 14, 1/8 hole doping); Hamiltonian Eq. (1) lines 102-111 with t, t', U. | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). 4x4 PBC, Ne = 14 printed, U = 8; t' = 0 printed ('system at t' = 0', line ~66-68), t = 1 implied by U = 8 as a bare number (same convention as the other rows of the instance). Spin split not printed. Only one reading: the ground state of 14 electrons (an even number, integer total spin) always has an S_z = 0 component, so the lowest 14-electron energy equals the minimum of the (N_up, N_dn) = (7,7) sector. Total energy; eps = -11.86884 / 16 = -0.7418025 (exact decimal division by 16).",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -11.8688,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "ED",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-12-01",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-01",
+        "method": "source text of arXiv:1307.2147 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading 2026-12-01",
+        "reported_as": "-0.7418",
+        "note": "sources/1307.2147.txt line 740, Table I, row '4 x 4 (7,7,8)', column ED = -0.7418 (same cell in sources/1307.2147-layout.txt line 752). | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). (N_up, N_dn, U) = (7,7,8) printed; per site; boundary implied periodic: -0.7418 x 16 = -11.8688 agrees with the periodic -11.86884 of arXiv:2607.14875 and -0.7418 of arXiv:2606.00924 (PBC printed there). Loader multiplies by 16.",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -11.8688,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": 24.5,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "ED",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "Zhou, Zhou & Liu, Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924 (no journal reference on the arXiv abs page)",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-12-01",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-01",
+        "method": "source text of arXiv:2606.00924 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading 2026-12-01",
+        "reported_as": "-0.7418",
+        "note": "sources/2606.00924.txt line 717 ('relative error of 2e-3 compared to the exact diagonalization (ED) result -0.7418') and Table III row E, column ED, line 726; caption lines 721-722: 'Energy per site for the 4x4 Hubbard model at filling nh = 0.125 and U = 8 under periodic boundary conditions ... ED is the exact diagonalization result.' | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). 4x4, periodic boundary conditions, nh = 0.125 (= 2 holes, 14 electrons, arithmetic on a printed number), U = 8 printed; per site. Spin split not printed; same S_z = 0 argument as the arXiv:2607.14875 row. The 7_8 rows of this paper already in data/ (VMC) use the same reading.",
+        "secondary_of": null
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-11",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 2,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen. Energies from: arXiv:2111.10420, arXiv:2606.00924."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2510.26906",
+        "arXiv:1807.10770",
+        "arXiv:1209.1858",
+        "arXiv:1311.5038",
+        "arXiv:2310.05715",
+        "arXiv:1304.2630",
+        "arXiv:1903.06713",
+        "arXiv:2005.14142",
+        "arXiv:0905.3898",
+        "arXiv:cond-mat/9707123",
+        "arXiv:1906.00463"
+      ],
+      "found": 1,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen. Energies from: arXiv:1807.10770."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "citation screen of ketboard-hubbard: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 2,
+      "note": "5 citing works, 5 on arXiv, 5 fetched; 5 read in full, 0 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2111.10420, arXiv:2606.00924."
+    }
+  ],
+  "url": "https://qmbl.org/i/Hubbard/square_16_P_7_8/",
+  "per_site_divisor": 16,
+  "per_site_label": "E/site",
+  "best": {
+    "exact": {
+      "energy": -11.86884,
+      "sigma": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "reference": "Liao, Wang, He & Lu, Optimization dynamics of Transformer backflow neural quantum states for the two-dimensional Hubbard model, arXiv:2607.14875 (no journal reference on the arXiv abs page)",
+      "bound_type": "exact",
+      "energy_per_site": -0.7418025
+    },
+    "variational": {
+      "energy": -11.86832,
+      "sigma": 0.0008,
+      "method": "VMC",
+      "ansatz": "HFPS",
+      "method_detail": "GCNN",
+      "reference": "A. Chen, Z.-Q. Wan, A. Sengupta, A. Georges & C. Roth, Neural Network-Augmented Pfaffian Wave-functions for Scalable Simulations of Interacting Fermions, Proc. Natl. Acad. Sci. 123, e2535288123 (2026), arXiv:2507.10705, doi:10.1073/pnas.2535288123",
+      "bound_type": "variational",
+      "energy_per_site": -0.74177
+    },
+    "projected": {
+      "energy": -11.8672,
+      "sigma": 0.0128,
+      "method": "CP-AFQMC",
+      "ansatz": "S² and K of the ground state",
+      "method_detail": "constraint release",
+      "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+      "bound_type": "projected",
+      "energy_per_site": -0.7417
+    },
+    "extrapolated": {
+      "energy": -11.744,
+      "sigma": null,
+      "method": "VMC",
+      "ansatz": "NNBF",
+      "method_detail": "backflow on a Slater determinant (Ψ_SN); extrapolated: variance → 0",
+      "reference": "Luo & Clark, Backflow Transformations via Neural Networks for Quantum Many-Body Wave Functions, Phys. Rev. Lett. 122, 226401 (2019), arXiv:1807.10770, doi:10.1103/PhysRevLett.122.226401",
+      "bound_type": "extrapolated",
+      "energy_per_site": -0.734
+    },
+    "approximate": null,
+    "below_exact": [
+      {
+        "energy": -11.9376,
+        "sigma": 0.0016,
+        "method": "CP-AFQMC",
+        "ansatz": "S² and K of the ground state",
+        "method_detail": "B1 irrep",
+        "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+        "bound_type": "projected",
+        "energy_per_site": -0.7461
+      }
+    ]
+  },
+  "no_best_reason": null,
+  "record": {
+    "energy": -11.86884,
+    "sigma": null,
+    "method": "ED",
+    "ansatz": null,
+    "method_detail": "",
+    "reference": "Liao, Wang, He & Lu, Optimization dynamics of Transformer backflow neural quantum states for the two-dimensional Hubbard model, arXiv:2607.14875 (no journal reference on the arXiv abs page)",
+    "bound_type": "exact",
+    "energy_per_site": -0.7418025
+  },
+  "no_record_reason": null
+}
