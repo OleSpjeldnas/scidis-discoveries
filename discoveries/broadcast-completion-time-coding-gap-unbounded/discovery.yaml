@@ -1,0 +1,16 @@
+id: broadcast-completion-time-coding-gap-unbounded
+title: "An unbounded completion-time coding gap for undirected broadcast"
+version: "1.0.0"
+published: 2026-12-19
+status: active
+category: research-result
+fields: [information-theory, graph-theory]
+review_status: internally-reviewed
+summary: An explicit graph family separates coding from fixed-index routing by an unbounded factor in synchronous broadcast.
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For each integer h ≥ 1, an explicit connected simple undirected graph on n vertices has a broadcast instance with coding completion time at most 14h and fixed-index routing completion time at least 2h² for every packet width B ≥ ⌈log₂ n⌉."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
