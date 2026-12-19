@@ -4,7 +4,7 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-19
 
-- Published `equal-burst-relay-nonadaptive-strict-converse`, a strict rate ceiling for equal-burst zero-error non-adaptive relaying.
+- Published `equal-burst-relay-nonadaptive-strict-converse`, a strict rate ceiling for equal-burst zero-error non-adaptive relaying. Counts toward the missed 2026-12-17 batch (1 of 4).
 
 ## [0.1.0] - 2026-12-17
 
