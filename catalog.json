@@ -1,5 +1,5 @@
 {
-  "count": 11,
+  "count": 12,
   "discoveries": [
     {
       "category": "research-result",
@@ -160,6 +160,36 @@
       "status": "active",
       "summary": "For every integer n \u2265 10, some total n-bit Boolean function requires at least n/2 + \u221an/4 quantum bit queries at worst-case error at most 1/12000. The lower bound is formalized in Lean 4.",
       "title": "A square-root quantum query lower bound above n/2 for total Boolean functions",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For each integer h \u2265 1, an explicit connected simple undirected graph on n vertices has a broadcast instance with coding completion time at most 14h and fixed-index routing completion time at least 2h\u00b2 for every packet width B \u2265 \u2308log\u2082 n\u2309."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "information-theory",
+        "graph-theory"
+      ],
+      "id": "broadcast-completion-time-coding-gap-unbounded",
+      "path": "discoveries/broadcast-completion-time-coding-gap-unbounded",
+      "published": "2026-12-19",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "An explicit graph family separates coding from fixed-index routing by an unbounded factor in synchronous broadcast.",
+      "title": "An unbounded completion-time coding gap for undirected broadcast",
       "version": "1.0.0"
     },
     {

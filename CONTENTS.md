@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 11
-- **Total claims:** 33
-- **By category:** `research-result`: 11
-- **By status:** `active`: 11
+- **Discoveries:** 12
+- **Total claims:** 34
+- **By category:** `research-result`: 12
+- **By status:** `active`: 12
 
 ## By Field
 
@@ -30,7 +30,9 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `formal-verification` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `research-result` | 2026-12-17 | `active` | 4 |
 | `formal-verification` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
 | `formal-verification` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `graph-theory` | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `group-testing` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `information-theory` | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `information-theory` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `research-result` | 2026-12-19 | `active` | 2 |
 | `linear-matrix-inequalities` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `optimization` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
@@ -59,6 +61,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `T1` | 2026-12-17 |
 | `analytical-proof` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `T2` | 2026-12-17 |
 | `analytical-proof` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `T1` | 2026-12-17 |
+| `analytical-proof` | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `T1` | 2026-12-19 |
 | `analytical-proof` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `A1`, `N1` | 2026-12-17 |
 | `analytical-proof` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `T1` | 2026-12-19 |
 | `analytical-proof` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `T2` | 2026-12-17 |
@@ -75,6 +78,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-19 | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `information-theory`, `streaming-codes` | `analytical-proof`, `exact-computation` | `1.0.0` |
+| 2026-12-19 | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `information-theory`, `graph-theory` | `analytical-proof` | `1.0.0` |
 | 2026-12-17 | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `control-theory`, `switched-systems`, `linear-matrix-inequalities` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-17 | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `theoretical-computer-science`, `circuit-complexity`, `formal-verification` | `lean-formalized` | `1.0.0` |
 | 2026-12-17 | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `optimization`, `polynomial-optimization`, `sum-of-squares`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
