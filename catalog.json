@@ -1,5 +1,5 @@
 {
-  "count": 12,
+  "count": 14,
   "discoveries": [
     {
       "category": "research-result",
@@ -480,6 +480,36 @@
     },
     {
       "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For each k \u2265 1, the constructed finite binary class with reflexive perturbations has full-degree dimension exactly k and orientation dimension between 1 and 3, both attained maxima. For all natural B and k with 3B < k, B times the orientation dimension of the construction is less than k."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "learning-theory",
+        "combinatorics"
+      ],
+      "id": "robust-pac-full-degree-dimension-separation",
+      "path": "discoveries/robust-pac-full-degree-dimension-separation",
+      "published": "2026-12-19",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "An explicit finite construction separates two dimensions of the robust one-inclusion graph.",
+      "title": "Full-degree and orientation dimensions can separate in robust learning",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 3,
       "claims": [
         {
@@ -575,6 +605,36 @@
       "status": "active",
       "summary": "Mode-independent robust feedback stabilizability (RFS) of any discrete-time switched linear system under arbitrary switching implies strict feasibility of the source-indexed De Bruijn LMIs (13) at every order l >= T, where T is a uniform basis-contraction horizon, settling Conjecture 1 of Della Rossa, Alves Lima, Jungers, and Jungers (Automatica 2024). The proof is elementary and hand-written (not machine-checked), and an analogous mode-dependent implication conflicts with a Remark 5 citation to an uninspected paywalled paper (Lee and Khargonekar 2009).",
       "title": "Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "Under the Satisfiability Hypothesis, for fixed \u03b2, \u03b3, \u03c4 \u2265 0 with \u03b2 + 2\u03b3 + \u03c4 < 1, no deterministic algorithm with time 2^{O((log n)^{1+\u03c4})} always achieves cost ratio 2^{O((log n)^\u03b2)} and root-radius stretch O((log n)^\u03b3) on feasible unit-length undirected spanning-tree instances with positive integer costs at most n\u00b2+1."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "approximation-algorithms",
+        "graph-theory"
+      ],
+      "id": "undirected-length-constrained-spanning-tree-sh-cost-stretch-hardness",
+      "path": "discoveries/undirected-length-constrained-spanning-tree-sh-cost-stretch-hardness",
+      "published": "2026-12-19",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "A conditional hardness region connects runtime, cost approximation and radius stretch for undirected spanning trees.",
+      "title": "Cost, time and length slack for undirected spanning trees",
       "version": "1.0.0"
     }
   ],

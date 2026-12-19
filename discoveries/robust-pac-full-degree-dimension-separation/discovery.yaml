@@ -1,0 +1,20 @@
+id: robust-pac-full-degree-dimension-separation
+title: "Full-degree and orientation dimensions can separate in robust learning"
+version: "1.0.0"
+published: 2026-12-19
+status: active
+category: research-result
+fields: [learning-theory, combinatorics]
+review_status: internally-reviewed
+summary: An explicit finite construction separates two dimensions of the robust one-inclusion graph.
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For each k ≥ 1, the constructed finite binary class with reflexive perturbations has full-degree dimension exactly k and orientation dimension between 1 and 3, both attained maxima. For all natural B and k with 3B < k, B times the orientation dimension of the construction is less than k."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: RobustPacSeparation
+        declaration: RobustPacSeparation.main_theorem
+        allowed_axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+name = "robust-pac-separation"
+defaultTargets = ["RobustPacSeparation"]
+
+[[lean_lib]]
+name = "RobustPacSeparation"

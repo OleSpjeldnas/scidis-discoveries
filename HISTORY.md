@@ -5,6 +5,9 @@ All repository releases, newly published discoveries, corrections, retractions, 
 ## 2026-12-19
 
 - Published `equal-burst-relay-nonadaptive-strict-converse`, a strict rate ceiling for equal-burst zero-error non-adaptive relaying. Counts toward the missed 2026-12-17 batch (1 of 4).
+- Published `broadcast-completion-time-coding-gap-unbounded`. Counts toward the missed 2026-12-17 batch (2 of 4).
+- Published `undirected-length-constrained-spanning-tree-sh-cost-stretch-hardness`. Counts toward the missed 2026-12-17 batch (3 of 4).
+- Published `robust-pac-full-degree-dimension-separation`. Counts toward the missed 2026-12-17 batch (4 of 4).
 
 ## [0.1.0] - 2026-12-17
 

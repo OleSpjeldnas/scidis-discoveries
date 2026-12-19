@@ -1,0 +1,16 @@
+id: undirected-length-constrained-spanning-tree-sh-cost-stretch-hardness
+title: "Cost, time and length slack for undirected spanning trees"
+version: "1.0.0"
+published: 2026-12-19
+status: active
+category: research-result
+fields: [approximation-algorithms, graph-theory]
+review_status: internally-reviewed
+summary: A conditional hardness region connects runtime, cost approximation and radius stretch for undirected spanning trees.
+claims:
+  - id: T1
+    kind: theorem
+    statement: "Under the Satisfiability Hypothesis, for fixed β, γ, τ ≥ 0 with β + 2γ + τ < 1, no deterministic algorithm with time 2^{O((log n)^{1+τ})} always achieves cost ratio 2^{O((log n)^β)} and root-radius stretch O((log n)^γ) on feasible unit-length undirected spanning-tree instances with positive integer costs at most n²+1."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
