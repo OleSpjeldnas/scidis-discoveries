@@ -1,0 +1,27 @@
+id: equal-burst-relay-nonadaptive-strict-converse
+title: "A strict rate ceiling for non-adaptive equal-burst relay streaming"
+version: "1.0.0"
+published: 2026-12-19
+status: active
+category: research-result
+fields: [information-theory, streaming-codes]
+review_status: internally-reviewed
+summary: A packet-size-independent positive gap below the adaptive benchmark for fixed-rate non-adaptive equal-burst relaying with nondivisible delay.
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      Every zero-error fixed-rate non-adaptive three-node streaming code in the equal-burst sliding-window model with integers b≥2, p≥1, 0<q<b, and T=(p+1)b+q satisfies R≤bp(p+1)/(b(p+1)^2-q). The gap to (T-b)/T is q(b-q)/(T[b(p+1)^2-q])>0, uniformly over packet sizes.
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        description: Entropy proof using shifted prefixes, single-burst tests and a telescoping average in Section 4.
+  - id: C1
+    kind: construction
+    statement: Exact arithmetic checks the gap identity on a degree-sufficient grid and checks 65,536 finite entropy cases and 6,480 burst-index cases.
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/check.py"]
+        expected:
+          stdout_regex: '"index_checks": 6480, "positive_gaps": 1440'

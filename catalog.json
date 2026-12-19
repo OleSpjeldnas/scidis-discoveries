@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 11,
   "discoveries": [
     {
       "category": "research-result",
@@ -264,6 +264,46 @@
       "status": "active",
       "summary": "A random-Pauli Choi-state tester distinguishes third-level qubit Clifford-hierarchy unitaries from far instances using a dimension-independent number of forward queries. Lean checks the algebraic and moment bounds with explicit hypotheses, and the manuscript derives the circuit and connects the hypotheses to the cited results.",
       "title": "Forward-only testing for the third qubit Clifford-hierarchy level",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "Every zero-error fixed-rate non-adaptive three-node streaming code in the equal-burst sliding-window model with integers b\u22652, p\u22651, 0<q<b, and T=(p+1)b+q satisfies R\u2264bp(p+1)/(b(p+1)^2-q). The gap to (T-b)/T is q(b-q)/(T[b(p+1)^2-q])>0, uniformly over packet sizes."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "Exact arithmetic checks the gap identity on a degree-sufficient grid and checks 65,536 finite entropy cases and 6,480 burst-index cases."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "information-theory",
+        "streaming-codes"
+      ],
+      "id": "equal-burst-relay-nonadaptive-strict-converse",
+      "path": "discoveries/equal-burst-relay-nonadaptive-strict-converse",
+      "published": "2026-12-19",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "A packet-size-independent positive gap below the adaptive benchmark for fixed-rate non-adaptive equal-burst relaying with nondivisible delay.",
+      "title": "A strict rate ceiling for non-adaptive equal-burst relay streaming",
       "version": "1.0.0"
     },
     {
