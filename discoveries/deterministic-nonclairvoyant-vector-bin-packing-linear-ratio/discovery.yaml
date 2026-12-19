@@ -1,0 +1,20 @@
+id: deterministic-nonclairvoyant-vector-bin-packing-linear-ratio
+title: "An additive competitive ratio for nonclairvoyant dynamic vector bin packing"
+version: "1.0.0"
+published: 2026-12-19
+status: active
+category: research-result
+fields: [online-algorithms, scheduling]
+review_status: internally-reviewed
+summary: "A deterministic policy can pack arriving vector jobs without knowing their departure times. For rational inputs its formal competitive bound grows additively with dimension and the maximum-to-minimum lifetime ratio."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every dimension d, there exists a deterministic causal policy that, on every valid rational instance with lifetimes in [m,M] and each valid migratory schedule, yields a feasible irrevocable assignment and total usage at most (80d+256M/m) times the schedule’s active-bin usage sampled at the left endpoint of each canonical event cell."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: DLMain
+        declaration: DVBP.exists_deterministic_linear_policy
+        allowed_axioms: [propext, Classical.choice, Quot.sound]

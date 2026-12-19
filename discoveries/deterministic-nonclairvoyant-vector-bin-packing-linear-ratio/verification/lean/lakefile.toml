@@ -1,0 +1,30 @@
+name = "dvbp-deterministic-linear"
+version = "0.1.0"
+defaultTargets = ["DLMain"]
+
+[[lean_lib]]
+name = "DLDefs"
+
+[[lean_lib]]
+name = "DLRat"
+
+[[lean_lib]]
+name = "DLList"
+
+[[lean_lib]]
+name = "DLGrid"
+
+[[lean_lib]]
+name = "DLPool"
+
+[[lean_lib]]
+name = "DLAlg"
+
+[[lean_lib]]
+name = "DLInv"
+
+[[lean_lib]]
+name = "DLCost"
+
+[[lean_lib]]
+name = "DLMain"

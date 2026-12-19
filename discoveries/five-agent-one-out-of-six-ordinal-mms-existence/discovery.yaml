@@ -1,0 +1,20 @@
+id: five-agent-one-out-of-six-ordinal-mms-existence
+title: "A one-out-of-six maximin share for five agents"
+version: "1.0.0"
+published: 2026-12-19
+status: active
+category: research-result
+fields: [fair-division, combinatorics]
+review_status: internally-reviewed
+summary: "Five agents can divide a finite set of indivisible goods so that each receives her one-out-of-six maximin share. Each agent may value the same items differently, and an item can go to only one agent."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every finite set of indivisible goods and five nonnegative additive valuations, there is a complete partition into five bundles in which each agent receives at least her one-out-of-six maximin share."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: OrdinalMMS5
+        declaration: OrdinalMMS5.five_agent_one_out_of_six_mms
+        allowed_axioms: [propext, Classical.choice, Quot.sound]

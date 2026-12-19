@@ -36,3 +36,11 @@ srcDir = "discoveries/single-head-attention-circuit-lower-bound/verification/lea
 [[lean_lib]]
 name = "BooleanQuantumQueryLB"
 srcDir = "discoveries/boolean-quantum-query-lower-bound/verification/lean"
+
+[[lean_lib]]
+name = "OrdinalMMS5"
+srcDir = "discoveries/five-agent-one-out-of-six-ordinal-mms-existence/verification/lean"
+
+[[lean_lib]]
+name = "BoxSimplex"
+srcDir = "discoveries/box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound/verification/lean"

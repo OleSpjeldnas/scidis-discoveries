@@ -1,5 +1,5 @@
 {
-  "count": 14,
+  "count": 18,
   "discoveries": [
     {
       "category": "research-result",
@@ -170,6 +170,36 @@
           "id": "T1",
           "kind": "theorem",
           "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every real 0 < \u03b5 < 1/3, there exist natural n, d and T with n,d \u2264 \u03b5\u207b\u00b2 and T \u2265 1/(3\u03b5)\u22121 such that each deterministic algorithm making exactly T two-sided matrix-vector queries fails to produce an \u03b5-suboptimal box strategy on some real n-by-d matrix whose row \u2113\u2081 norms are at most one."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "optimization",
+        "oracle-complexity"
+      ],
+      "id": "box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound",
+      "path": "discoveries/box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound",
+      "published": "2026-12-19",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "In a box-simplex matrix game, even exact access to a matrix and its transpose through vector products can require order 1/\u03b5 deterministic queries to find a strategy within \u03b5 of optimal.",
+      "title": "A deterministic two-sided matrix-vector query lower bound for box-simplex games",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
             "analytical-proof"
           ],
           "paper_anchor": "#t1",
@@ -298,6 +328,36 @@
     },
     {
       "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every dimension d, there exists a deterministic causal policy that, on every valid rational instance with lifetimes in [m,M] and each valid migratory schedule, yields a feasible irrevocable assignment and total usage at most (80d+256M/m) times the schedule\u2019s active-bin usage sampled at the left endpoint of each canonical event cell."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "online-algorithms",
+        "scheduling"
+      ],
+      "id": "deterministic-nonclairvoyant-vector-bin-packing-linear-ratio",
+      "path": "discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio",
+      "published": "2026-12-19",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "A deterministic policy can pack arriving vector jobs without knowing their departure times. For rational inputs its formal competitive bound grows additively with dimension and the maximum-to-minimum lifetime ratio.",
+      "title": "An additive competitive ratio for nonclairvoyant dynamic vector bin packing",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 2,
       "claims": [
         {
@@ -334,6 +394,36 @@
       "status": "active",
       "summary": "A packet-size-independent positive gap below the adaptive benchmark for fixed-rate non-adaptive equal-burst relaying with nondivisible delay.",
       "title": "A strict rate ceiling for non-adaptive equal-burst relay streaming",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every finite set of indivisible goods and five nonnegative additive valuations, there is a complete partition into five bundles in which each agent receives at least her one-out-of-six maximin share."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "fair-division",
+        "combinatorics"
+      ],
+      "id": "five-agent-one-out-of-six-ordinal-mms-existence",
+      "path": "discoveries/five-agent-one-out-of-six-ordinal-mms-existence",
+      "published": "2026-12-19",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Five agents can divide a finite set of indivisible goods so that each receives her one-out-of-six maximin share. Each agent may value the same items differently, and an item can go to only one agent.",
+      "title": "A one-out-of-six maximin share for five agents",
       "version": "1.0.0"
     },
     {
@@ -506,6 +596,36 @@
       "status": "active",
       "summary": "An explicit finite construction separates two dimensions of the robust one-inclusion graph.",
       "title": "Full-degree and orientation dimensions can separate in robust learning",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For any language over a finite alphabet satisfying the encoded infix-free and chain conditions and having a nonbipartite endpoint graph, there exist a finite gadget \u0393 and a natural c such that each loopless n-vertex edge list E encodes to a duplicate-free database of size n+|E|\u00b7|\u0393.D| with a vertex cover of size at most r exactly when the database has set resilience at most r+c|E|, for every natural r."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "databases",
+        "computational-complexity"
+      ],
+      "id": "rpq-resilience-nonbipartite-chain-language-np-hard",
+      "path": "discoveries/rpq-resilience-nonbipartite-chain-language-np-hard",
+      "published": "2026-12-19",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For a class of regular path queries, a nonbipartite endpoint graph gives a uniform reduction from Vertex Cover to the problem of deleting as few facts as possible to make the query false.",
+      "title": "Vertex-cover reductions for nonbipartite chain-query resilience",
       "version": "1.0.0"
     },
     {

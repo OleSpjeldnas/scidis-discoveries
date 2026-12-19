@@ -1,0 +1,20 @@
+id: rpq-resilience-nonbipartite-chain-language-np-hard
+title: "Vertex-cover reductions for nonbipartite chain-query resilience"
+version: "1.0.0"
+published: 2026-12-19
+status: active
+category: research-result
+fields: [databases, computational-complexity]
+review_status: internally-reviewed
+summary: "For a class of regular path queries, a nonbipartite endpoint graph gives a uniform reduction from Vertex Cover to the problem of deleting as few facts as possible to make the query false."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For any language over a finite alphabet satisfying the encoded infix-free and chain conditions and having a nonbipartite endpoint graph, there exist a finite gadget Γ and a natural c such that each loopless n-vertex edge list E encodes to a duplicate-free database of size n+|E|·|Γ.D| with a vertex cover of size at most r exactly when the database has set resilience at most r+c|E|, for every natural r."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: ChainResilience
+        declaration: ChainResilience.conjecture_7_4
+        allowed_axioms: [propext, Classical.choice, Quot.sound]

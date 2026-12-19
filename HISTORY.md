@@ -8,6 +8,10 @@ All repository releases, newly published discoveries, corrections, retractions, 
 - Published `broadcast-completion-time-coding-gap-unbounded`. Counts toward the missed 2026-12-17 batch (2 of 4).
 - Published `undirected-length-constrained-spanning-tree-sh-cost-stretch-hardness`. Counts toward the missed 2026-12-17 batch (3 of 4).
 - Published `robust-pac-full-degree-dimension-separation`. Counts toward the missed 2026-12-17 batch (4 of 4).
+- Published `five-agent-one-out-of-six-ordinal-mms-existence`, a complete one-out-of-six fair allocation for five agents. Counts toward the missed 2026-12-18 batch (1 of 4).
+- Published `box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound`, a deterministic lower bound for two-sided matrix-vector queries. Counts toward the missed 2026-12-18 batch (2 of 4).
+- Published `rpq-resilience-nonbipartite-chain-language-np-hard`, a uniform reduction from Vertex Cover to chain-query resilience. Counts toward the missed 2026-12-18 batch (3 of 4).
+- Published `deterministic-nonclairvoyant-vector-bin-packing-linear-ratio`, an additive deterministic competitive bound for nonclairvoyant vector packing. Counts toward the missed 2026-12-18 batch (4 of 4).
 
 ## [0.1.0] - 2026-12-17
 
