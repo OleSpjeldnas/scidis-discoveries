@@ -1,0 +1,25 @@
+id: cryoem-equal-shell-projected-third-moment-generic-identifiability
+title: "Four equal shells suffice for generic cryo-EM identifiability"
+version: "1.0.0"
+published: 2026-12-20
+status: active
+category: research-result
+fields: [cryo-em, inverse-problems, invariant-theory]
+review_status: internally-reviewed
+summary: "Four common shells suffice at every bandlimit for generic identification from three projected moments."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every harmonic bandlimit L ≥ 2 and every common radial shell count K ≥ 4, the first three projected population moments under uniform viewing rotations determine a real spherical-shell volume outside a proper real-algebraic subset up to a single global O(3) transformation, even among nongeneric competitors."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+  - id: C1
+    kind: construction
+    statement: "The explicit three-shell Jacobian has nullity three at each of two rational scaling parameters for bandlimits 2 through 5."
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_certificates.py"]
+        expected:
+          stdout_exact: "All eight exact Jacobian rank checks passed."

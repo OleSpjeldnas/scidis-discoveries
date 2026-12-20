@@ -4,6 +4,7 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-20
 
+- Published `cryoem-equal-shell-projected-third-moment-generic-identifiability`, a four-shell identifiability theorem for projected population moments.
 - Revised `balla-odd-reciprocal-counterexample` to 1.0.1. Corrected the Balla–Bucić reference and clarified how existing bounds apply.
 - Revised `mr-grid-h2-single-exponential` to 1.0.1. The lower bound uses the square root of the one-parity field size. The exponential threshold is unchanged.
 - Revised `box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound` to 1.0.1. Added the oracle comparison, full resisting-oracle argument and review provenance.

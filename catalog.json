@@ -1,5 +1,5 @@
 {
-  "count": 18,
+  "count": 19,
   "discoveries": [
     {
       "category": "research-result",
@@ -324,6 +324,47 @@
       "status": "active",
       "summary": "A random-Pauli Choi-state tester distinguishes third-level qubit Clifford-hierarchy unitaries from far instances using a dimension-independent number of forward queries. Lean checks the algebraic and moment bounds with explicit hypotheses, and the manuscript derives the circuit and connects the hypotheses to the cited results.",
       "title": "Forward-only testing for the third qubit Clifford-hierarchy level",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every harmonic bandlimit L \u2265 2 and every common radial shell count K \u2265 4, the first three projected population moments under uniform viewing rotations determine a real spherical-shell volume outside a proper real-algebraic subset up to a single global O(3) transformation, even among nongeneric competitors."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "The explicit three-shell Jacobian has nullity three at each of two rational scaling parameters for bandlimits 2 through 5."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "cryo-em",
+        "inverse-problems",
+        "invariant-theory"
+      ],
+      "id": "cryoem-equal-shell-projected-third-moment-generic-identifiability",
+      "path": "discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability",
+      "published": "2026-12-20",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Four common shells suffice at every bandlimit for generic identification from three projected moments.",
+      "title": "Four equal shells suffice for generic cryo-EM identifiability",
       "version": "1.0.0"
     },
     {
