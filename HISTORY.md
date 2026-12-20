@@ -2,6 +2,12 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2026-12-20
+
+- Revised `balla-odd-reciprocal-counterexample` to 1.0.1. Corrected the Balla–Bucić reference and clarified how existing bounds apply.
+- Revised `mr-grid-h2-single-exponential` to 1.0.1. The lower bound uses the square root of the one-parity field size. The exponential threshold is unchanged.
+- Revised `box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound` to 1.0.1. Added the oracle comparison, full resisting-oracle argument and review provenance.
+
 ## 2026-12-19
 
 - Published `equal-burst-relay-nonadaptive-strict-converse`, a strict rate ceiling for equal-burst zero-error non-adaptive relaying. Counts toward the missed 2026-12-17 batch (1 of 4).

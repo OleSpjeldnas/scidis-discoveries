@@ -1,6 +1,6 @@
 # Single-Exponential Field Size Upper Bound for Square MR Grid Codes ($h = 2$)
 
-Coding Theory · Combinatorics · Formal Verification · Research Result · 2026-12-17 · v1.0.0
+Coding Theory · Combinatorics · Formal Verification · Research Result · 2026-12-17 · v1.0.1
 
 > For every $n \ge 2$, a maximally recoverable $\mathrm{MR}(n, n, 1, 1, 2)$ grid code exists over a characteristic-2 finite field of size at most $2^{32n}$, improving the Gopalan et al. (2017) $n^{O(n)}$ bound to $2^{O(n)}$ (machine-checked in Lean 4) and matching the published $2^{\Omega(n)}$ lower bound up to the exponent constant.
 
@@ -51,7 +51,7 @@ Developed via AI-assisted research and formalization (`review_status: internally
   author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {scidis Discoveries, version 1.0.0, published 2026-12-17}
+  note   = {scidis Discoveries, version 1.0.1, published 2026-12-17}
 }
 ```
 

@@ -1,6 +1,6 @@
 id: box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound
 title: "A deterministic two-sided matrix-vector query lower bound for box-simplex games"
-version: "1.0.0"
+version: "1.0.1"
 published: 2026-12-19
 status: active
 category: research-result

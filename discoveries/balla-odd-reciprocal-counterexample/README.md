@@ -1,6 +1,6 @@
 # Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles
 
-Combinatorics · Spectral Graph Theory · Formal Verification · Research Result · 2026-12-17 · v1.0.0
+Combinatorics · Spectral Graph Theory · Formal Verification · Research Result · 2026-12-17 · v1.0.1
 
 > For every $m \ge 2$, the bipartite incidence graph of the symplectic generalized quadrangle $W(2^{2m+1})$ yields $n = 2(q+1)(q^2+1)$ equiangular lines at angle $\arccos(1/(2k+1))$ ($k = 2^{m+1} \ge 8$) in dimension $d = n - q(q+1)^2/2$, refuting Balla's odd-reciprocal conjecture (Ge–Liu Conjecture 5.1) for infinitely many $k$. Lean 4 proves the strict violation for every $m \ge 2$; the $4/3$ asymptotic ratio and embedding intervals follow separately from closed-form counts.
 
@@ -48,7 +48,7 @@ Developed via AI-assisted research and formalization (`review_status: internally
   author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {scidis Discoveries, version 1.0.0, published 2026-12-17}
+  note   = {scidis Discoveries, version 1.0.1, published 2026-12-17}
 }
 ```
 

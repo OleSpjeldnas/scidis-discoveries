@@ -1,10 +1,10 @@
 # Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities
 
-**Slug:** `mr-grid-h2-single-exponential` · **Category:** `Research Result` · **Published:** `2026-12-17` · **Version:** `1.0.0`
+**Slug:** `mr-grid-h2-single-exponential` · **Category:** `Research Result` · **Published:** `2026-12-17` · **Version:** `1.0.1`
 
 ## Abstract
 
-We prove that for every integer $n \ge 2$, a maximally recoverable $\mathrm{MR}(n, n, 1, 1, 2)$ grid code—having one parity check per row, one per column, and $h = 2$ global parity checks—exists over a characteristic-2 finite field $\mathbb{F}_q$ of size $q \le 2^{32n}$. This improves the $n^{O(n)}$ upper bound of Gopalan et al. (SODA 2017) to single-exponential $2^{O(n)}$, settling the exponential versus super-exponential threshold question left open by Brakensiek, Dhar, and Gopi (arXiv:2509.15013) for square grids with $h = 2$. Combining this upper bound with the known $2^{\Omega(n)}$ lower bound (via reduction to $h = 1$ of Kane, Lovett, and Rao, FOCS 2017) yields $q(n, n, 1, 1, 2) = 2^{\Theta(n)}$ up to the constant in the exponent. The construction pairs characteristic-2 Gabidulin global parities $(\gamma, \gamma^2)$ with an explicit deterministic 4-block recursive $\mathbb{F}_2$-labeling `gammaLabel` of bit-length at most $16 \cdot 2^{k+1}$ on $K_{2^{k+1}, 2^{k+1}}$ that prevents vanishing on every simple cycle and every pair of edge-disjoint simple cycles sharing at most one vertex. The upper bound, algebraic reduction, and recursive labeling are machine-checked in Lean 4 with zero `sorry` and standard axioms only; the matching $2^{\Theta(n)}$ threshold corollary and polynomial-time bit-vector complexity are established analytically. Main caveats: the constant $C = 2^{32}$ is unoptimized, $h \ge 3$ and general $(a, b) \neq (1, 1)$ remain open, and the Lean field isomorphism into `GaloisField 2 (gammaDim k)` is noncomputable.
+We prove that for every integer $n \ge 2$, a maximally recoverable $\mathrm{MR}(n, n, 1, 1, 2)$ grid code—having one parity check per row, one per column, and $h = 2$ global parity checks—exists over a characteristic-2 finite field $\mathbb{F}_q$ of size $q \le 2^{32n}$. This improves the $n^{O(n)}$ upper bound of Gopalan et al. (SODA 2017) to single-exponential $2^{O(n)}$, settling the exponential versus super-exponential threshold question left open by Brakensiek, Dhar, and Gopi (arXiv:2509.15013) for square grids with $h = 2$. Combining this upper bound with the known $2^{\Omega(n)}$ lower bound (by applying the square-root reduction in equation (1) of Brakensiek, Dhar, and Gopi to the bound of Kane, Lovett, and Rao) yields $q(n, n, 1, 1, 2) = 2^{\Theta(n)}$ up to the constant in the exponent. The construction pairs characteristic-2 Gabidulin global parities $(\gamma, \gamma^2)$ with an explicit deterministic 4-block recursive $\mathbb{F}_2$-labeling `gammaLabel` of bit-length at most $16 \cdot 2^{k+1}$ on $K_{2^{k+1}, 2^{k+1}}$ that prevents vanishing on every simple cycle and every pair of edge-disjoint simple cycles sharing at most one vertex. The upper bound, algebraic reduction, and recursive labeling are machine-checked in Lean 4 with zero `sorry` and standard axioms only; the matching $2^{\Theta(n)}$ threshold corollary and polynomial-time bit-vector complexity are established analytically. Main caveats: the constant $C = 2^{32}$ is unoptimized, $h \ge 3$ and general $(a, b) \neq (1, 1)$ remain open, and the Lean field isomorphism into `GaloisField 2 (gammaDim k)` is noncomputable.
 
 ## 1. Problem, Prior Work, and Contribution
 
@@ -16,11 +16,9 @@ When $a = b = 1$ and $m = n$ (square grids with one parity per row and one per c
 
 ### 1.2 Closest prior work
 
-Gopalan, Hu, Kopparty, Saraf, Wang, and Yekhanin (2017) introduced MR codes for grid-like topologies, established the bipartite graphic-matroid recoverability characterization for $(a, b) = (1, 1)$, gave an explicit construction with field size $q(n, n, 1, 1, h) \le n^{O(n)}$ (with $n^{O(hn)}$ in general, and $n^{O(n)}$ for constant $h$), and proved an initial $n^{\Omega(\log n)}$ lower bound for $h = 1$.
+Gopalan et al. [1] introduced grid-like topologies and characterized the correctable patterns when $a=b=1$. For $h=1$, Kane, Lovett, and Rao [2] proved a single-exponential threshold. They construct binary vector labels with nonzero sum on every simple cycle. Their lower bound uses the independence number of the Birkhoff polytope graph and applies to labels in arbitrary finite abelian groups.
 
-For $h = 1$, Kane, Lovett, and Rao (2017, 2019) resolved the square-grid threshold completely, proving $q(n, n, 1, 1, 1) = 2^{\Theta(n)}$. Their upper bound rests on an explicit recursive edge labeling of $K_{2^{k+1}, 2^{k+1}}$ into $\mathbb{F}_2^{d}$ with $d = O(2^{k+1})$ whose sum is nonzero on every simple cycle; their lower bound connects cycle-free labelings to the independence number of the Birkhoff polytope graph via representation theory of the symmetric group.
-
-For $h \ge 2$, the gap between the $2^{\Omega(n)}$ lower bound (inherited from $h = 1$ by puncturing/reducing global parities) and the $n^{O(n)}$ upper bound of Gopalan et al. remained wide open. Brakensiek, Dhar, and Gopi (2025) obtained polynomial field sizes when $m$ and $h$ are both fixed constants, and explicitly posed as a major open problem whether the $n^{O(n)}$ upper bound for $m = n$ and $h \ge 2$ can be improved.
+For fixed $h \ge 2$, Brakensiek, Dhar, and Gopi [3, p. 2] report the explicit upper bound $n^{O(n)}$ of Gopalan et al. and the lower bound $2^{\Omega(n/h)}$. They obtain polynomial field sizes when $m$ and $h$ are fixed and ask whether the square-grid upper bound can be improved. We address the square case with $h=2$.
 
 ### 1.3 Summary of contributions
 
@@ -108,7 +106,11 @@ By induction on $k$, `gammaDim k <= 16 * 2^(k+1)` holds because $4 \cdot \mathrm
 In `MRGridH2Square/Main.lean`, for any integer $n \ge 2$, setting $k = \lceil \log_2 n \rceil - 1$ gives $n \le 2^{k+1} < 2n$. Restricting `gammaLabel k` to $K_{n,n}$ (`GoodLabeling.restrict`) and transporting `GammaSpace k` along the $\mathbb{F}_2$-linear isomorphism `gammaEquivGalois : GammaSpace k ≃ₗ[ZMod 2] GaloisField 2 (gammaDim k)` (`LinearEquiv.ofFinrankEq`) preserves `GoodLabeling` (`GoodLabeling.map_injective`). Applying `goodLabeling_implies_isMRGridCode` yields `IsMRGridCode n 2 (GaloisField 2 (gammaDim k))`, with field size
 $$|\mathbb{F}| = 2^{\mathrm{gammaDim}(k)} \le 2^{16 \cdot 2^{k+1}} < 2^{32n} = (2^{32})^n.$$
 
-For `T3`, the lower bound $q(n, n, 1, 1, 2) \ge q(n, n, 1, 1, 1) = 2^{\Omega(n)}$ follows by puncturing/reducing from $h = 2$ to $h = 1$ (since any $\mathrm{MR}(n, n, 1, 1, 2)$ code induces a labeling or recovers from any single-cycle erasure pattern with one fewer global parity, as recorded in Brakensiek, Dhar, and Gopi, 2025, from Kane, Lovett, and Rao, 2017). Combining this with `T1` gives $q(n, n, 1, 1, 2) = 2^{\Theta(n)}$. Computationally, evaluating `gammaLabel k (r, c)` requires $O(k)$ recursive levels on coordinates bounded by $2n$, producing a vector of $\le 32n$ bits in $\mathrm{poly}(n)$ time. The auxiliary script `verification/check_bounds.py` verifies `klrDim(k) <= 3 * 2^{k+1}`, `gammaDim(k) <= 16 * 2^{k+1}`, and `gammaDim(ceil(log2 n) - 1) <= 32n` for all $2 \le n \le 4096$, and exhaustively verifies `GoodLabeling` of `gammaLabel` over all simple cycles and edge-disjoint cycle pairs sharing $\le 1$ vertex on $K_{n,n}$ for $n = 2, 3, 4$.
+For `T3`, write $q_h=q(n,n,1,1,h)$. Equation (1) of Brakensiek, Dhar, and Gopi [3, p. 2] with $m=n$, $a=b=1$ and $h=2$ gives $q_2 \ge \sqrt{q_1}$. The Kane–Lovett–Rao lower bound [2, Theorem 1.4], in the field-size formulation of [3, p. 2], gives $q_1 \ge 2^{n/2-2}$. Thus
+$$2^{n/4-1} \le \sqrt{q_1} \le q_2 \le 2^{32n},$$
+where the last inequality is `T1`. This proves $q_2=2^{\Theta(n)}$. Only the upper bound uses a characteristic-two construction.
+
+Computationally, evaluating `gammaLabel k (r, c)` requires $O(k)$ recursive levels on coordinates bounded by $2n$, producing a vector of $\le 32n$ bits in $\mathrm{poly}(n)$ time. The auxiliary script `verification/check_bounds.py` verifies `klrDim(k) <= 3 * 2^{k+1}`, `gammaDim(k) <= 16 * 2^{k+1}`, and `gammaDim(ceil(log2 n) - 1) <= 32n` for all $2 \le n \le 4096$, and exhaustively verifies `GoodLabeling` of `gammaLabel` over all simple cycles and edge-disjoint cycle pairs sharing $\le 1$ vertex on $K_{n,n}$ for $n = 2, 3, 4$.
 
 ## 5. Limitations and Open Questions
 
@@ -134,6 +136,6 @@ This discovery was developed through AI-assisted research and formalization (`re
 
 ### 6.3 References
 
-1. P. Gopalan, G. Hu, S. Kopparty, S. Saraf, C. Wang, and S. Yekhanin, *Maximally Recoverable Codes for Grid-like Topologies*, Proceedings of the Twenty-Eighth Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2017), pp. 2092–2108, 2017 (arXiv:1605.05412).
-2. D. Kane, S. Lovett, and S. Rao, *The Independence Number of the Birkhoff Polytope Graph, and Applications to Maximally Recoverable Codes*, IEEE 58th Annual Symposium on Foundations of Computer Science (FOCS 2017), doi:10.1109/focs.2017.31; journal version in *SIAM Journal on Computing*, 2019, doi:10.1137/18m1205856.
-3. J. Brakensiek, M. Dhar, and S. Gopi, *Improved Constructions and Lower Bounds for Maximally Recoverable Grid Codes*, arXiv:2509.15013, 2025.
+1. P. Gopalan, G. Hu, S. Kopparty, S. Saraf, C. Wang, and S. Yekhanin, *Maximally Recoverable Codes for Grid-like Topologies*, [arXiv:1605.05412](https://arxiv.org/abs/1605.05412).
+2. D. Kane, S. Lovett, and S. Rao, *The Independence Number of the Birkhoff Polytope Graph, and Applications to Maximally Recoverable Codes*, [arXiv:1702.05773](https://arxiv.org/abs/1702.05773).
+3. J. Brakensiek, M. Dhar, and S. Gopi, *Improved Constructions and Lower Bounds for Maximally Recoverable Grid Codes*, [arXiv:2509.15013](https://arxiv.org/abs/2509.15013).

@@ -89,7 +89,7 @@
       "status": "active",
       "summary": "For every m >= 2, the bipartite incidence graph of the symplectic generalized quadrangle W(2^{2m+1}) yields n = 2(q+1)(q^2+1) equiangular lines at angle arccos(1/(2k+1)) (k = 2^{m+1} >= 8) in dimension d = n - q(q+1)^2/2, refuting Balla's odd-reciprocal conjecture (Ge-Liu Conjecture 5.1) for infinitely many k. Lean 4 proves the strict violation for every m >= 2; the 4/3 asymptotic ratio to the conjectured maximum and embedding intervals follow separately from the closed-form counts.",
       "title": "Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "category": "research-result",
@@ -190,7 +190,7 @@
       "status": "active",
       "summary": "In a box-simplex matrix game, even exact access to a matrix and its transpose through vector products can require order 1/\u03b5 deterministic queries to find a strategy within \u03b5 of optimal.",
       "title": "A deterministic two-sided matrix-vector query lower bound for box-simplex games",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "category": "research-result",
@@ -524,7 +524,7 @@
       "status": "active",
       "summary": "Every n x n maximally recoverable grid code with one row parity, one column parity, and h = 2 global parities exists over a characteristic-2 finite field of size at most 2^{32n} for all n >= 2, improving the Gopalan et al. (2017) n^{O(n)} upper bound to single-exponential 2^{O(n)} (machine-checked in Lean 4) and matching the published 2^{Omega(n)} lower bound up to the exponent constant.",
       "title": "Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "category": "research-result",
