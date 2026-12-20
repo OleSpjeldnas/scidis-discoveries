@@ -1,0 +1,70 @@
+id: noisy-network-gme-clique-chain-polylog-degree-agme
+title: "Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques"
+version: "1.0.0"
+published: 2026-12-20
+status: active
+category: research-result
+fields:
+  - quantum-information
+  - network-entanglement
+  - formal-verification
+review_status: internally-reviewed
+summary: "An explicit chain of cliques K_m joined by complete bipartite K_{m,m} links is genuinely multipartite entangled in every local dimension d >= 2 and visibility p >= 3/sqrt(10) at maximum degree O((log N)^{log_2 5}), formalized in Lean 4, and reaches O(log N) when using the published hashing distillation bound."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "Let p_0 := 3/sqrt(10), and for each k >= 3 let r(k) be the least integer r >= 1 satisfying k^2 (5^r + 2) 3^(2^r) < 10 * 4^(2^r). Put m(k) := 5^{r(k)} + 2 and G_n := G(n+2, m(n+2)). Then every G_n (n >= 1) is connected, |G_n| -> infinity, delta_max(G_n) <= 15 * max(128, 4 log_{4/3} |G_n|)^{log_2 5} + 5, 1/(d+1) < p_0 < 1 for every d >= 2, and for every d >= 2, every p in [p_0, 1], and every n >= 1, the isotropic network state sigma_d(G_n, p) is a valid density matrix and is genuinely multipartite entangled (GME)."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: NoisyGmeThm1
+        declaration: NoisyGmeThm1.theorem_1
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T2
+    kind: theorem
+    statement: "For the sequence G_n = G(n+2, m(n+2)), the maximum degree equals delta_max(G_n) = 3 m(n+2) - 1 for every n >= 1, and delta_max(G_n) = O((log |G_n|)^{log_2 5}) as n -> infinity."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: NoisyGmeThm1
+        declaration: NoisyGmeThm1.degree_bigO
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T3
+    kind: theorem
+    statement: "Using the published trace-preserving LOCC distillation bound of Lledo-Palazuelos-de Vicente (arXiv:2411.12548, Eqs. (36)-(37)) — a channel on rho(q,2)^{tensor n} with output fidelity at least 1 - eta_n, eta_n <= 2(n+1)^6 2^{-Rn} for q in [q*, 1) and R = R(q) > 0 — the same chain-of-cliques construction with m(k) the least integer m >= 4 satisfying 2(m-1)^6 k^2 m < 2^{R(m-2)} is AGME in every local dimension d >= 2 for p >= sqrt(max(q*, 9/10)) with delta_max(G_n) = (6/R + o(1)) log_2 |G_n| = O(log |G_n|). Together with Theorem 6.1 of arXiv:2411.12548 (delta_max = o(log N) implies ABS), this makes Theta(log N) the degree threshold for AGME isotropic networks."
+    paper_anchor: "#t3"
+    evidence:
+      - method: analytical-proof
+
+  - id: C1
+    kind: construction
+    statement: "Exact rational and GF(2) verification of the finite building blocks: biseparable average-fidelity counting (2 <= N <= 60), depolarising/swapping/twirling/qudit-to-qubit channel identities (d = 2..6), all 1,024 five-qubit Paulis and exact level-1 failure probability at q = 9/10, relay edge-disjointness for every ordered pair on G(k,m) (k <= 5, 3 <= m <= 7), the auxiliary inequality 3 t^3 <= (4/3)^{t/2} (t = 2^7..2^14), and exact integer parameter-rule checks for both the self-contained and hashing-bound constructions."
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/check_finite.py"]
+        expected:
+          stdout_lines:
+            - "S2_S6_graph_degree_connectivity_relays_edge_disjointness PASS"
+            - "S3_lemma41_counting PASS"
+            - "S4_bernoulli_and_union_bounds PASS"
+            - "S4_depolarising_choi_composition_pauli_weights PASS"
+            - "S4_finite_isotropic_twirl_12_elements_and_v_eq_4F_minus_1_over_3 PASS"
+            - "S4_qudit_to_qubit_project_or_replace_R_D_p_d_iota_eq_D_p_2 PASS"
+            - "S4_swap_isotropic_rho_a_rho_b_to_rho_ab_incl_teleport_a1 PASS"
+            - "S5_five_qubit_code_and_concatenation PASS"
+            - "S7_lemma_3t3_le_(4/3)^(t/2)_for_t_pow2_ge_128 PASS"
+            - "S7_unconditional_parameter_rule PASS"
+            - "S8_conditional_parameter_rule_cited_hashing PASS"
+            - '{"endpoint_holds": true}'

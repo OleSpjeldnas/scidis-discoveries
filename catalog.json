@@ -1,5 +1,5 @@
 {
-  "count": 19,
+  "count": 23,
   "discoveries": [
     {
       "category": "research-result",
@@ -569,6 +569,116 @@
     },
     {
       "category": "research-result",
+      "claim_count": 4,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "Let p_0 := 3/sqrt(10), and for each k >= 3 let r(k) be the least integer r >= 1 satisfying k^2 (5^r + 2) 3^(2^r) < 10 * 4^(2^r). Put m(k) := 5^{r(k)} + 2 and G_n := G(n+2, m(n+2)). Then every G_n (n >= 1) is connected, |G_n| -> infinity, delta_max(G_n) <= 15 * max(128, 4 log_{4/3} |G_n|)^{log_2 5} + 5, 1/(d+1) < p_0 < 1 for every d >= 2, and for every d >= 2, every p in [p_0, 1], and every n >= 1, the isotropic network state sigma_d(G_n, p) is a valid density matrix and is genuinely multipartite entangled (GME)."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For the sequence G_n = G(n+2, m(n+2)), the maximum degree equals delta_max(G_n) = 3 m(n+2) - 1 for every n >= 1, and delta_max(G_n) = O((log |G_n|)^{log_2 5}) as n -> infinity."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "Using the published trace-preserving LOCC distillation bound of Lledo-Palazuelos-de Vicente (arXiv:2411.12548, Eqs. (36)-(37)) \u2014 a channel on rho(q,2)^{tensor n} with output fidelity at least 1 - eta_n, eta_n <= 2(n+1)^6 2^{-Rn} for q in [q*, 1) and R = R(q) > 0 \u2014 the same chain-of-cliques construction with m(k) the least integer m >= 4 satisfying 2(m-1)^6 k^2 m < 2^{R(m-2)} is AGME in every local dimension d >= 2 for p >= sqrt(max(q*, 9/10)) with delta_max(G_n) = (6/R + o(1)) log_2 |G_n| = O(log |G_n|). Together with Theorem 6.1 of arXiv:2411.12548 (delta_max = o(log N) implies ABS), this makes Theta(log N) the degree threshold for AGME isotropic networks."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "Exact rational and GF(2) verification of the finite building blocks: biseparable average-fidelity counting (2 <= N <= 60), depolarising/swapping/twirling/qudit-to-qubit channel identities (d = 2..6), all 1,024 five-qubit Paulis and exact level-1 failure probability at q = 9/10, relay edge-disjointness for every ordered pair on G(k,m) (k <= 5, 3 <= m <= 7), the auxiliary inequality 3 t^3 <= (4/3)^{t/2} (t = 2^7..2^14), and exact integer parameter-rule checks for both the self-contained and hashing-bound constructions."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation",
+        "lean-formalized"
+      ],
+      "fields": [
+        "quantum-information",
+        "network-entanglement",
+        "formal-verification"
+      ],
+      "id": "noisy-network-gme-clique-chain-polylog-degree-agme",
+      "path": "discoveries/noisy-network-gme-clique-chain-polylog-degree-agme",
+      "published": "2026-12-20",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "An explicit chain of cliques K_m joined by complete bipartite K_{m,m} links is genuinely multipartite entangled in every local dimension d >= 2 and visibility p >= 3/sqrt(10) at maximum degree O((log N)^{log_2 5}), formalized in Lean 4, and reaches O(log N) when using the published hashing distillation bound.",
+      "title": "Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 3,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every integer d \u2265 1, real L, \u03bc > 0, and \u03ba \u2265 21, put \u03b2 = \u03ba\u03bc, K' = (\u03ba \u2212 1)/10, \u03b5 = (d + 1) ln K', any even integer n \u2265 4K'\u00b2, and m = n/2. On the closed ball W = B\u0304(0, L/(2\u03bc)) \u2282 \u211d^d with baseline loss \u03bc|w|\u00b2/2 and radial Huber losses \u03bc|w|\u00b2/2 + (L/4) H_a(|w \u2212 c|) for c \u2208 W (a = L/(4(\u03b2 \u2212 \u03bc))), Assumption 1 holds for every Borel probability P with exact parameters (\u03bc, \u03b2, \u03ba = \u03b2/\u03bc) and best Lipschitz constant 3L/4 \u2264 L, and every pure \u03b5-unlearner with expected excess unlearning risk \u03b1 (worst case over P, N \u2208 [n \u2212 m, n], and measurable adversarial requests U(Z) with |Z \\ U(Z)| \u2265 n \u2212 m) satisfies \u03b1 \u2265 c\u2082 \u03b7\u00b2 L\u00b2/(\u03bc K') \u2265 c\u2080 \u03ba^{d/(d+2)} (L\u00b2/\u03bc) B(n, m, d, \u03b5), where \u03b7 = 1/10, c\u2082 = 11/1,342,177,280, c\u2080 = c\u2082/1000 = 11/1,342,177,280,000, and B(n, m, d, \u03b5) = 1/n + (m/n)\u00b2 e^{\u22122\u03b5/(d+2)}."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Setting d = 1 and \u03b3 = 1/3, for every \u03ba\u2080 \u2265 1 and L, \u03bc > 0, choosing \u03ba = max(\u03ba\u2080, 21), K' = (\u03ba \u2212 1)/10, \u03b5 = 2 ln K', n the least even integer \u2265 4K'\u00b2, and m = n/2 gives a loss family satisfying Assumption 1 with exact condition number \u03ba \u2265 \u03ba\u2080 on which every pure \u03b5-unlearner has expected excess unlearning risk \u03b1 \u2265 c\u2080 \u03ba^{1/3} (L\u00b2/\u03bc) B(n, m, 1, \u03b5)."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "A self-contained exact-rational Python script verifies 361,800 finite and arithmetic assertions for the proof\u2014constant identities, exponent bookkeeping for d = 1..40, a dense rational \u03b1-grid over all three cases (108 parameter sets, 5,379 admissible \u03b1, 1,224 excluded points below target), 1-D and 2-D Huber loss properties, exact binomial tails, an exhaustive binary request-rule census for even n \u2264 12 (5,460 configurations), integer-power comparisons with B, and a constructive 1-D packing\u2014while rejecting all 14 negative controls."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "machine-learning",
+        "optimization",
+        "machine-unlearning"
+      ],
+      "id": "pure-unlearning-smooth-sc-sco-condition-number-lower-bound",
+      "path": "discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound",
+      "published": "2026-12-20",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Under Assumption 1 and Definitions 1\u20132 of Regehr, Kamath, and Lowy (arXiv:2606.01527), a Huber-curved smooth strongly convex loss family with exact condition number \u03ba forces every pure \u03b5-unlearner to suffer expected excess unlearning risk at least c\u2080 \u03ba^{d/(d+2)} (L\u00b2/\u03bc) B(n, m, d, \u03b5) with absolute constant c\u2080 = 11/1,342,177,280,000 uniform in d (yielding \u03ba^{1/3} at d = 1), proving the condition-number factor in the O(\u03ba (L\u00b2/\u03bc) B) upper bound cannot be removed.",
+      "title": "A polynomial condition-number lower bound for pure \u03b5-unlearning in smooth strongly convex SCO",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 2,
       "claims": [
         {
@@ -607,6 +717,74 @@
       "status": "active",
       "summary": "If two polynomial constraints g\u2081, g\u2082 meet transversally at a point z where all other constraints are positive, then any Putinar certificate of g\u2081g\u2082 + \u03b5 needs degree at least c\u00b7\u03b5^{-1/4} for all small \u03b5 > 0. This is the lower half of Conjecture 2 of Baldi and Ko\u010dvara. The statement is formalized in Lean without an Archimedean hypothesis. Combined with a published upper bound, it gives a \u0398(\u03b5^{-1/4}) rate for Archimedean quadratic modules.",
       "title": "Putinar Degree Lower Bound \u03a9(\u03b5^{-1/4}) for g\u2081g\u2082 + \u03b5 at Transversal Corners",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 5,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "Deciding surjectivity of f(x) = W\u2082[W\u2081x + b\u2081]_+ + b\u2082 with rational weights and biases and d, n, m all part of the input is \u03a0\u2082\u1d56-complete. Membership follows from a polynomial-bit rational uncovered witness in an open cell of the facet-hyperplane arrangement of the image pieces; hardness follows from a polynomial-time reduction from \u2200\u2203-3SAT producing instances with m = max(k, 1) + 2 via pass-through fibers A(s) + diag(\u03ba, 1)\u00b7N(\u211d\u00b2), relying on the exact gadget width w\u2080 = 53/10 (C1)."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For every input dimension d, hidden width n, and output dimension m, if a one-hidden-layer ReLU network f(x) = W\u2082[W\u2081x + b\u2081]_+ + b\u2082 is surjective onto \u211d\u1d50, then its bias-free counterpart f\u2080(x) = W\u2082[W\u2081x]_+ is also surjective onto \u211d\u1d50."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "For the fixed 5-neuron network N: \u211d\u00b2 \u2192 \u211d\u00b2, the open uncovered set \u03a9 = \u211d\u00b2 \\ N(\u211d\u00b2) has supremum closed horizontal segment length w\u2080 = 53/10 (not attained; approached along the open gap (\u221252/5, \u221251/10) at height c = 17/5), with no unbounded horizontal gaps and no gaps growing to infinity."
+        },
+        {
+          "id": "C2",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c2",
+          "statement": "The converse of the bias-removal lemma (Froese\u2013Grillo\u2013Skutella Lemma 14b) fails for m = 2: an explicit two-layer ReLU network \u211d\u00b2 \u2192 \u211d\u00b2 with 5 live hidden neurons (and its 6-row variant including one constant-zero neuron) has a surjective bias-free part f\u2080 but misses the rational points (\u22123, 1), (\u22122, 0), (\u22126, 5/2), and (\u22121/2, 0)."
+        },
+        {
+          "id": "C3",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c3",
+          "statement": "End-to-end exact-arithmetic checks of the reduction on k = l = 1 instances (u \u2228 v) \u2227 (\u00acu \u2228 \u00acv) (true) and (u \u2228 v) \u2227 (u \u2228 \u00acv) (false) confirm Min = 51, Max = 124, \u039b = 73, \u03ba = 1455/106, pinned bounds at 13 parameter values s, an exact uncovered horizontal segment in the false fiber s* = \u221210, and exact preimages for 60 sampled (s, y) points in the true instance. Sanity evidence only; general correctness is established by T1."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "machine-learning-theory",
+        "computational-complexity",
+        "polyhedral-geometry"
+      ],
+      "id": "relu-2layer-multioutput-surjectivity-pi2p-complete",
+      "path": "discoveries/relu-2layer-multioutput-surjectivity-pi2p-complete",
+      "published": "2026-12-20",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Deciding surjectivity of a one-hidden-layer ReLU network f(x) = W\u2082[W\u2081x + b\u2081]_+ + b\u2082 with rational parameters and input dimension d, hidden width n, and output dimension m all part of the input is \u03a0\u2082\u1d56-complete, resolving the conjecture of Froese, Grillo, and Skutella (COLT 2025) for variable m. In addition, their bias-removal characterization for m = 1 fails already at m = 2, while the forward implication holds in general.",
+      "title": "Multi-output two-layer ReLU surjectivity is \u03a0\u2082\u1d56-complete, and bias removal fails for m = 2",
       "version": "1.0.0"
     },
     {
@@ -796,6 +974,58 @@
       "status": "active",
       "summary": "A conditional hardness region connects runtime, cost approximation and radius stretch for undirected spanning trees.",
       "title": "Cost, time and length slack for undirected spanning trees",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 3,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every fixed integer k >= 1 and every eps in (0, 1), given a compact planar polygonal workspace W with n vertices and configurations s, t in R^{2k}, a deterministic algorithm runs in f(k)*n^{c(k)}*(1/eps)^{d(k)} unit-cost exact Real-RAM time and either certifies infeasibility or outputs a collision-free piecewise-algebraic motion plan under exact contact (closed workspace, disjoint open disk interiors) with Min-Sum cost at most (1 + eps)*opt(I)."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For every fixed dimension d >= 1 and degree bound D >= 2, every bounded semi-algebraic set X in R^d defined by m >= 1 polynomials of degree at most D admits a deterministic closed cover of cl(X) by (1+eps)-quasiconvex semi-algebraic subsets of cl(X), each the closure of a (1+eps)-quasiconvex subset of X, with cover size and construction time A(d,D)*m^{B(d,D)}*(1/eps)^{E(d,D)} where E(d,D) = O(d*2^d) and B(d,D) = O(6^d)."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "A self-contained standard-library Python script checks exact-rational positivity of (1+eps) - (1+eps/4)(1+2*eps/5) on 7 sample values, parameter inequalities for Lemmas 4 and 6, Theorem 5 recurrence exponents for k = 1..5, 15 grazing-fraction stress tests, 4 clamped-lift stress tests (including open-band shrinking), and 2 illustrative k = 2 zero-clearance instances. Supporting sanity evidence only; does not prove T1 or T2."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "computational-geometry",
+        "robotics",
+        "motion-planning",
+        "real-algebraic-geometry",
+        "approximation-algorithms"
+      ],
+      "id": "unit-disk-min-sum-mrmp-fptas-fixed-k",
+      "path": "discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k",
+      "published": "2026-12-20",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every fixed k >= 1 and eps in (0, 1), Min-Sum motion planning for k labeled translating unit-disk robots in an n-vertex compact polygonal workspace under exact contact (closed workspace, disjoint open interiors, no clearance or radius relaxation) admits a deterministic unicriteria FPTAS running in f(k)*n^{c(k)}*(1/eps)^{d(k)} exact Real-RAM time, via a polynomial-size (1+eps)-quasiconvex semi-algebraic cell cover. The proof is written by hand (not machine-checked), exponents are astronomical (B(2k) ~ 6^{2k}, E(2k) ~ 2^{2k}), and no bit-complexity bound is claimed; supporting Python checks are sanity evidence only.",
+      "title": "Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact",
       "version": "1.0.0"
     }
   ],

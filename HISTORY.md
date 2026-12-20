@@ -4,6 +4,10 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-20
 
+- Published `noisy-network-gme-clique-chain-polylog-degree-agme`: explicit clique-chain AGME isotropic quantum networks at degree $O((\log N)^{\log_2 5})$ (Lean 4) and $O(\log N)$ via the published hashing bound.
+- Published `pure-unlearning-smooth-sc-sco-condition-number-lower-bound`: polynomial $\kappa^{d/(d+2)}$ ($\kappa^{1/3}$ at $d = 1$) lower bound for pure $\varepsilon$-unlearning in smooth strongly convex SCO under Assumption 1 and Definitions 1–2 of arXiv:2606.01527.
+- Published `relu-2layer-multioutput-surjectivity-pi2p-complete`: $\Pi_2^p$-completeness of multi-output two-layer ReLU surjectivity (variable $m$) and $m = 2$ counterexample to bias removal.
+- Published `unit-disk-min-sum-mrmp-fptas-fixed-k`: deterministic unicriteria FPTAS for fixed-$k$ unit-disk Min-Sum motion planning under exact contact in the Real-RAM model.
 - Published `cryoem-equal-shell-projected-third-moment-generic-identifiability`, a four-shell identifiability theorem for projected population moments.
 - Revised `balla-odd-reciprocal-counterexample` to 1.0.1. Corrected the Balla–Bucić reference and clarified how existing bounds apply.
 - Revised `mr-grid-h2-single-exponential` to 1.0.1. The lower bound uses the square root of the one-parity field size. The exponential threshold is unchanged.

@@ -1,0 +1,78 @@
+id: unit-disk-min-sum-mrmp-fptas-fixed-k
+title: "Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact"
+version: "1.0.0"
+published: 2026-12-20
+status: active
+category: research-result
+fields:
+  - computational-geometry
+  - robotics
+  - motion-planning
+  - real-algebraic-geometry
+  - approximation-algorithms
+review_status: internally-reviewed
+summary: >-
+  For every fixed k >= 1 and eps in (0, 1), Min-Sum motion planning for k labeled translating
+  unit-disk robots in an n-vertex compact polygonal workspace under exact contact (closed
+  workspace, disjoint open interiors, no clearance or radius relaxation) admits a deterministic
+  unicriteria FPTAS running in f(k)*n^{c(k)}*(1/eps)^{d(k)} exact Real-RAM time, via a
+  polynomial-size (1+eps)-quasiconvex semi-algebraic cell cover. The proof is written by hand
+  (not machine-checked), exponents are astronomical (B(2k) ~ 6^{2k}, E(2k) ~ 2^{2k}), and no
+  bit-complexity bound is claimed; supporting Python checks are sanity evidence only.
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every fixed integer k >= 1 and every eps in (0, 1), given a compact planar polygonal
+      workspace W with n vertices and configurations s, t in R^{2k}, a deterministic algorithm
+      runs in f(k)*n^{c(k)}*(1/eps)^{d(k)} unit-cost exact Real-RAM time and either certifies
+      infeasibility or outputs a collision-free piecewise-algebraic motion plan under exact
+      contact (closed workspace, disjoint open disk interiors) with Min-Sum cost at most
+      (1 + eps)*opt(I).
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Written proof in paper.md Section 4 via exact degree-2 semi-algebraic encoding
+          (Lemma 1), grazing-measure bound (Lemma 2), deterministic two-sided direction net
+          (Lemma 3), algebraic clamped lift (Lemma 4), inductive (1+eps)-quasiconvex cover
+          (Theorem 5), Euclidean-to-Min-Sum conversion (Lemma 6), single-cover bottleneck
+          bracket (Lemma 7), and portal-graph Dijkstra. Not machine-checked; relies on cited
+          Basu-Pollack-Roy (2006) primitives for finiteness/polynomiality.
+
+  - id: T2
+    kind: theorem
+    statement: >-
+      For every fixed dimension d >= 1 and degree bound D >= 2, every bounded semi-algebraic
+      set X in R^d defined by m >= 1 polynomials of degree at most D admits a deterministic
+      closed cover of cl(X) by (1+eps)-quasiconvex semi-algebraic subsets of cl(X), each the
+      closure of a (1+eps)-quasiconvex subset of X, with cover size and construction time
+      A(d,D)*m^{B(d,D)}*(1/eps)^{E(d,D)} where E(d,D) = O(d*2^d) and B(d,D) = O(6^d).
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Written inductive proof in paper.md Section 4.5 using non-grazing direction nets,
+          Thom encodings, weak-Thom continuity with local IFT regularity, algebraic clamped
+          lifting, and maximal-derivative lower-dimensional strata covering. Not machine-checked.
+
+  - id: C1
+    kind: construction
+    statement: >-
+      A self-contained standard-library Python script checks exact-rational positivity of
+      (1+eps) - (1+eps/4)(1+2*eps/5) on 7 sample values, parameter inequalities for Lemmas 4
+      and 6, Theorem 5 recurrence exponents for k = 1..5, 15 grazing-fraction stress tests,
+      4 clamped-lift stress tests (including open-band shrinking), and 2 illustrative k = 2
+      zero-clearance instances. Supporting sanity evidence only; does not prove T1 or T2.
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_checks.py"]
+        expected:
+          stdout_lines:
+            - "INEQ: PASS thm1_samples=7 l4_max=0.273029 l6_max=0.209063 k1=(17,2) k2=(711,22) k5=(33860037,2026)"
+            - "GRAZING: PASS tests=15 max_frac_over_eta=0.955"
+            - "CLAMPED_LIFT: PASS cases=4 min_open_margin=0.01181"
+            - "K2_INSTANCES: PASS corridor_cost=8.0 swap_cost=9.211103 swap_opt=9.022598"
+            - "ALL SUPPORTING CHECKS PASSED (does not prove T1/T2)"

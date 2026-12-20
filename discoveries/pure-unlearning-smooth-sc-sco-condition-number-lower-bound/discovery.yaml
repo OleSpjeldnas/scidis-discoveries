@@ -1,0 +1,54 @@
+id: pure-unlearning-smooth-sc-sco-condition-number-lower-bound
+title: "A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO"
+version: "1.0.0"
+published: 2026-12-20
+status: active
+category: research-result
+fields:
+  - machine-learning
+  - optimization
+  - machine-unlearning
+review_status: internally-reviewed
+summary: "Under Assumption 1 and Definitions 1–2 of Regehr, Kamath, and Lowy (arXiv:2606.01527), a Huber-curved smooth strongly convex loss family with exact condition number κ forces every pure ε-unlearner to suffer expected excess unlearning risk at least c₀ κ^{d/(d+2)} (L²/μ) B(n, m, d, ε) with absolute constant c₀ = 11/1,342,177,280,000 uniform in d (yielding κ^{1/3} at d = 1), proving the condition-number factor in the O(κ (L²/μ) B) upper bound cannot be removed."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every integer d ≥ 1, real L, μ > 0, and κ ≥ 21, put β = κμ, K' = (κ − 1)/10, ε = (d + 1) ln K', any even integer n ≥ 4K'², and m = n/2. On the closed ball W = B̄(0, L/(2μ)) ⊂ ℝ^d with baseline loss μ|w|²/2 and radial Huber losses μ|w|²/2 + (L/4) H_a(|w − c|) for c ∈ W (a = L/(4(β − μ))), Assumption 1 holds for every Borel probability P with exact parameters (μ, β, κ = β/μ) and best Lipschitz constant 3L/4 ≤ L, and every pure ε-unlearner with expected excess unlearning risk α (worst case over P, N ∈ [n − m, n], and measurable adversarial requests U(Z) with |Z \\ U(Z)| ≥ n − m) satisfies α ≥ c₂ η² L²/(μ K') ≥ c₀ κ^{d/(d+2)} (L²/μ) B(n, m, d, ε), where η = 1/10, c₂ = 11/1,342,177,280, c₀ = c₂/1000 = 11/1,342,177,280,000, and B(n, m, d, ε) = 1/n + (m/n)² e^{−2ε/(d+2)}."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+
+  - id: T2
+    kind: theorem
+    statement: "Setting d = 1 and γ = 1/3, for every κ₀ ≥ 1 and L, μ > 0, choosing κ = max(κ₀, 21), K' = (κ − 1)/10, ε = 2 ln K', n the least even integer ≥ 4K'², and m = n/2 gives a loss family satisfying Assumption 1 with exact condition number κ ≥ κ₀ on which every pure ε-unlearner has expected excess unlearning risk α ≥ c₀ κ^{1/3} (L²/μ) B(n, m, 1, ε)."
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+
+  - id: C1
+    kind: construction
+    statement: "A self-contained exact-rational Python script verifies 361,800 finite and arithmetic assertions for the proof—constant identities, exponent bookkeeping for d = 1..40, a dense rational α-grid over all three cases (108 parameter sets, 5,379 admissible α, 1,224 excluded points below target), 1-D and 2-D Huber loss properties, exact binomial tails, an exhaustive binary request-rule census for even n ≤ 12 (5,460 configurations), integer-power comparisons with B, and a constructive 1-D packing—while rejecting all 14 negative controls."
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify.py"]
+        expected:
+          stdout_lines:
+            - "negative control N10_tiny_alpha_admissible correctly_rejected"
+            - "negative control N11_reference_at_N_eq_n_double_eps correctly_rejected"
+            - "negative control N12_request_rule_off_by_one correctly_rejected"
+            - "negative control N13_c0_times_1e6 correctly_rejected"
+            - "negative control N1_wrong_constant_c2_over_10 correctly_rejected"
+            - "negative control N2_kappa_1 correctly_rejected"
+            - "negative control N2b_kappa_11_eps_0 correctly_rejected"
+            - "negative control N3_eps_zero correctly_rejected"
+            - "negative control N4_gamma_half_d1 correctly_rejected"
+            - "negative control N5_eta_2_5_markov correctly_rejected"
+            - "negative control N6_rho_l_16 correctly_rejected"
+            - "negative control N7_R_L_over_mu correctly_rejected"
+            - "negative control N8_wrong_a correctly_rejected"
+            - "negative control N9_n_2 correctly_rejected"
+            - "stats {\"case_grid_admissible_alpha\": 5379, \"case_grid_parameter_sets\": 108, \"case_grid_points_below_target_excluded\": 1224, \"request_rule_configurations_enumerated\": 5460}"
+            - "total_checks 361800 failures 0"
+            - "endpoint_holds: true"

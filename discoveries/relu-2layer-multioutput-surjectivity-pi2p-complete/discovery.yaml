@@ -1,0 +1,109 @@
+id: relu-2layer-multioutput-surjectivity-pi2p-complete
+title: "Multi-output two-layer ReLU surjectivity is Π₂ᵖ-complete, and bias removal fails for m = 2"
+version: "1.0.0"
+published: 2026-12-20
+status: active
+category: research-result
+fields:
+  - machine-learning-theory
+  - computational-complexity
+  - polyhedral-geometry
+review_status: internally-reviewed
+summary: >-
+  Deciding surjectivity of a one-hidden-layer ReLU network f(x) = W₂[W₁x + b₁]_+ + b₂
+  with rational parameters and input dimension d, hidden width n, and output dimension m
+  all part of the input is Π₂ᵖ-complete, resolving the conjecture of Froese, Grillo, and
+  Skutella (COLT 2025) for variable m. In addition, their bias-removal characterization
+  for m = 1 fails already at m = 2, while the forward implication holds in general.
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      Deciding surjectivity of f(x) = W₂[W₁x + b₁]_+ + b₂ with rational weights and biases
+      and d, n, m all part of the input is Π₂ᵖ-complete. Membership follows from a
+      polynomial-bit rational uncovered witness in an open cell of the facet-hyperplane
+      arrangement of the image pieces; hardness follows from a polynomial-time reduction
+      from ∀∃-3SAT producing instances with m = max(k, 1) + 2 via pass-through fibers
+      A(s) + diag(κ, 1)·N(ℝ²), relying on the exact gadget width w₀ = 53/10 (C1).
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Self-contained written proof in paper.md Sections 3 and 4 (membership via Schrijver's
+          LP complexity bound, Lemma S on the pinned-spread scalar network, fitting lemma,
+          size/bit-size bounds, and k = 0 dummy-variable padding), conditional on C1 for the
+          fixed 5-neuron gadget width and citing Stockmeyer (1976) / Wrathall (1976) for
+          Π₂ᵖ-completeness of ∀∃-3SAT.
+  - id: T2
+    kind: theorem
+    statement: >-
+      For every input dimension d, hidden width n, and output dimension m, if a one-hidden-layer
+      ReLU network f(x) = W₂[W₁x + b₁]_+ + b₂ is surjective onto ℝᵐ, then its bias-free
+      counterpart f₀(x) = W₂[W₁x]_+ is also surjective onto ℝᵐ.
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Self-contained proof in paper.md Section 4 using the uniform bound ‖f − f₀‖_∞ ≤ C
+          and closedness of the positively homogeneous cone f₀(ℝᵈ).
+  - id: C1
+    kind: construction
+    statement: >-
+      For the fixed 5-neuron network N: ℝ² → ℝ², the open uncovered set Ω = ℝ² \ N(ℝ²) has
+      supremum closed horizontal segment length w₀ = 53/10 (not attained; approached along
+      the open gap (−52/5, −51/10) at height c = 17/5), with no unbounded horizontal gaps
+      and no gaps growing to infinity.
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_lemma_g.py"]
+        expected:
+          stdout_lines:
+            - "critical_vertex_heights=9"
+            - "refined_breakpoints=12"
+            - "w0=53/10"
+            - "at_c=17/5"
+            - "open_gap_at_17_5=(-52/5, -51/10)"
+            - "open_gap_endpoints_covered=True"
+            - "unbounded=False"
+            - "grows=False"
+            - "LEMMA_G_HOLDS"
+  - id: C2
+    kind: construction
+    statement: >-
+      The converse of the bias-removal lemma (Froese–Grillo–Skutella Lemma 14b) fails for
+      m = 2: an explicit two-layer ReLU network ℝ² → ℝ² with 5 live hidden neurons (and its
+      6-row variant including one constant-zero neuron) has a surjective bias-free part f₀
+      but misses the rational points (−3, 1), (−2, 0), (−6, 5/2), and (−1/2, 0).
+    paper_anchor: "#c2"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_p2_counterexample.py"]
+        expected:
+          stdout_lines:
+            - "n6: f0_surjective=True missed_checked=4 covered_sanity=3"
+            - "n5: f0_surjective=True missed_checked=4 covered_sanity=3"
+            - "P2_COUNTEREXAMPLE_VERIFIED"
+  - id: C3
+    kind: construction
+    statement: >-
+      End-to-end exact-arithmetic checks of the reduction on k = l = 1 instances
+      (u ∨ v) ∧ (¬u ∨ ¬v) (true) and (u ∨ v) ∧ (u ∨ ¬v) (false) confirm Min = 51, Max = 124,
+      Λ = 73, κ = 1455/106, pinned bounds at 13 parameter values s, an exact uncovered
+      horizontal segment in the false fiber s* = −10, and exact preimages for 60 sampled
+      (s, y) points in the true instance. Sanity evidence only; general correctness is
+      established by T1.
+    paper_anchor: "#c3"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_e2e.py"]
+        expected:
+          stdout_lines:
+            - "Min=51"
+            - "Max=124"
+            - "Lambda=73"
+            - "kappa=1455/106"
+            - "s_samples_pinned=13"
+            - "false_fiber_segment_uncovered=True"
+            - "true_exact_preimages=60"
+            - "E2E_CHECKS_PASSED"
