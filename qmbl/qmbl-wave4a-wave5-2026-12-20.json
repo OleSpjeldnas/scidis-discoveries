@@ -1,0 +1,103 @@
+{
+  "licence": "MIT",
+  "team": "scidis",
+  "verifier": "c2c1d668ee3b74ff1e59b1379c51ae5e0b640daa",
+  "release": "qmbl-wave4a-wave5-2026-12-20",
+  "states": [
+    {
+      "instance": "Hubbard/square_64_P_14_4",
+      "entry_point": "qmbl/code/wave4a/hubbard.py:two",
+      "checkpoint": "hubbard64_14_4.msgpack",
+      "checkpoint_sha256": "045ff3f2b5be7fc1d6a38fef083bed4718f305c9e37eb48a832e091fb9eaab23",
+      "state_hash": "b49d28aec8c8c548",
+      "code_sha256": {
+        "qmbl/code/wave4a/hubbard.py": "79fab891c958379e6c43fe7d72461d981a6e24c9550bdf5be99577b0fdac5c08",
+        "qmbl/code/fermion_nqs/models_v1.py": "d5e5c804dcce9eb5f43ab3ae3df19ec07367b132634c51f6a193e215c280f6aa",
+        "qmbl/code/fermion_nqs/models_v2.py": "e96b00f577e90c5ac92a0a73fc6c4fc986babea150a9ff97d2543771fc942827",
+        "qmbl/code/fermion_nqs/models_hubbard_lanczos_v3.py": "6a4e4e566fdc32b8fe77dfb5ce81cf8f424e10aa98936458e96ca1963f285283",
+        "qmbl/code/fermion_nqs/models_hubbard_lanczos_v4.py": "6e4c82c6d10c0f35241c7eb1538aeefc419c277aaa5d7dd33f2feddb6fcec4cc"
+      }
+    },
+    {
+      "instance": "J1J2/square_256_P_0.45",
+      "entry_point": "qmbl/code/wave1/spin.py:square",
+      "checkpoint": "square256_j2_045.msgpack",
+      "checkpoint_sha256": "99f22fac5e15922020ac200328b9c3fc89bc7b631eee3a602194b51325174d0f",
+      "state_hash": "dadf14ad3be33416",
+      "code_sha256": {
+        "qmbl/code/wave1/spin.py": "8dc300a37fbb7cd10adc449e153ffdaee10fe246109539005a85447015c42603",
+        "qmbl/code/spin_nqs/models.py": "5ebdd6c8ed562f113ae5d31971a95dbb791e806287d5bee7377f05f5403840a5"
+      }
+    },
+    {
+      "instance": "Hubbard/square_64_P_28_4",
+      "entry_point": "qmbl/code/wave5_hubbard_insight/gen4/linear.py:build3",
+      "checkpoint": "hubbard64_28_4.msgpack",
+      "checkpoint_sha256": "23cdaf062a402c5824b85bffab0ab82e14374a082c63af200cd718357d327c52",
+      "state_hash": "87dd498c34bdf065",
+      "code_sha256": {
+        "qmbl/code/wave5_hubbard_insight/gen4/linear.py": "cf311883fd8162a49d1d418cc33f439f2853669d8a40b21ca13e86285e673625",
+        "qmbl/code/fermion_nqs/models_v1.py": "d5e5c804dcce9eb5f43ab3ae3df19ec07367b132634c51f6a193e215c280f6aa",
+        "qmbl/code/fermion_nqs/models_v2.py": "e96b00f577e90c5ac92a0a73fc6c4fc986babea150a9ff97d2543771fc942827",
+        "qmbl/code/fermion_nqs/models_hubbard_lanczos_v3.py": "6a4e4e566fdc32b8fe77dfb5ce81cf8f424e10aa98936458e96ca1963f285283",
+        "qmbl/code/wave4_hubbard64/hubbard.py": "915d27a95ca91b18218c6b3005112fb15fed026e4cfccb5358aaec73422a7cae",
+        "qmbl/code/wave5_hubbard_insight/gen4/onsite.py": "7445950589092cf388b997a874dfeb40baac9a91683595a9001248127960498a"
+      }
+    },
+    {
+      "instance": "Hubbard/square_64_P_28_8",
+      "entry_point": "qmbl/code/wave5_hubbard_insight/gen5_u8/model.py:build",
+      "checkpoint": "hubbard64_28_8.msgpack",
+      "checkpoint_sha256": "998f738538dee5e2cc99181c121fd6e11af4b080889b69be213f607681954fe1",
+      "state_hash": "c8159ea11db1af34",
+      "code_sha256": {
+        "qmbl/code/wave5_hubbard_insight/gen5_u8/model.py": "048eabc2de821e2875e23acd93daec76c020dba920b1a46f52fd588d734486ab",
+        "qmbl/code/fermion_nqs/models_v1.py": "d5e5c804dcce9eb5f43ab3ae3df19ec07367b132634c51f6a193e215c280f6aa",
+        "qmbl/code/fermion_nqs/models_v2.py": "e96b00f577e90c5ac92a0a73fc6c4fc986babea150a9ff97d2543771fc942827",
+        "qmbl/code/fermion_nqs/models_hubbard_lanczos_v3.py": "6a4e4e566fdc32b8fe77dfb5ce81cf8f424e10aa98936458e96ca1963f285283",
+        "qmbl/code/wave4_hubbard64/hubbard.py": "915d27a95ca91b18218c6b3005112fb15fed026e4cfccb5358aaec73422a7cae",
+        "qmbl/code/wave5_hubbard_insight/gen4/onsite.py": "7445950589092cf388b997a874dfeb40baac9a91683595a9001248127960498a"
+      }
+    },
+    {
+      "instance": "Hubbard/square_64_P_25_4",
+      "entry_point": "qmbl/code/wave5_hubbard_insight/hub25_u4/model.py:build",
+      "checkpoint": "hubbard64_25_4.msgpack",
+      "checkpoint_sha256": "89b9197293a634f626b3a49468136f494306b5e01b86c5e250d7be749b2a36f4",
+      "state_hash": "c3361887cb9fef02",
+      "code_sha256": {
+        "qmbl/code/wave5_hubbard_insight/hub25_u4/model.py": "0b44b36d7946a609fce0db110b7e8b3bce767044a5e3bc7e5066aa509153f6e0"
+      }
+    },
+    {
+      "instance": "Hubbard/square_64_P_22_4",
+      "entry_point": "qmbl/code/wave5_hubbard_insight/hub22_u4/model.py:build",
+      "checkpoint": "hubbard64_22_4.msgpack",
+      "checkpoint_sha256": "d812afe1a6011bec07b4b0beca27ab9dbd23d9285db4dcb1beadefd1b37780fa",
+      "state_hash": "dde862d6533fd644",
+      "code_sha256": {
+        "qmbl/code/wave5_hubbard_insight/hub22_u4/model.py": "9a0cb286228294000ba9fb1833cdc859a5e865c43e9f7e45f8edee03cb2c3602"
+      }
+    },
+    {
+      "instance": "Hubbard/square_100_P_40_4",
+      "entry_point": "qmbl/code/wave5_hubbard_insight/hub100_u4/model.py:build",
+      "checkpoint": "hubbard100_40_4.msgpack",
+      "checkpoint_sha256": "0a87c20905936f78e5fe5979ccd8fa306cd820ab8357d930a527488a1fe75fa1",
+      "state_hash": "03c9203d88c69b48",
+      "code_sha256": {
+        "qmbl/code/wave5_hubbard_insight/hub100_u4/model.py": "3ee95565a627138c094ba6f5e4eb4466513374be93e9846aa7b070c1ecb12d42"
+      }
+    },
+    {
+      "instance": "tJ/square_64_P_h14_J0.2",
+      "entry_point": "qmbl/code/wave5_tj64_h14/model.py:build",
+      "checkpoint": "tj64_h14_j02.msgpack",
+      "checkpoint_sha256": "4947ec09c9659e5a9dace36963a8308bb34cce407f3d9aea310e0dc52ef6e37f",
+      "state_hash": "b332462e764b0187",
+      "code_sha256": {
+        "qmbl/code/wave5_tj64_h14/model.py": "79c892f1f53b20a17e9b4033025ab0a3653a1cb50186ac96e1db80b18a750487"
+      }
+    }
+  ]
+}
