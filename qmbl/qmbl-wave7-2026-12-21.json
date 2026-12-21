@@ -1,0 +1,32 @@
+{
+  "licence": "MIT",
+  "team": "scidis",
+  "verifier": "9e6849c0638d764c1d3d62969756640047bfc997",
+  "release": "qmbl-wave7-2026-12-21",
+  "states": [
+    {
+      "instance": "Heisenberg/pyrochlore-2x2x3_48_P",
+      "entry_point": "qmbl/code/wave7_pyro48/model.py:build",
+      "checkpoint": "four.msgpack",
+      "checkpoint_sha256": "6826a398b5a3b7fe4c257ec8f6a28f76c12058fe6e5c7ebf96aa94b5b689094b",
+      "state_hash": "e2f2a1de3365003a",
+      "code_sha256": {
+        "qmbl/code/wave7_pyro48/model.py": "cd4493a107baf9afc15b5e09d62a4d20b81cf6a8b296592c4f5b6e2eadb7ad21"
+      },
+      "archive": "pyrochlore-2x2x3_48_P.zip",
+      "archive_sha256": "825da8854983c4e5ea969954526b6687815114a7ee8f5d722ef5429deeabab1b"
+    },
+    {
+      "instance": "J1J2/triangular_100_P_0.125",
+      "entry_point": "qmbl/code/wave7_tri100/model.py:build",
+      "checkpoint": "tri100_w7.msgpack",
+      "checkpoint_sha256": "d5d5238c2ba1324f54f3e4e4b2d9d175b9dd41c282f7090279648eb71a06ae4c",
+      "state_hash": "c037762c24d4fdd9",
+      "code_sha256": {
+        "qmbl/code/wave7_tri100/model.py": "c3a7c0eb0e592e800cc9420494ac29ee2d3af9938b9ab297020c424d91ad5d5e"
+      },
+      "archive": "triangular_100_P_0.125.zip",
+      "archive_sha256": "fdc7445c63c45e962e647e5d61b902fe2d2f3653c435b3719c998dca1a427a2e"
+    }
+  ]
+}
