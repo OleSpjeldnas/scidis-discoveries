@@ -1,0 +1,28 @@
+{
+  "licence": "MIT",
+  "team": "scidis",
+  "verifier": "c2c1d668ee3b74ff1e59b1379c51ae5e0b640daa",
+  "release": "qmbl-wave6-2026-12-20",
+  "states": [
+    {
+      "instance": "Hubbard/square_144_P_58_4",
+      "entry_point": "qmbl/code/wave6_hub144_u4/model.py:build",
+      "checkpoint": "hubbard144_58_4.msgpack",
+      "checkpoint_sha256": "69a117a52e1d31b5772ce294ee792faf2ab3473c982bbcea1a388e56fb3f50da",
+      "state_hash": "b65c167232a4587b",
+      "code_sha256": {
+        "qmbl/code/wave6_hub144_u4/model.py": "d4ec40aa262bcf497ecb5d75e7b22e5f053cb3984aac5a8b8e1028306ad09920"
+      }
+    },
+    {
+      "instance": "Hubbard/rectangular-6x16_96_P_42_8",
+      "entry_point": "qmbl/code/wave6_stripe_6x16_u8/model.py:build",
+      "checkpoint": "hubbard96_6x16_42_8.msgpack",
+      "checkpoint_sha256": "7d70d028f84325719ad8c0bb5635d42e04035e1dd2b6af258394689f867242ec",
+      "state_hash": "5e99feb3e0b643e2",
+      "code_sha256": {
+        "qmbl/code/wave6_stripe_6x16_u8/model.py": "8c0121b87cb2dbc3a45349ad909aa6be20765696437bbc8b4789b4a032a5cfec"
+      }
+    }
+  ]
+}
