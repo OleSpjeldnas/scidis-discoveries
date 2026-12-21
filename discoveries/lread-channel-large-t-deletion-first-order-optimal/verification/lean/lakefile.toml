@@ -1,0 +1,32 @@
+name = "lread"
+version = "0.1.0"
+
+[[lean_lib]]
+name = "LReadChannel"
+
+[[lean_lib]]
+name = "LReadFineWilf"
+
+[[lean_lib]]
+name = "LReadChebyshev"
+
+[[lean_lib]]
+name = "LReadIntegerCRC"
+
+[[lean_lib]]
+name = "LReadCollapse"
+
+[[lean_lib]]
+name = "LReadBadBurst"
+
+[[lean_lib]]
+name = "LReadAperiodic"
+
+[[lean_lib]]
+name = "LReadPrimeProduct"
+
+[[lean_lib]]
+name = "LReadCase3"
+
+[[lean_lib]]
+name = "LReadMain"

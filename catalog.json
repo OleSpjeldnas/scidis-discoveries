@@ -1,5 +1,5 @@
 {
-  "count": 23,
+  "count": 24,
   "discoveries": [
     {
       "category": "research-result",
@@ -506,6 +506,36 @@
       "status": "active",
       "summary": "For fixed k \u2265 2 and d/q \u2192 ln 2, Definite Defectives on the explicit Kautz\u2013Singleton design recovers a uniform d-subset of q^k items with vanishing error at the random near-constant-column achievability constant. The uniform finite-field bound underlying this comparison is formalized in Lean.",
       "title": "Definite Defectives on Kautz\u2013Singleton Matches the Random-Design Achievability Constant",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For integers q \u2265 2, \u2113 \u2265 5, and \u2113/2 < t \u2264 \u2113\u22122 and every pair of fixed boundary \u2113-mers, there exists a family of distinct length-n q-ary words correcting t read deletions for every n, with q^(nk) \u2264 |C_n|^k n^(tk+1) eventually for each integer k \u2265 1."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "coding-theory",
+        "formal-verification"
+      ],
+      "id": "lread-channel-large-t-deletion-first-order-optimal",
+      "path": "discoveries/lread-channel-large-t-deletion-first-order-optimal",
+      "published": "2026-12-21",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For fixed window length and deletion count above half the window length, a single code family attains first-order optimal redundancy through two deletions below the window length.",
+      "title": "First-order deletion codes for the large-deletion read channel",
       "version": "1.0.0"
     },
     {

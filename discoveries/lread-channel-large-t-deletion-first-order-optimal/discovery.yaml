@@ -1,0 +1,19 @@
+id: lread-channel-large-t-deletion-first-order-optimal
+title: First-order deletion codes for the large-deletion read channel
+version: "1.0.0"
+published: 2026-12-21
+status: active
+category: research-result
+fields: [coding-theory, formal-verification]
+review_status: internally-reviewed
+summary: For fixed window length and deletion count above half the window length, a single code family attains first-order optimal redundancy through two deletions below the window length.
+claims:
+  - id: T1
+    kind: theorem
+    statement: For integers q ≥ 2, ℓ ≥ 5, and ℓ/2 < t ≤ ℓ−2 and every pair of fixed boundary ℓ-mers, there exists a family of distinct length-n q-ary words correcting t read deletions for every n, with q^(nk) ≤ |C_n|^k n^(tk+1) eventually for each integer k ≥ 1.
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: LReadMain
+        declaration: lread_t_deletion_first_order_optimal

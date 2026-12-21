@@ -2,6 +2,10 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2026-12-21
+
+- Published `lread-channel-large-t-deletion-first-order-optimal`, a Lean-verified existence theorem for overlapping-window deletion codes.
+
 ## 2026-12-20
 
 - Published `noisy-network-gme-clique-chain-polylog-degree-agme`: explicit clique-chain AGME isotropic quantum networks at degree $O((\log N)^{\log_2 5})$ (Lean 4) and $O(\log N)$ via the published hashing bound.
