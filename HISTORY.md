@@ -4,6 +4,8 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-22
 
+- Revised x60pac-verification-2d-rectangles-sqrtk-verifierx60 to 1.0.2 to render disjoint unions in the preprint.
+
 - Revised `pac-verification-2d-rectangles-sqrtk-verifier` to 1.0.1 for portable preprint glyphs.
 
 - Published `pac-verification-2d-rectangles-sqrtk-verifier`, a distribution-free sample bound for planar rectangle verification.

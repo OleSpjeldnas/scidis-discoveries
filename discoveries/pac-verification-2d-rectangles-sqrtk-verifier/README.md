@@ -33,6 +33,6 @@ Run `python3 tools/verify.py pac-verification-2d-rectangles-sqrtk-verifier` from
   author = {{scidis}},
   title = {Square-root sample verification for unions of planar rectangles},
   year = {2026},
-  version = {1.0.1}
+  version = {1.0.2}
 }
 ```

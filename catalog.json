@@ -685,7 +685,7 @@
       "status": "active",
       "summary": "A prover-supplied quantile grid and tests of marginal boundary mass and dyadic box discrepancies yield a distribution-free planar verification bound.",
       "title": "Square-root sample verification for unions of planar rectangles",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "category": "research-result",

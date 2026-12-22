@@ -95,7 +95,7 @@ lies in `I`, which contradicts maximality. At level `L` only one dyadic interval
 **Corollary 3.5 (shapes).** A *shape* is `s = (l_x,l_y) ∈ {0..L}^2`. Its *boxes* are the products of a level-`l_x`
 dyadic index interval and a level-`l_y` dyadic index interval. For each `s`, these boxes partition the
 index grid. Let `R'_1,…,R'_k` be pairwise disjoint grid rectangles in `{0..2^L−1}^2`. Then the disjoint union of the
-products of maximal pieces is a family `W = ⊔_s W_s` of pairwise disjoint boxes with `|W_s| ≤ 4k`. For every
+products of maximal pieces is a family `W = ∪_s W_s` of pairwise disjoint boxes with `|W_s| ≤ 4k`. For every
 additive `ν`, `Σ_s Σ_{B∈W_s} ν(B) = ν(∪R'_i)`. Consequently some shape `s` has
 `Σ_{B∈W_s} ν(B) ≥ ν(∪R'_i)/(L+1)^2`. 
 
@@ -208,8 +208,8 @@ also gives the coarser explicit bound `m*(k,ε) ≤ 17 · √k · (ln(k+1))^{17}
 randomized, is a measurable random element that is independent of the verifier's private samples and
 randomness. Disintegrating over `Law(θ)` gives `P(bad) = ∫ P(bad | θ = t) dLaw(θ)(t)`. Given `θ = t`, the
 verifier's samples are still i.i.d. from `D`, so it suffices to prove `P(bad | θ = t) ≤ 1/10` for each fixed
-message `t`. Fix `θ`, and suppose `h ∉ G(D,ε)`. Then some `R = ⊔_{i≤k} R_i ∈ F_k` has
-`err(R,D) < err(h,D) − ε`. Let `R' = ⊔R'_i` be the inner rounding of Lemma 3.2. It is a union of `≤ k`
+message `t`. Fix `θ`, and suppose `h ∉ G(D,ε)`. Then some `R = ∪_{i≤k} R_i ∈ F_k` has
+`err(R,D) < err(h,D) − ε`. Let `R' = ∪R'_i` be the inner rounding of Lemma 3.2. It is a union of `≤ k`
 disjoint grid rectangles. Let `B_x` be the union of the boundary columns of all `R_i` (at most `2k`
 non-singleton columns), and define `B_y` likewise. We claim that at least one of the following deterministic
 properties holds:
