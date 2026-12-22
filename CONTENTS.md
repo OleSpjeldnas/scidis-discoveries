@@ -129,7 +129,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-22 | [Square-root sample verification for unions of planar rectangles](discoveries/pac-verification-2d-rectangles-sqrtk-verifier/README.md) | `machine-learning`, `statistical-verification` | `analytical-proof` | `1.0.0` |
+| 2026-12-22 | [Square-root sample verification for unions of planar rectangles](discoveries/pac-verification-2d-rectangles-sqrtk-verifier/README.md) | `machine-learning`, `statistical-verification` | `analytical-proof` | `1.0.1` |
 | 2026-12-21 | [First-order deletion codes for the large-deletion read channel](discoveries/lread-channel-large-t-deletion-first-order-optimal/README.md) | `coding-theory`, `formal-verification` | `lean-formalized` | `1.0.0` |
 | 2026-12-20 | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `computational-geometry`, `robotics`, `motion-planning`, `real-algebraic-geometry`, `approximation-algorithms` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-20 | [Multi-output two-layer ReLU surjectivity is Π₂ᵖ-complete, and bias removal fails for m = 2](discoveries/relu-2layer-multioutput-surjectivity-pi2p-complete/README.md) | `machine-learning-theory`, `computational-complexity`, `polyhedral-geometry` | `analytical-proof`, `exact-computation` | `1.0.0` |
