@@ -1,0 +1,30 @@
+{
+  "licence": "MIT",
+  "team": "scidis",
+  "verifier": "9e6849c0638d764c1d3d62969756640047bfc997",
+  "release": "qmbl-wave8-hub144-u8-2026-12-22",
+  "states": [
+    {
+      "instance": "Hubbard/square_144_P_63_8",
+      "entry_point": "qmbl/code/wave8_hub144_u8/model.py:build",
+      "checkpoint": "u8_63_v2.msgpack",
+      "checkpoint_sha256": "da54fc9f1b65757b0b6c27a372a30bb9e71a86ce69082415e3596b395bf60352",
+      "state_hash": "e675149f5bcc0848",
+      "code_sha256": {
+        "qmbl/code/wave8_hub144_u8/model.py": "a1f6f322b0ee1b4f0ecb6238869bced9c9b775a850f083a3ec9083b9f9d915dc"
+      },
+      "archive": "square_144_P_63_8.zip",
+      "archive_sha256": "caccd454ad40e786d4722eb86d072cfd09bc99451d8e13388f295f6b039b2a74"
+    }
+  ],
+  "assets_sha256": {
+    "LICENSE": "b50344b1e2d5b624b37f1e6601bc9e97bff747e14b3ee25ffc8549bd95115a76",
+    "combined.json": "cd266936cf5cbe9073a60ba334e85cd90cb546954916826f75f69fae061cb77d",
+    "instance.json": "f010d7053f65d62c24974b53972246d2279b9aabe9c5441bc941d8e63ca1da92",
+    "model.py": "a1f6f322b0ee1b4f0ecb6238869bced9c9b775a850f083a3ec9083b9f9d915dc",
+    "score_1.json": "c7aad8564e9027d316bbad359407839c8c421e54875e502aa727ed3f48a534c8",
+    "score_2.json": "1865a66915475d57cab2348643812c478a149da46ab2c1e7cf305f5afa5a0b0c",
+    "square_144_P_63_8.zip": "caccd454ad40e786d4722eb86d072cfd09bc99451d8e13388f295f6b039b2a74",
+    "u8_63_v2.msgpack": "da54fc9f1b65757b0b6c27a372a30bb9e71a86ce69082415e3596b395bf60352"
+  }
+}
