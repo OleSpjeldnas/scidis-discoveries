@@ -2,6 +2,10 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2026-12-22
+
+- Published `pac-verification-2d-rectangles-sqrtk-verifier`, a distribution-free sample bound for planar rectangle verification.
+
 ## 2026-12-21
 
 - Published `lread-channel-large-t-deletion-first-order-optimal`, a Lean-verified existence theorem for overlapping-window deletion codes.

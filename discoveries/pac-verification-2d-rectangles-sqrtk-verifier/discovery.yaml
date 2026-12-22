@@ -1,0 +1,16 @@
+id: pac-verification-2d-rectangles-sqrtk-verifier
+title: "Square-root sample verification for unions of planar rectangles"
+version: "1.0.0"
+published: 2026-12-22
+status: active
+category: research-result
+fields: [machine-learning, statistical-verification]
+review_status: internally-reviewed
+summary: "A prover-supplied quantile grid and tests of marginal boundary mass and dyadic box discrepancies yield a distribution-free planar verification bound."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every integer k ≥ 2, every 0 < ε < 1/8, and every Borel distribution of binary-labeled points in the unit square, a one-message proper PAC verification protocol for unions of at most k disjoint closed axis-aligned rectangles uses O(√k log⁵(k/ε)/ε²) labeled verifier samples, with completeness at least 0.97 and probability of an accepted output whose error exceeds the optimum by more than ε at most 0.1."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof

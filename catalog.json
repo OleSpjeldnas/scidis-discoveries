@@ -1,5 +1,5 @@
 {
-  "count": 24,
+  "count": 25,
   "discoveries": [
     {
       "category": "research-result",
@@ -655,6 +655,36 @@
       "status": "active",
       "summary": "An explicit chain of cliques K_m joined by complete bipartite K_{m,m} links is genuinely multipartite entangled in every local dimension d >= 2 and visibility p >= 3/sqrt(10) at maximum degree O((log N)^{log_2 5}), formalized in Lean 4, and reaches O(log N) when using the published hashing distillation bound.",
       "title": "Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every integer k \u2265 2, every 0 < \u03b5 < 1/8, and every Borel distribution of binary-labeled points in the unit square, a one-message proper PAC verification protocol for unions of at most k disjoint closed axis-aligned rectangles uses O(\u221ak log\u2075(k/\u03b5)/\u03b5\u00b2) labeled verifier samples, with completeness at least 0.97 and probability of an accepted output whose error exceeds the optimum by more than \u03b5 at most 0.1."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "machine-learning",
+        "statistical-verification"
+      ],
+      "id": "pac-verification-2d-rectangles-sqrtk-verifier",
+      "path": "discoveries/pac-verification-2d-rectangles-sqrtk-verifier",
+      "published": "2026-12-22",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "A prover-supplied quantile grid and tests of marginal boundary mass and dyadic box discrepancies yield a distribution-free planar verification bound.",
+      "title": "Square-root sample verification for unions of planar rectangles",
       "version": "1.0.0"
     },
     {
