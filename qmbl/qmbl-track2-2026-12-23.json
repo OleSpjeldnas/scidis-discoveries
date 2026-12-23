@@ -1,0 +1,232 @@
+{
+  "licence": "MIT",
+  "team": "scidis",
+  "verifier": "9e6849c0638d764c1d3d62969756640047bfc997",
+  "release": "qmbl-track2-2026-12-23",
+  "states": [
+    {
+      "instance": "HEG3D/sc_14_P_7_7_1",
+      "entry_point": "qmbl/code/track2_heg/heg3d_orbital_bf_rs1_model.py:build",
+      "checkpoint": "sc_14_P_7_7_1.msgpack",
+      "checkpoint_sha256": "993b2e4a8310e1b61760b793cf06515c8f0a9134d7e4b077a01614c9b5e8ac82",
+      "state_hash": "d4e8eb5ae62fe9af",
+      "energy_per_site": 0.568680099086651,
+      "sigma_per_site": 2.5110979352193684e-05,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg3d_orbital_bf_rs1_model.py": "1b4bb38633114916b1c3f016819d658ad6d736796d982ccccac794812abfd97e"
+      },
+      "archive": "sc_14_P_7_7_1.zip",
+      "archive_sha256": "a245430f06edabb3db7a9bf44b6e30ef66d1954e9f21de6aee0b3c11e2daa210"
+    },
+    {
+      "instance": "HEG3D/sc_14_P_7_7_2",
+      "entry_point": "qmbl/code/track2_heg/heg3d_orbital_bf_rs2_model.py:build",
+      "checkpoint": "sc_14_P_7_7_2.msgpack",
+      "checkpoint_sha256": "9a819d14cb39c8c6124bc1dd0c2559d79474961c083c9fe94173bb487d337466",
+      "state_hash": "46a1dd9172bb4778",
+      "energy_per_site": -0.008545170089395945,
+      "sigma_per_site": 1.279564163226955e-05,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg3d_orbital_bf_rs2_model.py": "1d992ef4558a7fa14c1e1d0d375c3256425fdbcce6024930eaea52180ccef376"
+      },
+      "archive": "sc_14_P_7_7_2.zip",
+      "archive_sha256": "3ccb6f0ce86f7bef14b14e9012a92c962100e855f65012f9653428e4b93a777e"
+    },
+    {
+      "instance": "HEG3D/sc_66_P_33_33_1",
+      "entry_point": "qmbl/code/track2_heg/heg_large_n_rpa_bf_model.py:build",
+      "checkpoint": "sc_66_P_33_33_1.msgpack",
+      "checkpoint_sha256": "eb9563cbf8711fe55ec95b0354f452eb89d3155dd33600ba7cd6ecf9cb758990",
+      "state_hash": "0c868909b09db2d8",
+      "energy_per_site": 0.5709570723739847,
+      "sigma_per_site": 1.7736483486384982e-05,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_large_n_rpa_bf_model.py": "7d4bc83f4316edf00e2d8dc5c46c13a57eb47f1478109ce82eec63a42263f6d7"
+      },
+      "archive": "sc_66_P_33_33_1.zip",
+      "archive_sha256": "ab29681772f00ad14f3fe98e336690984998e756d1d74d96a042badbd36af05b"
+    },
+    {
+      "instance": "HEG2D/square_21_P_21_0_75",
+      "entry_point": "qmbl/code/track2_heg/heg_highrs_rpa_model.py:build",
+      "checkpoint": "square_21_P_21_0_75.msgpack",
+      "checkpoint_sha256": "4cc0c82e7d705e2f28b29cd29dc3e2237ae37f22d1e890f0bedeab59beef3a8e",
+      "state_hash": "3c7b00b94d1e41a0",
+      "energy_per_site": -0.01349124886048467,
+      "sigma_per_site": 2.582539995533136e-07,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_highrs_rpa_model.py": "3c27a61e549241a46a221176e483d1c2eeaf52096e4af194dbbe020b436dada3"
+      },
+      "archive": "square_21_P_21_0_75.zip",
+      "archive_sha256": "7f6f54eda65fbcf9f16af5dd1a5a5cdf8c3f5a4b773a4cf373c506443387f998"
+    },
+    {
+      "instance": "HEG2D/square_26_P_13_13_1",
+      "entry_point": "qmbl/code/track2_heg/heg2d_2p2h_bf_model.py:build",
+      "checkpoint": "square_26_P_13_13_1.msgpack",
+      "checkpoint_sha256": "664233c908e9d03121d6707c6707661df604c387b495146842c032a4b08a0868",
+      "state_hash": "66f19ce242e0de1a",
+      "energy_per_site": -0.19771112268516802,
+      "sigma_per_site": 5.9817884070985994e-05,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg2d_2p2h_bf_model.py": "e836a4161324f5fd6e67ce193ea5aeef483e09a5d37bc9a5e960b4f231dd0c42"
+      },
+      "archive": "square_26_P_13_13_1.zip",
+      "archive_sha256": "20c9c49af4bd6f3ba9a4012a01d916b3859222199ee6c08d1c08f274cb04aaa4"
+    },
+    {
+      "instance": "HEG2D/square_26_P_13_13_50",
+      "entry_point": "qmbl/code/track2_heg/heg_highrs_rpa_model.py:build",
+      "checkpoint": "square_26_P_13_13_50.msgpack",
+      "checkpoint_sha256": "54cfb8beeab3f06798537176d0241d2dfdd4be1723a5593dd3eecf16336e7a8a",
+      "state_hash": "9f73b7c7b2a9d458",
+      "energy_per_site": -0.019791332447617577,
+      "sigma_per_site": 5.501843433596313e-07,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_highrs_rpa_model.py": "3c27a61e549241a46a221176e483d1c2eeaf52096e4af194dbbe020b436dada3"
+      },
+      "archive": "square_26_P_13_13_50.zip",
+      "archive_sha256": "69f26adc6adef0efd8468be1d38691abd53bc6a88c835c958ca0eaf83914904a"
+    },
+    {
+      "instance": "HEG2D/square_58_P_29_29_1",
+      "entry_point": "qmbl/code/track2_heg/heg_large_n_rpa_bf_model.py:build",
+      "checkpoint": "square_58_P_29_29_1.msgpack",
+      "checkpoint_sha256": "d66c2fc31ac147262cbdcfd48043be61ee33bd3fdfa22474b8229eb3e239ddf4",
+      "state_hash": "c6bb6257138a5ab8",
+      "energy_per_site": -0.20536655593564004,
+      "sigma_per_site": 2.7760971999558212e-05,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_large_n_rpa_bf_model.py": "7d4bc83f4316edf00e2d8dc5c46c13a57eb47f1478109ce82eec63a42263f6d7"
+      },
+      "archive": "square_58_P_29_29_1.zip",
+      "archive_sha256": "df6c15bf48cf4df647b88b7aa2fe4c79ef9db44dfdb30f8d208b1d6479e20691"
+    },
+    {
+      "instance": "HEG2D/square_18_P_9_9_0.1",
+      "entry_point": "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py:build",
+      "checkpoint": "square_18_P_9_9_0.1.msgpack",
+      "checkpoint_sha256": "cc95f08f800e582a1a0e3a6464e0709e09843b9824147a49b82485315fc22b80",
+      "state_hash": "1ceff363a096b8cc",
+      "energy_per_site": 40.131098486962564,
+      "sigma_per_site": 0.000678206102194771,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py": "2fadb9bda9ab2d0491ec52660512e6299e4faee80200113f58bdbcbbe3c179c3"
+      },
+      "archive": "square_18_P_9_9_0.1.zip",
+      "archive_sha256": "686ad5d3d15ff4086ed3b7499b816c2986b7bbee3c2d48fdaf0781991aadb681"
+    },
+    {
+      "instance": "HEG2D/square_18_P_9_9_0.5",
+      "entry_point": "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py:build",
+      "checkpoint": "square_18_P_9_9_0.5.msgpack",
+      "checkpoint_sha256": "6ab051b7775a9254c9ea2f53c7d5c8d6b26355e93c4aaa0ef57e1aa57d0b3604",
+      "state_hash": "ddf2fd7329f8dc76",
+      "energy_per_site": 0.4932561114654333,
+      "sigma_per_site": 0.00011716131693443394,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py": "2fadb9bda9ab2d0491ec52660512e6299e4faee80200113f58bdbcbbe3c179c3"
+      },
+      "archive": "square_18_P_9_9_0.5.zip",
+      "archive_sha256": "20b0f5f1bc3e5a8e5832d5158b2ffef0146ba65a0828654a06ff3c0660911384"
+    },
+    {
+      "instance": "HEG2D/square_18_P_9_9_1",
+      "entry_point": "qmbl/code/track2_heg/heg2d_2p2h_bf_model.py:build",
+      "checkpoint": "square_18_P_9_9_1.msgpack",
+      "checkpoint_sha256": "66f4835138b70984048fe7a16c8fe435ce1115af5c15538842f45e5e5a75fc31",
+      "state_hash": "ef6dd2843faddd8d",
+      "energy_per_site": -0.2583819306468818,
+      "sigma_per_site": 5.2499234348614766e-05,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg2d_2p2h_bf_model.py": "e836a4161324f5fd6e67ce193ea5aeef483e09a5d37bc9a5e960b4f231dd0c42"
+      },
+      "archive": "square_18_P_9_9_1.zip",
+      "archive_sha256": "29fb1ba7da00ef17625fd5d6a81dd76f5670c40d7f24ca555e562b7cf3566eb6"
+    },
+    {
+      "instance": "HEG2D/square_18_P_9_9_2",
+      "entry_point": "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py:build",
+      "checkpoint": "square_18_P_9_9_2.msgpack",
+      "checkpoint_sha256": "6e4f743249b25481d33e59c6610ddac4034ef94edec930ecb828bbc9fd29bf53",
+      "state_hash": "2ddaf6a60b3fbd3b",
+      "energy_per_site": -0.2719268391313464,
+      "sigma_per_site": 2.2163875400687338e-05,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py": "2fadb9bda9ab2d0491ec52660512e6299e4faee80200113f58bdbcbbe3c179c3"
+      },
+      "archive": "square_18_P_9_9_2.zip",
+      "archive_sha256": "addaee6b40bc5e905925a920701315af812027c283da856b0a13fbc3223259f9"
+    },
+    {
+      "instance": "HEG2D/square_26_P_13_13_0.1",
+      "entry_point": "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py:build",
+      "checkpoint": "square_26_P_13_13_0.1.msgpack",
+      "checkpoint_sha256": "f44018e03e82d41e89945d69b3c31f15e67945fc09079d26fa3f6f303d1207c8",
+      "state_hash": "f5b1b43027bbfa72",
+      "energy_per_site": 45.81214641667892,
+      "sigma_per_site": 0.0008214593833051394,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py": "2fadb9bda9ab2d0491ec52660512e6299e4faee80200113f58bdbcbbe3c179c3"
+      },
+      "archive": "square_26_P_13_13_0.1.zip",
+      "archive_sha256": "8e352bd1a41a9ed4442acc25ce1bf5647cc48164e7ff63556a0edebb2cab44d1"
+    },
+    {
+      "instance": "HEG2D/square_26_P_13_13_0.5",
+      "entry_point": "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py:build",
+      "checkpoint": "square_26_P_13_13_0.5.msgpack",
+      "checkpoint_sha256": "df4db2ac63425d3c68afa159752840c4d2c489441ce767f888272b03de07951e",
+      "state_hash": "425d8388aa607943",
+      "energy_per_site": 0.732862906678099,
+      "sigma_per_site": 0.00015979639227485298,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py": "2fadb9bda9ab2d0491ec52660512e6299e4faee80200113f58bdbcbbe3c179c3"
+      },
+      "archive": "square_26_P_13_13_0.5.zip",
+      "archive_sha256": "69cfba6737a60bffbfb0357423df043737dfa24de9076ef1fb539508701536b2"
+    },
+    {
+      "instance": "HEG2D/square_42_P_21_21_0.1",
+      "entry_point": "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py:build",
+      "checkpoint": "square_42_P_21_21_0.1.msgpack",
+      "checkpoint_sha256": "5f625069b0d7c22d2ad0ff15245e32a8211778537730a80f69a0191794487774",
+      "state_hash": "c6326dbdca25864c",
+      "energy_per_site": 42.194401992518216,
+      "sigma_per_site": 0.002179236151104155,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py": "2fadb9bda9ab2d0491ec52660512e6299e4faee80200113f58bdbcbbe3c179c3"
+      },
+      "archive": "square_42_P_21_21_0.1.zip",
+      "archive_sha256": "497bba465b651821790fdccfd4717ecc5d70e4c8d19d321973528cd576eef3d0"
+    },
+    {
+      "instance": "HEG2D/square_42_P_21_21_0.5",
+      "entry_point": "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py:build",
+      "checkpoint": "square_42_P_21_21_0.5.msgpack",
+      "checkpoint_sha256": "696cf4a1b6462e39706aebfe1503dca521297400a1d0aca125608062f33cc8da",
+      "state_hash": "0e9c5abbd6bcd56e",
+      "energy_per_site": 0.5996607031818206,
+      "sigma_per_site": 0.00028832544869053864,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py": "2fadb9bda9ab2d0491ec52660512e6299e4faee80200113f58bdbcbbe3c179c3"
+      },
+      "archive": "square_42_P_21_21_0.5.zip",
+      "archive_sha256": "afd11a52054b0aea1fdc5053c2ee66eb9898402585eb5dbb7fc82970e8dfaf08"
+    },
+    {
+      "instance": "HEG3D/sc_66_P_33_33_2",
+      "entry_point": "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py:build",
+      "checkpoint": "sc_66_P_33_33_2.msgpack",
+      "checkpoint_sha256": "52b6b8b50f86889e83f7f593ed006d5c8b8a6052d45c95600902610da639cb49",
+      "state_hash": "53f632d94012f180",
+      "energy_per_site": 0.0027390403691878455,
+      "sigma_per_site": 5.554319740269448e-05,
+      "code_sha256": {
+        "qmbl/code/track2_heg/heg_rs_scaled_bf_model.py": "2fadb9bda9ab2d0491ec52660512e6299e4faee80200113f58bdbcbbe3c179c3"
+      },
+      "archive": "sc_66_P_33_33_2.zip",
+      "archive_sha256": "7450b32d1dbc313f3ee610e973faec733037f9242036ff35731caca35f528778"
+    }
+  ]
+}
