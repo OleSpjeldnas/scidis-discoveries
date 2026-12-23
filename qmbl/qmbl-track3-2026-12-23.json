@@ -1,0 +1,219 @@
+{
+  "licence": "MIT",
+  "team": "scidis",
+  "verifier": "9e6849c0638d764c1d3d62969756640047bfc997",
+  "release": "qmbl-track3-2026-12-23",
+  "states": [
+    {
+      "instance": "Hsheet/square_4_O_R2.4_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hsheet4_r24_model.py:build",
+      "checkpoint": "square_4_O_R2.4_none.npz",
+      "checkpoint_sha256": "050451d7986d4fadd067f29a2005f7fcd4fa30e2121819770c0f44581b70bb11",
+      "state_hash": "bb139965e313f956",
+      "energy_per_site": -0.5282104209958576,
+      "sigma_per_site": 7.415557270746034e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hsheet4_r24_model.py": "9bbf157a8f062f98c4ce983aaa067fc44c3947d074da592f78f99dba7829714c"
+      },
+      "archive": "square_4_O_R2.4_none.zip",
+      "archive_sha256": "0aaa2af7f580ae4004f0879da802c2e9737afa008a27308057896012cc0bb5c1"
+    },
+    {
+      "instance": "Hsheet/square_4_O_R1_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hsheet4_r1_model.py:build",
+      "checkpoint": "square_4_O_R1_none.npz",
+      "checkpoint_sha256": "c6fc8e003f76f6707d3191544639c01ded2780729cd3ef99c61bc027eb08d5ed",
+      "state_hash": "11599c3cc0f6381d",
+      "energy_per_site": -0.35970727444003375,
+      "sigma_per_site": 1.4974422394160413e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hsheet4_r1_model.py": "14a865134de86b370ab907c97eee595cff7219c178758d5a948ad9a54ff08ce0"
+      },
+      "archive": "square_4_O_R1_none.zip",
+      "archive_sha256": "c6f69edc3b92d904d5565d9957b583690b0ed18f25495df6a85a8607272698c1"
+    },
+    {
+      "instance": "Hchain/chain_10_O_R1_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hchain10_r1_model.py:build",
+      "checkpoint": "chain_10_O_R1_none.npz",
+      "checkpoint_sha256": "6f888e2705d1c10f795538e160a934cb982dfdc8d835beb34f1518d5c5fc6a2d",
+      "state_hash": "01815000716add0f",
+      "energy_per_site": -0.44207243010806646,
+      "sigma_per_site": 1.6017590008891833e-05,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hchain10_r1_model.py": "b44aab2da0d60b1b95484c2ce4d55ca71787b1a54e437c93aa27997b2d7bc17c"
+      },
+      "archive": "chain_10_O_R1_none.zip",
+      "archive_sha256": "db891fe3049fad339b1aac29f138884c23d16aa523e597a4c5f95cef0951d77d"
+    },
+    {
+      "instance": "Hchain/chain_10_O_R1.2_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hchain10_eq_model.py:build",
+      "checkpoint": "chain_10_O_R1.2_none.npz",
+      "checkpoint_sha256": "dd58d42e93716d0cb8b605e86964c50a1c55c317da6cdf73ca0b02df36b0e129",
+      "state_hash": "de1457840ca3a2a9",
+      "energy_per_site": -0.5145961025988215,
+      "sigma_per_site": 7.4860800047338965e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hchain10_eq_model.py": "3107d5b4ffc1aaf603a0e1f0aa3d9676e01efabffe715390133da6938b2265e5"
+      },
+      "archive": "chain_10_O_R1.2_none.zip",
+      "archive_sha256": "4548645e3dde35c8c04d9bf60b4d1e703cce1a5d3c1abee2bedc281fa0692a42"
+    },
+    {
+      "instance": "Hchain/chain_10_O_R1.4_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hchain10_eq_model.py:build",
+      "checkpoint": "chain_10_O_R1.4_none.npz",
+      "checkpoint_sha256": "2babdbf1c9040dc5a443c979a4256d7370e6ad92053d16fbdcb22190cd0c60e4",
+      "state_hash": "2cd89e3183f09a9b",
+      "energy_per_site": -0.5488782660343775,
+      "sigma_per_site": 6.927939518078097e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hchain10_eq_model.py": "3107d5b4ffc1aaf603a0e1f0aa3d9676e01efabffe715390133da6938b2265e5"
+      },
+      "archive": "chain_10_O_R1.4_none.zip",
+      "archive_sha256": "d8ea288445d4f19cccb38961b251508655e3d19cffc103a4fdd7af157a87d781"
+    },
+    {
+      "instance": "Hchain/chain_10_O_R1.6_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hchain10_eq_model.py:build",
+      "checkpoint": "chain_10_O_R1.6_none.npz",
+      "checkpoint_sha256": "89cce71e3d756f75046efe44f8246c61be909609e87efec3c056537113c551b1",
+      "state_hash": "9eb1a618973eec8c",
+      "energy_per_site": -0.5629791298991849,
+      "sigma_per_site": 5.968823949789946e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hchain10_eq_model.py": "3107d5b4ffc1aaf603a0e1f0aa3d9676e01efabffe715390133da6938b2265e5"
+      },
+      "archive": "chain_10_O_R1.6_none.zip",
+      "archive_sha256": "6e800b8c7d9071245c4642511f2edc3743245be0aa8c34a329d3eff02fc7370a"
+    },
+    {
+      "instance": "Hchain/chain_10_O_R1.8_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hchain10_eq_model.py:build",
+      "checkpoint": "chain_10_O_R1.8_none.npz",
+      "checkpoint_sha256": "4c7efed3e5d2aff0f5d6b402cb75fe8cf7126764606f332974a3637ddfc7ca5f",
+      "state_hash": "bbe387ca34f4da9f",
+      "energy_per_site": -0.5663080555222018,
+      "sigma_per_site": 5.8608024510095126e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hchain10_eq_model.py": "3107d5b4ffc1aaf603a0e1f0aa3d9676e01efabffe715390133da6938b2265e5"
+      },
+      "archive": "chain_10_O_R1.8_none.zip",
+      "archive_sha256": "fdd0c949f2b3d48a0d17034b3761d4b5acb5bba55faeacbfc12cd79d00dda453"
+    },
+    {
+      "instance": "Hchain/chain_10_O_R2_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hchain10_eq_model.py:build",
+      "checkpoint": "chain_10_O_R2_none.npz",
+      "checkpoint_sha256": "e836bb7adf5ed2ee297652586ca8e96b627e5cc5381ee2af106deaa1b11ee861",
+      "state_hash": "6884954be3fbe459",
+      "energy_per_site": -0.5638858653189973,
+      "sigma_per_site": 5.726381521665139e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hchain10_eq_model.py": "3107d5b4ffc1aaf603a0e1f0aa3d9676e01efabffe715390133da6938b2265e5"
+      },
+      "archive": "chain_10_O_R2_none.zip",
+      "archive_sha256": "41ddd6aa0f1d9dc5d890a90c3fcfda664259f4fa92ff08dcc85639ecbb6684e2"
+    },
+    {
+      "instance": "Hchain/chain_10_O_R2.4_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hchain10_eq_model.py:build",
+      "checkpoint": "chain_10_O_R2.4_none.npz",
+      "checkpoint_sha256": "afd81bb4dcc565e71e23598566a0760753157d57bdb8ff5418c98d122f2e0889",
+      "state_hash": "dcb872fcd5d6f32a",
+      "energy_per_site": -0.551678376308347,
+      "sigma_per_site": 7.886851322839654e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hchain10_eq_model.py": "3107d5b4ffc1aaf603a0e1f0aa3d9676e01efabffe715390133da6938b2265e5"
+      },
+      "archive": "chain_10_O_R2.4_none.zip",
+      "archive_sha256": "a247c1bd2240778de17a5bd277b03bc602cf0d5e866b3f3b2d65d3f5d703cdc9"
+    },
+    {
+      "instance": "Hchain/chain_10_O_R2.8_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hchain10_stretched_model.py:build",
+      "checkpoint": "chain_10_O_R2.8_none.npz",
+      "checkpoint_sha256": "cb3452728deb338f9b5afd8a6cc8ed7477fb9b25d35f21ef045573a9deeb3fec",
+      "state_hash": "6e65eab122029369",
+      "energy_per_site": -0.5374536206784819,
+      "sigma_per_site": 1.6356508563328192e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hchain10_stretched_model.py": "583c2bd4bf47dcb20f909ec31b39d4c60b562c53d8ca803669c02b7b21cd58fc"
+      },
+      "archive": "chain_10_O_R2.8_none.zip",
+      "archive_sha256": "69555a75e89f974d6eded6a5dd7a54875efb0a520696efa31298226ff497bfe8"
+    },
+    {
+      "instance": "Hchain/chain_10_O_R3.2_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hchain10_stretched_model.py:build",
+      "checkpoint": "chain_10_O_R3.2_none.npz",
+      "checkpoint_sha256": "df8199ed8794edf04bc91f7c930046d43f7b0e783d9da9a80402201e30fff30f",
+      "state_hash": "cf765aef9150a0e5",
+      "energy_per_site": -0.5249958408546833,
+      "sigma_per_site": 1.7089925639372048e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hchain10_stretched_model.py": "583c2bd4bf47dcb20f909ec31b39d4c60b562c53d8ca803669c02b7b21cd58fc"
+      },
+      "archive": "chain_10_O_R3.2_none.zip",
+      "archive_sha256": "2e1f0a2a593014195cb4d6810adb5d6963bf50b0e097da7febce5e57eb7e8a47"
+    },
+    {
+      "instance": "Hchain/chain_10_O_R3.6_none",
+      "entry_point": "qmbl/code/track3_hydrogen/hchain10_stretched_model.py:build",
+      "checkpoint": "chain_10_O_R3.6_none.npz",
+      "checkpoint_sha256": "925f38223ebf0782ac2477f15a4cb1f5ef03e521ca00f3c7d18beef67393bfba",
+      "state_hash": "4cd2fba25ed7f12f",
+      "energy_per_site": -0.5155745505939002,
+      "sigma_per_site": 1.877277539152424e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/hchain10_stretched_model.py": "583c2bd4bf47dcb20f909ec31b39d4c60b562c53d8ca803669c02b7b21cd58fc"
+      },
+      "archive": "chain_10_O_R3.6_none.zip",
+      "archive_sha256": "8ddc6006c58644f3f9e47f8edd91288d636d3a489d5c4a0b2a4a002d9d4fe8ab"
+    },
+    {
+      "instance": "Hchain/chain_16_O_R1.51178_sto3g",
+      "entry_point": "qmbl/code/track3_hydrogen/mps_jax.py:build",
+      "checkpoint": "chain_16_O_R1.51178_sto3g.npz",
+      "checkpoint_sha256": "c1a80bc49e7ca8decc7f90b6438863286de5a6cc3a2da3cba4c2233d7d31d993",
+      "state_hash": "7503c451190d488e",
+      "energy_per_site": -0.525455821914549,
+      "sigma_per_site": 1.3271386060073281e-06,
+      "code_sha256": {
+        "qmbl/code/track3_hydrogen/mps_jax.py": "2c9b5540129e95fe00dcbac061f871e52cc6e36adadbe938f288703f05641ce8"
+      },
+      "archive": "chain_16_O_R1.51178_sto3g.zip",
+      "archive_sha256": "5097c2da295e70ec28353845aba68fc123156cec95e9c2e366b21af201da1bd3"
+    }
+  ],
+  "assets_sha256": {
+    "LICENSE": "382b91d2beeee860126ac1d1ea1783f777313b8bf545e193b301210bd3718cf7",
+    "chain_10_O_R1.2_none.npz": "dd58d42e93716d0cb8b605e86964c50a1c55c317da6cdf73ca0b02df36b0e129",
+    "chain_10_O_R1.2_none.zip": "4548645e3dde35c8c04d9bf60b4d1e703cce1a5d3c1abee2bedc281fa0692a42",
+    "chain_10_O_R1.4_none.npz": "2babdbf1c9040dc5a443c979a4256d7370e6ad92053d16fbdcb22190cd0c60e4",
+    "chain_10_O_R1.4_none.zip": "d8ea288445d4f19cccb38961b251508655e3d19cffc103a4fdd7af157a87d781",
+    "chain_10_O_R1.6_none.npz": "89cce71e3d756f75046efe44f8246c61be909609e87efec3c056537113c551b1",
+    "chain_10_O_R1.6_none.zip": "6e800b8c7d9071245c4642511f2edc3743245be0aa8c34a329d3eff02fc7370a",
+    "chain_10_O_R1.8_none.npz": "4c7efed3e5d2aff0f5d6b402cb75fe8cf7126764606f332974a3637ddfc7ca5f",
+    "chain_10_O_R1.8_none.zip": "fdd0c949f2b3d48a0d17034b3761d4b5acb5bba55faeacbfc12cd79d00dda453",
+    "chain_10_O_R1_none.npz": "6f888e2705d1c10f795538e160a934cb982dfdc8d835beb34f1518d5c5fc6a2d",
+    "chain_10_O_R1_none.zip": "db891fe3049fad339b1aac29f138884c23d16aa523e597a4c5f95cef0951d77d",
+    "chain_10_O_R2.4_none.npz": "afd81bb4dcc565e71e23598566a0760753157d57bdb8ff5418c98d122f2e0889",
+    "chain_10_O_R2.4_none.zip": "a247c1bd2240778de17a5bd277b03bc602cf0d5e866b3f3b2d65d3f5d703cdc9",
+    "chain_10_O_R2.8_none.npz": "cb3452728deb338f9b5afd8a6cc8ed7477fb9b25d35f21ef045573a9deeb3fec",
+    "chain_10_O_R2.8_none.zip": "69555a75e89f974d6eded6a5dd7a54875efb0a520696efa31298226ff497bfe8",
+    "chain_10_O_R2_none.npz": "e836bb7adf5ed2ee297652586ca8e96b627e5cc5381ee2af106deaa1b11ee861",
+    "chain_10_O_R2_none.zip": "41ddd6aa0f1d9dc5d890a90c3fcfda664259f4fa92ff08dcc85639ecbb6684e2",
+    "chain_10_O_R3.2_none.npz": "df8199ed8794edf04bc91f7c930046d43f7b0e783d9da9a80402201e30fff30f",
+    "chain_10_O_R3.2_none.zip": "2e1f0a2a593014195cb4d6810adb5d6963bf50b0e097da7febce5e57eb7e8a47",
+    "chain_10_O_R3.6_none.npz": "925f38223ebf0782ac2477f15a4cb1f5ef03e521ca00f3c7d18beef67393bfba",
+    "chain_10_O_R3.6_none.zip": "8ddc6006c58644f3f9e47f8edd91288d636d3a489d5c4a0b2a4a002d9d4fe8ab",
+    "chain_16_O_R1.51178_sto3g.npz": "c1a80bc49e7ca8decc7f90b6438863286de5a6cc3a2da3cba4c2233d7d31d993",
+    "chain_16_O_R1.51178_sto3g.zip": "5097c2da295e70ec28353845aba68fc123156cec95e9c2e366b21af201da1bd3",
+    "square_4_O_R1_none.npz": "c6fc8e003f76f6707d3191544639c01ded2780729cd3ef99c61bc027eb08d5ed",
+    "square_4_O_R1_none.zip": "c6f69edc3b92d904d5565d9957b583690b0ed18f25495df6a85a8607272698c1",
+    "square_4_O_R2.4_none.npz": "050451d7986d4fadd067f29a2005f7fcd4fa30e2121819770c0f44581b70bb11",
+    "square_4_O_R2.4_none.zip": "0aaa2af7f580ae4004f0879da802c2e9737afa008a27308057896012cc0bb5c1"
+  }
+}
