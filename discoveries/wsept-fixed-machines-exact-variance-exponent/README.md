@@ -1,6 +1,6 @@
 # The Exact Variance Exponent of WSEPT on a Fixed Number of Machines
 
-Scheduling · Probability · Formal Verification · Research Result · 2026-12-24 · v1.0.1
+Scheduling · Probability · Formal Verification · Research Result · 2026-12-24 · v1.0.2
 
 > For stochastic scheduling on $m\ge2$ identical machines with weighted completion times, the worst-case ratio of WSEPT to the optimal adaptive policy over instances whose processing times have squared coefficient of variation at most $\Delta$ is $\Theta_m(\Delta^{(m-1)/(2m)})$. Both bounds, and the model of adaptive, randomized, idling policies, are machine-checked in Lean 4.
 
@@ -56,7 +56,7 @@ Developed via AI-assisted research and formalization (`review_status: internally
   author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {scidis Discoveries, version 1.0.1, published 2026-12-24}
+  note   = {scidis Discoveries, version 1.0.2, published 2026-12-24}
 }
 ```
 

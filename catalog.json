@@ -1358,7 +1358,7 @@
       "status": "active",
       "summary": "For stochastic scheduling on m >= 2 identical machines with weighted completion times, the worst-case ratio of WSEPT to the optimal adaptive policy over instances with squared coefficients of variation at most Delta is Theta_m(Delta^((m-1)/(2m))), answering whether a Delta-independent guarantee exists for fixed m. Both bounds, and the model of adaptive, randomized, idling policies, are machine-checked in Lean 4.",
       "title": "The Exact Variance Exponent of WSEPT on a Fixed Number of Machines",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   ],
   "schema_version": "1.0"

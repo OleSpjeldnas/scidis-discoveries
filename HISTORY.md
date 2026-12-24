@@ -4,6 +4,7 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-24
 
+- Revised `wsept-fixed-machines-exact-variance-exponent` to 1.0.2 to state that the cited $O(\sqrt\Delta)$ guarantee formula holds for $\Delta\ge1$.
 - Revised `one-bit-probe-membership-sharp-error-lower-bound` to 1.0.1 for portable preprint glyphs.
 - Revised `mr-grid-h1-sphere-labeling-field-size-m-minus-5-2` to 1.0.1 for portable preprint glyphs.
 - Revised `wsept-fixed-machines-exact-variance-exponent` to 1.0.1 for portable preprint glyphs.

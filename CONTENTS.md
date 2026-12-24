@@ -149,7 +149,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-24 | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `scheduling`, `probability`, `formal-verification` | `lean-formalized` | `1.0.1` |
+| 2026-12-24 | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `scheduling`, `probability`, `formal-verification` | `lean-formalized` | `1.0.2` |
 | 2026-12-24 | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `scheduling`, `online-algorithms`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
 | 2026-12-24 | [Sharp Error Dependence for One-Bit-Probe Set Membership](discoveries/one-bit-probe-membership-sharp-error-lower-bound/README.md) | `data-structures`, `computational-complexity`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.1` |
 | 2026-12-24 | [Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity](discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2/README.md) | `coding-theory`, `combinatorics`, `formal-verification` | `analytical-proof`, `exact-computation`, `lean-formalized` | `1.0.1` |
