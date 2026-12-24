@@ -44,3 +44,19 @@ srcDir = "discoveries/five-agent-one-out-of-six-ordinal-mms-existence/verificati
 [[lean_lib]]
 name = "BoxSimplex"
 srcDir = "discoveries/box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound/verification/lean"
+
+[[lean_lib]]
+name = "OneProbeSharpError"
+srcDir = "discoveries/one-bit-probe-membership-sharp-error-lower-bound/verification/lean"
+
+[[lean_lib]]
+name = "MRGridH1Sphere"
+srcDir = "discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2/verification/lean"
+
+[[lean_lib]]
+name = "WseptFixedMachines"
+srcDir = "discoveries/wsept-fixed-machines-exact-variance-exponent/verification/lean"
+
+[[lean_lib]]
+name = "CubeRootScheduling"
+srcDir = "discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/verification/lean"

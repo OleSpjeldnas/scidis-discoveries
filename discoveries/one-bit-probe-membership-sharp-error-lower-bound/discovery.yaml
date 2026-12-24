@@ -1,0 +1,34 @@
+id: one-bit-probe-membership-sharp-error-lower-bound
+title: "Sharp Error Dependence for One-Bit-Probe Set Membership"
+version: "1.0.0"
+published: 2026-12-24
+status: active
+category: research-result
+fields:
+  - data-structures
+  - computational-complexity
+  - formal-verification
+review_status: internally-reviewed
+summary: "Every static scheme that deterministically stores each subset of [n] of size at most r in m bits and answers membership with one randomized bit probe and two-sided error 0 < epsilon <= 1/4 needs m >= 2^{-40} min{n, r min{r, ln(n/r)}/epsilon^2} for r >= 16 and n >= 64r (machine-checked in Lean 4). This matches the epsilon^{-2} dependence of the 2002 upper bound of Buhrman, Miltersen, Radhakrishnan and Venkatesh up to constants when ln n <= r <= n^{1-b} for fixed b > 0."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For natural numbers r >= 16, n >= 64r and m, and real 0 < epsilon <= 1/4, every one-probe scheme (OneProbeSharpError.Scheme n r m epsilon: a deterministic m-bit encoding of subsets of [n], and for each item a probability distribution over pairs of an address and a Boolean function of the bit read, or constant answers, with error at most epsilon for every stored set of size at most r and every item) satisfies m >= 2^(-40) * min(n, r * min(r, ln(n/r)) / epsilon^2)."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: OneProbeSharpError
+        declaration: OneProbeSharpError.main
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T2
+    kind: theorem
+    statement: "For every fixed b in (0,1) there is n_0(b) such that for all n >= n_0(b), ln n <= r <= n^(1-b) and 0 < epsilon <= 1/4, the minimum number of bits of a one-probe scheme with two-sided error epsilon is Theta_b(min{n, r log n / epsilon^2}). The lower bound is T1. The upper bound is the characteristic vector or the published construction of Buhrman, Miltersen, Radhakrishnan and Venkatesh (SIAM J. Comput. 2002, Theorem 1), which is not formalized here."
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof

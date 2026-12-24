@@ -1,0 +1,97 @@
+id: wsept-fixed-machines-exact-variance-exponent
+title: "The Exact Variance Exponent of WSEPT on a Fixed Number of Machines"
+version: "1.0.0"
+published: 2026-12-24
+status: active
+category: research-result
+fields:
+  - scheduling
+  - probability
+  - formal-verification
+review_status: internally-reviewed
+summary: "For stochastic scheduling on m >= 2 identical machines with weighted completion times, the worst-case ratio of WSEPT to the optimal adaptive policy over instances with squared coefficients of variation at most Delta is Theta_m(Delta^((m-1)/(2m))), answering whether a Delta-independent guarantee exists for fixed m. Both bounds, and the model of adaptive, randomized, idling policies, are machine-checked in Lean 4."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every integer m >= 2 there are reals 0 < c_m <= C_m such that for every real Delta >= 2^(2m): (1) for every n, every instance (WseptFixedMachines.Instance n) with SCVLe Delta (E[P_j^2] <= (Delta+1) mu_j^2) and every order with w/mu nonincreasing, the expected cost of static list scheduling in that order is at most C_m Delta^((m-1)/(2m)) OPT, where OPT is the infimum over all adaptive, randomized, idling, non-anticipatory policies (WseptFixedMachines.OPT); and (2) some instance with SCVLe Delta, OPT > 0 and such an order has cost at least c_m Delta^((m-1)/(2m)) OPT."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: WseptFixedMachines
+        declaration: WseptFixedMachines.main_log_free
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T2
+    kind: theorem
+    statement: "For every m >= 2, real Delta >= 0, n, instance with SCVLe Delta and order with w/mu nonincreasing, the expected cost of static list scheduling in that order is at most CUpperLF(m) (Delta+1)^((m-1)/(2m)) OPT, where CUpperLF(m) = 1 + CB(m) (cW(m)^(-1/2) + ((m+1)/(m-1)) cH(m)^(-1/(m+1)) + 1/2)."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: WseptFixedMachines
+        declaration: WseptFixedMachines.upper_general_log_free
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T3
+    kind: theorem
+    statement: "For all integers m, k >= 2, the instance with m deterministic unit jobs of weight 2 and k^(2m-2) jobs of length k^(m+1) with probability k^(-2m) (else 0) and weight k^(1-m) satisfies SCVLe (k^(2m) - 1), has OPT > 0, and list scheduling with the unit jobs first (a WSEPT order) costs at least ((k^(m-1) + 2m)/(m(m+1) + 3)) OPT."
+    paper_anchor: "#t3"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: WseptFixedMachines
+        declaration: WseptFixedMachines.lb_ratio_discrete
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T4
+    kind: theorem
+    statement: "For every m >= 2, every instance and every real t > 0, the optimal cost of the equal-ratio version (weights equal to means) satisfies OPT >= cH(m) t^2 min(Q(t), 1)^(m+1), where Q(t) = sum_j P(P_j > t) and cH(m) = 1/(2 (8m)^m)."
+    paper_anchor: "#t4"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: WseptFixedMachines
+        declaration: WseptFixedMachines.hsb_OPT_bound
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T5
+    kind: theorem
+    statement: "For every m >= 2, every instance, every order and every job j, the expected start time of j under static list scheduling of the equal-ratio version in that order is at most CB(m) sqrt(OPT) of the equal-ratio version, with CB(m) = (1 + 1/m!) cW(m)^(-1/2) + (4m/((m-1) m!)) cH(m)^(-1/2) and cW(m) = min(1/(8m), cH(m)/(4m^2))."
+    paper_anchor: "#t5"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: WseptFixedMachines
+        declaration: WseptFixedMachines.blk_start_bound
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T6
+    kind: theorem
+    statement: "For every m >= 1, every instance and every order, non-idling static list scheduling has finite expected weighted completion time."
+    paper_anchor: "#t6"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: WseptFixedMachines
+        declaration: WseptFixedMachines.listPolicy_cost_lt_top
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound

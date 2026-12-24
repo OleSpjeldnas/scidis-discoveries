@@ -1,5 +1,5 @@
 {
-  "count": 25,
+  "count": 29,
   "discoveries": [
     {
       "category": "research-result",
@@ -540,6 +540,84 @@
     },
     {
       "category": "research-result",
+      "claim_count": 6,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every integer m >= 4 and real epsilon > 0 there is n_0(m, epsilon) such that for all n >= n_0 there are a prime p <= n^(m-5/2+epsilon) and a maximally recoverable (m, n, 1, 1, 1) grid code over F_p. Hence q(m, n, 1, 1, 1) <= n^(m-5/2+o(1)) for each fixed m >= 4, and q(4, n, 1, 1, 1) <= n^(3/2+o(1)). The proof combines T2-T5 with a pigeonhole count, Bertrand's postulate, an exponent estimate and Proposition 7 of Brakensiek, Dhar and Gopi (arXiv:2509.15013); these steps are not formalized."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For every d >= 0, integer centres z_a, z_b, z_c in Z^d and integers r_a, r_b, r_c, the four-row labeling that gives column (u, v) in Z^d x Z^d, in row i, the label (w0_i u, w1_i v, w2_i (u+v)), with w0 = (0,1,2,3), w1 = (0,1,3,2) and w2 = (0,2,1,3), has nonzero alternating sum on every simple cycle of K_{4,P} (MRGridH1Sphere.IsMR), where P is the set of pairs with |2u - z_a|^2 = r_a, |2v - z_b|^2 = r_b and |2(u+v) - z_c|^2 = r_c (MRGridH1Sphere.OnSpheres)."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "If x is an MR labeling of K_{4,iota} with values in an additive commutative group V and tau : iota -> Z is injective, then for every e >= 0 the labeling MRGridH1Sphere.extend x tau of K_{4+e,iota} with values in V x (Fin e -> Z) is MR. Row i < 4 gets (x i j, 0) and row 4 + l gets (0, tau(j) in coordinate l)."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "If x is an MR labeling of K_{m,iota} with values in V and phi : V ->+ W is an injective additive group homomorphism, then the labeling phi(x i j) is MR."
+        },
+        {
+          "id": "T5",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t5",
+          "statement": "Let x be an MR labeling of K_{m,iota} with values in Fin D -> Z, and Lv : Fin D -> N with 2m|x i j l| < Lv l for all i, j, l. If p is prime and prod_l Lv l <= p, then the labeling sending (i, j) to the residue in ZMod p of the mixed-radix encoding sum_l x i j l * prod_{l' < l} Lv l' (MRGridH1Sphere.encode) is MR."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "For d = 2 and B = 8, the largest class of pairs (u, v) in {0..7}^2 x {0..7}^2 with equal (|2u - 7*1|^2, |2v - 7*1|^2, |2(u+v) - 14*1|^2) has 24 columns, and exact integer enumeration of all 815,304 simple cycles of the four-row labeling on K_{4,24} (816,960 checks) finds no zero cycle sum. With all three weight vectors set to (0,1,2,3), the same search finds 64 zero-sum cycles."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation",
+        "lean-formalized"
+      ],
+      "fields": [
+        "coding-theory",
+        "combinatorics",
+        "formal-verification"
+      ],
+      "id": "mr-grid-h1-sphere-labeling-field-size-m-minus-5-2",
+      "path": "discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2",
+      "published": "2026-12-24",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every fixed m >= 4 and epsilon > 0, maximally recoverable (m,n,1,1,1) grid codes exist over prime fields of size at most n^(m-5/2+epsilon) for all large n, so q(4,n,1,1,1) <= n^(3/2+o(1)), improving the published n^(m-1) and the elementary n^(m-2+o(1)). The four-row sphere labeling at the core, the private-coordinate extension and the reduction modulo a prime are machine-checked in Lean 4; the counting and exponent steps are a paper proof.",
+      "title": "Field Size n^(m\u22125/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 4,
       "claims": [
         {
@@ -655,6 +733,47 @@
       "status": "active",
       "summary": "An explicit chain of cliques K_m joined by complete bipartite K_{m,m} links is genuinely multipartite entangled in every local dimension d >= 2 and visibility p >= 3/sqrt(10) at maximum degree O((log N)^{log_2 5}), formalized in Lean 4, and reaches O(log N) when using the published hashing distillation bound.",
       "title": "Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For natural numbers r >= 16, n >= 64r and m, and real 0 < epsilon <= 1/4, every one-probe scheme (OneProbeSharpError.Scheme n r m epsilon: a deterministic m-bit encoding of subsets of [n], and for each item a probability distribution over pairs of an address and a Boolean function of the bit read, or constant answers, with error at most epsilon for every stored set of size at most r and every item) satisfies m >= 2^(-40) * min(n, r * min(r, ln(n/r)) / epsilon^2)."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For every fixed b in (0,1) there is n_0(b) such that for all n >= n_0(b), ln n <= r <= n^(1-b) and 0 < epsilon <= 1/4, the minimum number of bits of a one-probe scheme with two-sided error epsilon is Theta_b(min{n, r log n / epsilon^2}). The lower bound is T1. The upper bound is the characteristic vector or the published construction of Buhrman, Miltersen, Radhakrishnan and Venkatesh (SIAM J. Comput. 2002, Theorem 1), which is not formalized here."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "data-structures",
+        "computational-complexity",
+        "formal-verification"
+      ],
+      "id": "one-bit-probe-membership-sharp-error-lower-bound",
+      "path": "discoveries/one-bit-probe-membership-sharp-error-lower-bound",
+      "published": "2026-12-24",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Every static scheme that deterministically stores each subset of [n] of size at most r in m bits and answers membership with one randomized bit probe and two-sided error 0 < epsilon <= 1/4 needs m >= 2^{-40} min{n, r min{r, ln(n/r)}/epsilon^2} for r >= 16 and n >= 64r (machine-checked in Lean 4). This matches the epsilon^{-2} dependence of the 2002 upper bound of Buhrman, Miltersen, Radhakrishnan and Venkatesh up to constants when ln n <= r <= n^{1-b} for fixed b > 0.",
+      "title": "Sharp Error Dependence for One-Bit-Probe Set Membership",
       "version": "1.0.0"
     },
     {
@@ -777,6 +896,83 @@
       "status": "active",
       "summary": "If two polynomial constraints g\u2081, g\u2082 meet transversally at a point z where all other constraints are positive, then any Putinar certificate of g\u2081g\u2082 + \u03b5 needs degree at least c\u00b7\u03b5^{-1/4} for all small \u03b5 > 0. This is the lower half of Conjecture 2 of Baldi and Ko\u010dvara. The statement is formalized in Lean without an Archimedean hypothesis. Combined with a published upper bound, it gives a \u0398(\u03b5^{-1/4}) rate for Archimedean quadratic modules.",
       "title": "Putinar Degree Lower Bound \u03a9(\u03b5^{-1/4}) for g\u2081g\u2082 + \u03b5 at Transversal Corners",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 6,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every real 0 < epsilon <= 1/8, the scheduler CubeRootScheduling.Upper.cubeRootScheduler epsilon (dyadicProbeScheduler with R = max(16, ceil((512/epsilon)^(1/3)))) satisfies, for every n and all positive predictions y and true sizes p, expectedCost(y, y) <= (1 + epsilon) optCost(y) and expectedCost(y, p) <= 1000 epsilon^(-1/3) optCost(p), where optCost is the SPT optimum and expectedCost is the uniform average over the finite seed space in the CausalRandomizedScheduler model."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For every integer R >= 16, every n and all positive predictions y, the dyadic-probing scheduler with parameter R satisfies expectedCost(y, y) <= (1 + 512/R^3) optCost(y)."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "For every integer R >= 16, every n and all positive predictions y and true sizes p, the dyadic-probing scheduler with parameter R satisfies expectedCost(y, p) <= 100 R optCost(p)."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "For every real 0 < epsilon < 1/256 and every GeneralCausalRandomizedScheduler A (arbitrary probability space, measurable monotone unit-capacity work curves, causality as prefix coincidence) with expectedCost A n y y <= (1 + epsilon) optCost(y) for all n and all positive y, there are n >= 1 and positive y, p with expectedCost A n y p >= (1/10) epsilon^(-1/3) optCost(p), expected costs taken in [0, infinity]."
+        },
+        {
+          "id": "T5",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t5",
+          "statement": "The statement of T4 holds for every MeasurableRateCausalScheduler (measurable rate functions with a no-completion rate trajectory depending only on n, y and the seed), with expectedRateCost in place of expectedCost."
+        },
+        {
+          "id": "T6",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t6",
+          "statement": "For 0 < epsilon < 1/256, the infimum of the robustness of (1+epsilon)-consistent causal randomized schedulers in the general class lies between (1/10) epsilon^(-1/3) and 1000 epsilon^(-1/3); in particular no randomized scheduler is (1+o(1))-consistent and O(1)-robust. The upper half uses an embedding of the T1 scheduler into the general class that is argued in the paper, not formalized."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "scheduling",
+        "online-algorithms",
+        "formal-verification"
+      ],
+      "id": "randomized-nonclairvoyant-scheduling-cube-root-tradeoff",
+      "path": "discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff",
+      "published": "2026-12-24",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For preemptive single-machine non-clairvoyant scheduling with predicted job sizes and total completion time, the optimal robustness of (1+epsilon)-consistent randomized algorithms against an oblivious adversary is Theta(epsilon^(-1/3)): an explicit dyadic-probing scheduler achieves 1000 epsilon^(-1/3), and every (1+epsilon)-consistent causal randomized scheduler has robustness at least (1/10) epsilon^(-1/3). Deterministic algorithms need order epsilon^(-1/2). Both bounds are machine-checked in Lean 4.",
+      "title": "Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency\u2013Robustness Tradeoff",
       "version": "1.0.0"
     },
     {
@@ -1086,6 +1282,82 @@
       "status": "active",
       "summary": "For every fixed k >= 1 and eps in (0, 1), Min-Sum motion planning for k labeled translating unit-disk robots in an n-vertex compact polygonal workspace under exact contact (closed workspace, disjoint open interiors, no clearance or radius relaxation) admits a deterministic unicriteria FPTAS running in f(k)*n^{c(k)}*(1/eps)^{d(k)} exact Real-RAM time, via a polynomial-size (1+eps)-quasiconvex semi-algebraic cell cover. The proof is written by hand (not machine-checked), exponents are astronomical (B(2k) ~ 6^{2k}, E(2k) ~ 2^{2k}), and no bit-complexity bound is claimed; supporting Python checks are sanity evidence only.",
       "title": "Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 6,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every integer m >= 2 there are reals 0 < c_m <= C_m such that for every real Delta >= 2^(2m): (1) for every n, every instance (WseptFixedMachines.Instance n) with SCVLe Delta (E[P_j^2] <= (Delta+1) mu_j^2) and every order with w/mu nonincreasing, the expected cost of static list scheduling in that order is at most C_m Delta^((m-1)/(2m)) OPT, where OPT is the infimum over all adaptive, randomized, idling, non-anticipatory policies (WseptFixedMachines.OPT); and (2) some instance with SCVLe Delta, OPT > 0 and such an order has cost at least c_m Delta^((m-1)/(2m)) OPT."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For every m >= 2, real Delta >= 0, n, instance with SCVLe Delta and order with w/mu nonincreasing, the expected cost of static list scheduling in that order is at most CUpperLF(m) (Delta+1)^((m-1)/(2m)) OPT, where CUpperLF(m) = 1 + CB(m) (cW(m)^(-1/2) + ((m+1)/(m-1)) cH(m)^(-1/(m+1)) + 1/2)."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "For all integers m, k >= 2, the instance with m deterministic unit jobs of weight 2 and k^(2m-2) jobs of length k^(m+1) with probability k^(-2m) (else 0) and weight k^(1-m) satisfies SCVLe (k^(2m) - 1), has OPT > 0, and list scheduling with the unit jobs first (a WSEPT order) costs at least ((k^(m-1) + 2m)/(m(m+1) + 3)) OPT."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "For every m >= 2, every instance and every real t > 0, the optimal cost of the equal-ratio version (weights equal to means) satisfies OPT >= cH(m) t^2 min(Q(t), 1)^(m+1), where Q(t) = sum_j P(P_j > t) and cH(m) = 1/(2 (8m)^m)."
+        },
+        {
+          "id": "T5",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t5",
+          "statement": "For every m >= 2, every instance, every order and every job j, the expected start time of j under static list scheduling of the equal-ratio version in that order is at most CB(m) sqrt(OPT) of the equal-ratio version, with CB(m) = (1 + 1/m!) cW(m)^(-1/2) + (4m/((m-1) m!)) cH(m)^(-1/2) and cW(m) = min(1/(8m), cH(m)/(4m^2))."
+        },
+        {
+          "id": "T6",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t6",
+          "statement": "For every m >= 1, every instance and every order, non-idling static list scheduling has finite expected weighted completion time."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "scheduling",
+        "probability",
+        "formal-verification"
+      ],
+      "id": "wsept-fixed-machines-exact-variance-exponent",
+      "path": "discoveries/wsept-fixed-machines-exact-variance-exponent",
+      "published": "2026-12-24",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For stochastic scheduling on m >= 2 identical machines with weighted completion times, the worst-case ratio of WSEPT to the optimal adaptive policy over instances with squared coefficients of variation at most Delta is Theta_m(Delta^((m-1)/(2m))), answering whether a Delta-independent guarantee exists for fixed m. Both bounds, and the model of adaptive, randomized, idling policies, are machine-checked in Lean 4.",
+      "title": "The Exact Variance Exponent of WSEPT on a Fixed Number of Machines",
       "version": "1.0.0"
     }
   ],

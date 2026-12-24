@@ -1,0 +1,90 @@
+id: mr-grid-h1-sphere-labeling-field-size-m-minus-5-2
+title: "Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity"
+version: "1.0.0"
+published: 2026-12-24
+status: active
+category: research-result
+fields:
+  - coding-theory
+  - combinatorics
+  - formal-verification
+review_status: internally-reviewed
+summary: "For every fixed m >= 4 and epsilon > 0, maximally recoverable (m,n,1,1,1) grid codes exist over prime fields of size at most n^(m-5/2+epsilon) for all large n, so q(4,n,1,1,1) <= n^(3/2+o(1)), improving the published n^(m-1) and the elementary n^(m-2+o(1)). The four-row sphere labeling at the core, the private-coordinate extension and the reduction modulo a prime are machine-checked in Lean 4; the counting and exponent steps are a paper proof."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every integer m >= 4 and real epsilon > 0 there is n_0(m, epsilon) such that for all n >= n_0 there are a prime p <= n^(m-5/2+epsilon) and a maximally recoverable (m, n, 1, 1, 1) grid code over F_p. Hence q(m, n, 1, 1, 1) <= n^(m-5/2+o(1)) for each fixed m >= 4, and q(4, n, 1, 1, 1) <= n^(3/2+o(1)). The proof combines T2-T5 with a pigeonhole count, Bertrand's postulate, an exponent estimate and Proposition 7 of Brakensiek, Dhar and Gopi (arXiv:2509.15013); these steps are not formalized."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+
+  - id: T2
+    kind: theorem
+    statement: "For every d >= 0, integer centres z_a, z_b, z_c in Z^d and integers r_a, r_b, r_c, the four-row labeling that gives column (u, v) in Z^d x Z^d, in row i, the label (w0_i u, w1_i v, w2_i (u+v)), with w0 = (0,1,2,3), w1 = (0,1,3,2) and w2 = (0,2,1,3), has nonzero alternating sum on every simple cycle of K_{4,P} (MRGridH1Sphere.IsMR), where P is the set of pairs with |2u - z_a|^2 = r_a, |2v - z_b|^2 = r_b and |2(u+v) - z_c|^2 = r_c (MRGridH1Sphere.OnSpheres)."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: MRGridH1Sphere
+        declaration: MRGridH1Sphere.four_row_mr
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T3
+    kind: theorem
+    statement: "If x is an MR labeling of K_{4,iota} with values in an additive commutative group V and tau : iota -> Z is injective, then for every e >= 0 the labeling MRGridH1Sphere.extend x tau of K_{4+e,iota} with values in V x (Fin e -> Z) is MR. Row i < 4 gets (x i j, 0) and row 4 + l gets (0, tau(j) in coordinate l)."
+    paper_anchor: "#t3"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: MRGridH1Sphere
+        declaration: MRGridH1Sphere.extend_mr
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T4
+    kind: theorem
+    statement: "If x is an MR labeling of K_{m,iota} with values in V and phi : V ->+ W is an injective additive group homomorphism, then the labeling phi(x i j) is MR."
+    paper_anchor: "#t4"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: MRGridH1Sphere
+        declaration: MRGridH1Sphere.map_mr
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T5
+    kind: theorem
+    statement: "Let x be an MR labeling of K_{m,iota} with values in Fin D -> Z, and Lv : Fin D -> N with 2m|x i j l| < Lv l for all i, j, l. If p is prime and prod_l Lv l <= p, then the labeling sending (i, j) to the residue in ZMod p of the mixed-radix encoding sum_l x i j l * prod_{l' < l} Lv l' (MRGridH1Sphere.encode) is MR."
+    paper_anchor: "#t5"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: MRGridH1Sphere
+        declaration: MRGridH1Sphere.encode_mr
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: C1
+    kind: construction
+    statement: "For d = 2 and B = 8, the largest class of pairs (u, v) in {0..7}^2 x {0..7}^2 with equal (|2u - 7*1|^2, |2v - 7*1|^2, |2(u+v) - 14*1|^2) has 24 columns, and exact integer enumeration of all 815,304 simple cycles of the four-row labeling on K_{4,24} (816,960 checks) finds no zero cycle sum. With all three weight vectors set to (0,1,2,3), the same search finds 64 zero-sum cycles."
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "-I", "verification/check_small.py"]
+        expected:
+          stdout_lines:
+            - "d=2 B=8 sphere classes=507 largest key=(50, 50, 100) columns=24"
+            - "weights [(0, 1, 2, 3), (0, 1, 3, 2), (0, 2, 1, 3)]: cycle checks=816960 zero-sum cycles=0"
+            - "control [(0, 1, 2, 3), (0, 1, 2, 3), (0, 1, 2, 3)]: cycle checks=816960 zero-sum cycles=64"
+            - "OK"

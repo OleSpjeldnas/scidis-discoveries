@@ -1,0 +1,90 @@
+id: randomized-nonclairvoyant-scheduling-cube-root-tradeoff
+title: "Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff"
+version: "1.0.0"
+published: 2026-12-24
+status: active
+category: research-result
+fields:
+  - scheduling
+  - online-algorithms
+  - formal-verification
+review_status: internally-reviewed
+summary: "For preemptive single-machine non-clairvoyant scheduling with predicted job sizes and total completion time, the optimal robustness of (1+epsilon)-consistent randomized algorithms against an oblivious adversary is Theta(epsilon^(-1/3)): an explicit dyadic-probing scheduler achieves 1000 epsilon^(-1/3), and every (1+epsilon)-consistent causal randomized scheduler has robustness at least (1/10) epsilon^(-1/3). Deterministic algorithms need order epsilon^(-1/2). Both bounds are machine-checked in Lean 4."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every real 0 < epsilon <= 1/8, the scheduler CubeRootScheduling.Upper.cubeRootScheduler epsilon (dyadicProbeScheduler with R = max(16, ceil((512/epsilon)^(1/3)))) satisfies, for every n and all positive predictions y and true sizes p, expectedCost(y, y) <= (1 + epsilon) optCost(y) and expectedCost(y, p) <= 1000 epsilon^(-1/3) optCost(p), where optCost is the SPT optimum and expectedCost is the uniform average over the finite seed space in the CausalRandomizedScheduler model."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: CubeRootScheduling
+        declaration: CubeRootScheduling.Upper.cubeRootScheduler_explicit_bounds
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T2
+    kind: theorem
+    statement: "For every integer R >= 16, every n and all positive predictions y, the dyadic-probing scheduler with parameter R satisfies expectedCost(y, y) <= (1 + 512/R^3) optCost(y)."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: CubeRootScheduling
+        declaration: CubeRootScheduling.Upper.dyadicProbeScheduler_consistency
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T3
+    kind: theorem
+    statement: "For every integer R >= 16, every n and all positive predictions y and true sizes p, the dyadic-probing scheduler with parameter R satisfies expectedCost(y, p) <= 100 R optCost(p)."
+    paper_anchor: "#t3"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: CubeRootScheduling
+        declaration: CubeRootScheduling.Upper.dyadicProbeScheduler_robustness
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T4
+    kind: theorem
+    statement: "For every real 0 < epsilon < 1/256 and every GeneralCausalRandomizedScheduler A (arbitrary probability space, measurable monotone unit-capacity work curves, causality as prefix coincidence) with expectedCost A n y y <= (1 + epsilon) optCost(y) for all n and all positive y, there are n >= 1 and positive y, p with expectedCost A n y p >= (1/10) epsilon^(-1/3) optCost(p), expected costs taken in [0, infinity]."
+    paper_anchor: "#t4"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: CubeRootScheduling
+        declaration: CubeRootScheduling.Lower.randomized_nonclairvoyant_lower_bound_general
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T5
+    kind: theorem
+    statement: "The statement of T4 holds for every MeasurableRateCausalScheduler (measurable rate functions with a no-completion rate trajectory depending only on n, y and the seed), with expectedRateCost in place of expectedCost."
+    paper_anchor: "#t5"
+    evidence:
+      - method: lean-formalized
+        workspace: root
+        target: CubeRootScheduling
+        declaration: CubeRootScheduling.Lower.randomized_nonclairvoyant_lower_bound_measurable_rates
+        allowed_axioms:
+          - propext
+          - Classical.choice
+          - Quot.sound
+
+  - id: T6
+    kind: theorem
+    statement: "For 0 < epsilon < 1/256, the infimum of the robustness of (1+epsilon)-consistent causal randomized schedulers in the general class lies between (1/10) epsilon^(-1/3) and 1000 epsilon^(-1/3); in particular no randomized scheduler is (1+o(1))-consistent and O(1)-robust. The upper half uses an embedding of the T1 scheduler into the general class that is argued in the paper, not formalized."
+    paper_anchor: "#t6"
+    evidence:
+      - method: analytical-proof

@@ -2,6 +2,13 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2026-12-24
+
+- Published `one-bit-probe-membership-sharp-error-lower-bound`, a Lean-verified lower bound with the sharp $\varepsilon^{-2}$ error dependence for one-bit-probe set membership.
+- Published `mr-grid-h1-sphere-labeling-field-size-m-minus-5-2`, a field-size bound $n^{m-5/2+o(1)}$ for maximally recoverable grid codes with one global parity.
+- Published `wsept-fixed-machines-exact-variance-exponent`, a Lean-verified $\Theta_m(\Delta^{(m-1)/(2m)})$ bound on the WSEPT ratio for a fixed number of machines.
+- Published `randomized-nonclairvoyant-scheduling-cube-root-tradeoff`, $\Theta(\varepsilon^{-1/3})$ bounds on randomized robustness at consistency $1+\varepsilon$ for non-clairvoyant scheduling with predictions, Lean-verified apart from a written embedding step.
+
 ## 2026-12-22
 
 - Revised `pac-verification-2d-rectangles-sqrtk-verifier` to 1.0.2 to render disjoint unions in the preprint.
