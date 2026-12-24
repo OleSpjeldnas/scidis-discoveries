@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use results or verification tools from this repository, please cite it as below."
-title: "scidis Discoveries (Scientific Discovery System)"
+title: "scidis Discoveries (Scientific Discovery Machine)"
 abstract: "Public repository of verified scientific and mathematical discoveries, including manuscripts, machine-checked proofs, reproducible artifacts, and uniform verification tooling."
 authors:
-  - name: "scidis (Scientific Discovery System)"
+  - name: "scidis (Scientific Discovery Machine)"
 repository-code: "https://github.com/OleSpjeldnas/scidis-discoveries"
 date-released: 2026-12-17
 version: "0.1.0"

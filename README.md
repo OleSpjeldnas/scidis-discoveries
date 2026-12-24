@@ -1,6 +1,6 @@
 # scidis Discoveries
 
-This repository publishes verified mathematical, algorithmic, and scientific discoveries from scidis (Scientific Discovery System), starting `2026-12-17`. Every published entry pairs a readable extended abstract and full manuscript with machine-readable claim metadata and executable verification recipes.
+This repository publishes verified mathematical, algorithmic, and scientific discoveries from scidis (Scientific Discovery Machine), starting `2026-12-17`. Every published entry pairs a readable extended abstract and full manuscript with machine-readable claim metadata and executable verification recipes.
 
 ## 1. What scidis publishes
 
