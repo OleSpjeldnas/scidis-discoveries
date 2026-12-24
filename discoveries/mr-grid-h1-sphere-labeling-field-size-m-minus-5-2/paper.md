@@ -107,7 +107,7 @@ Take $d=2$, $B=8$, $z_a=z_b=(7,7)$, $z_c=(14,14)$, and let $P_0$ be the largest 
 
 *Proof.* Put $Y_t=2P_t-z$. Then $|Y_t|^2=\rho$ and $\sum_ta_tY_t=2\sum_ta_tP_t-(\sum_ta_t)z=0$. For any vector $Z$,
 $$\sum_t a_t|Y_t-Z|^2=\sum_ta_t|Y_t|^2-2\Bigl\langle\sum_ta_tY_t,Z\Bigr\rangle+\Bigl(\sum_ta_t\Bigr)|Z|^2=\rho\cdot0-0+0=0.$$
-Take $Z=Y_s$. The term $t=s$ vanishes and every other term is a product of two nonnegative numbers. So every term vanishes, and $a_t>0$ forces $Y_t=Y_s$, that is $P_t=P_s$. ∎
+Take $Z=Y_s$. The term $t=s$ vanishes and every other term is a product of two nonnegative numbers. So every term vanishes, and $a_t>0$ forces $Y_t=Y_s$, that is $P_t=P_s$. $\square$
 
 Applying the lemma to $a$ or to $-a$ gives two consequences. Call $a$ *strict* if for some $s$ all $a_t$ with $t\ne s$ are nonzero and have the same sign. Then all $P_t$ are equal. Say $a$ has a *lone sign* if $a\ne0$, $\sum_ta_t=0$, and all nonzero entries but one have the same sign. Then $P_t=P_s$ for two distinct indices $s\ne t$. Indeed, let $s$ be the index of the minority sign, and replace $a$ by $-a$ if needed so that $a_s<0$. Some other entry is then positive. A nonzero integer vector with sum zero and at most three nonzero entries always has a lone sign.
 
@@ -133,17 +133,17 @@ For two relations $\alpha,\beta$, the *eliminated relation* is $\beta_0\alpha-\a
 - *Order class $\sigma_1$.* All $v_t$ are equal, (E2) becomes $\sum c^2_tu_t=0$, and the eliminated relation of $c^0$ and $c^2$ is a relation on the $u_t$.
 - *Order class $\sigma_2$.* All $u_t+v_t$ equal some $g$. Then $\sum c^1_tv_t=\sum c^1_t(g-u_t)=-\sum c^1_tu_t$, so (E1) gives $\sum c^1_tu_t=0$. With (E0), the eliminated relation of $c^0$ and $c^1$ is a relation on the $u_t$.
 
-In each class the two residual vectors are not proportional, so the eliminated relation is a nonzero sum-zero vector with at most three nonzero entries. It has a lone sign, and Lemma 1 gives $s\ne t$ with equal points in the varying coordinate. The other coordinate is then equal too: it is constant, or determined by $g$. So two columns coincide, a contradiction. Rotation permutes the positions of all coefficient vectors, and reversal also negates them. Since elimination always uses position $0$, the eliminated relations for the other 21 row lists are not literal permutations of the table. The same argument still applies, because every residual coefficient is nonzero and the residual vectors stay non-proportional. The Lean certificate `cert4` checks the needed sign patterns by `decide` for all $24$ injective row lists, and `cert2` and `cert3` do so for $k=2,3$. ∎
+In each class the two residual vectors are not proportional, so the eliminated relation is a nonzero sum-zero vector with at most three nonzero entries. It has a lone sign, and Lemma 1 gives $s\ne t$ with equal points in the varying coordinate. The other coordinate is then equal too: it is constant, or determined by $g$. So two columns coincide, a contradiction. Rotation permutes the positions of all coefficient vectors, and reversal also negates them. Since elimination always uses position $0$, the eliminated relations for the other 21 row lists are not literal permutations of the table. The same argument still applies, because every residual coefficient is nonzero and the residual vectors stay non-proportional. The Lean certificate `cert4` checks the needed sign patterns by `decide` for all $24$ injective row lists, and `cert2` and `cert3` do so for $k=2,3$. $\square$
 
 *Remark (the third block is needed).* Delete block $2$ and take order $\sigma_0$ with $u_t=0$ and $(v_0,v_1,v_2,v_3)=((2,1),(-1,2),(-2,1),(1,2))$. The four columns are distinct and lie on spheres with centres $0$, of squared radii $0$, $20$ and $20$. Blocks $0$ and $1$ of the cycle sum vanish, since $-(2,1)-2(-1,2)+(-2,1)+2(1,2)=0$. Block $2$ equals $(2,4)\ne0$. So the third block is what excludes this cycle.
 
 ### 4.3 Proof of Theorem 3
 
-Take a simple cycle of $\mathrm{ext}(x,\tau)$. If all its rows are below $4$, its first component is a cycle sum of $x$, which is nonzero. Otherwise some row $r_{t_0}=4+l$. Coordinate $l$ of the second component receives $\tau(c_t)$ from the term with $r_t=4+l$, which is $t=t_0$, and $-\tau(c_t)$ from the term with $r_{t+1}=4+l$, which is $t=t_0-1$. No other row contributes to that coordinate. So the coordinate equals $\tau(c_{t_0})-\tau(c_{t_0-1})$. Since $k\ge2$ we have $t_0\ne t_0-1$, so the two columns are distinct and the injectivity of $\tau$ makes the coordinate nonzero. ∎
+Take a simple cycle of $\mathrm{ext}(x,\tau)$. If all its rows are below $4$, its first component is a cycle sum of $x$, which is nonzero. Otherwise some row $r_{t_0}=4+l$. Coordinate $l$ of the second component receives $\tau(c_t)$ from the term with $r_t=4+l$, which is $t=t_0$, and $-\tau(c_t)$ from the term with $r_{t+1}=4+l$, which is $t=t_0-1$. No other row contributes to that coordinate. So the coordinate equals $\tau(c_{t_0})-\tau(c_{t_0-1})$. Since $k\ge2$ we have $t_0\ne t_0-1$, so the two columns are distinct and the injectivity of $\tau$ makes the coordinate nonzero. $\square$
 
 ### 4.4 Proofs of Theorems 4 and 5
 
-*Theorem 4.* Additivity gives $\Sigma_{\varphi\circ x}(r,c)=\varphi(\Sigma_x(r,c))$, which is nonzero because $\varphi$ is injective and $\Sigma_x(r,c)\ne0$. ∎
+*Theorem 4.* Additivity gives $\Sigma_{\varphi\circ x}(r,c)=\varphi(\Sigma_x(r,c))$, which is nonzero because $\varphi$ is injective and $\Sigma_x(r,c)\ne0$. $\square$
 
 *Theorem 5.* Encoding is $\mathbb Z$-linear, and reduction mod $p$ is additive. So the cycle sum of the reduced labeling is $\mathrm{enc}_L(s)\bmod p$, where $s=\Sigma_x(r,c)\ne0$.
 
@@ -151,7 +151,7 @@ Take a simple cycle of $\mathrm{ext}(x,\tau)$. If all its rows are below $4$, it
 
 *Mixed-radix lemma.* If $|z_l|<L_l$ for all $l$, then $|\mathrm{enc}_L(z)|<\prod_lL_l$, and $\mathrm{enc}_L(z)=0$ implies $z=0$. By induction on $D$, write $\mathrm{enc}_L(z)=E+z_{D-1}Q$ with $Q=\prod_{l<D-1}L_l$ and $|E|\le Q-1$. Then $|E+z_{D-1}Q|\le Q-1+(L_{D-1}-1)Q=L_{D-1}Q-1$. If the sum is zero and $z_{D-1}\ne0$, then $Q\le|z_{D-1}Q|=|E|\le Q-1$, which is impossible. So $z_{D-1}=0$ and $E=0$, and induction finishes the proof.
 
-*Conclusion.* If $p$ divided $\mathrm{enc}_L(s)$, then $|\mathrm{enc}_L(s)|<\prod L_l\le p$ would force $\mathrm{enc}_L(s)=0$, hence $s=0$. This is a contradiction. ∎
+*Conclusion.* If $p$ divided $\mathrm{enc}_L(s)$, then $|\mathrm{enc}_L(s)|<\prod L_l\le p$ would force $\mathrm{enc}_L(s)=0$, hence $s=0$. This is a contradiction. $\square$
 
 ### 4.5 A large sphere class
 
@@ -188,7 +188,7 @@ Substituting into $(*)$,
 $$p\ \le\ 2\,(21d^3B^8n)^{3/2+\varepsilon/4}\,(2mn)^{m-4}\ =\ n^{m-5/2+\varepsilon/4}\cdot2\,(21d^3B^8)^{3/2+\varepsilon/4}(2m)^{m-4}.$$
 With $m$, $\varepsilon$ and $B$ fixed, the last factor is $O((\log n)^{9/2+3\varepsilon/4})=n^{o(1)}$. So $p\le n^{m-5/2+\varepsilon}$ for all $n\ge n_0(m,\varepsilon)$.
 
-For the $o(1)$ form, apply this with $\varepsilon=1/j$ for $j=1,2,\dots$ and let $\varepsilon(n)=1/j$ for $n_0(m,1/j)\le n<n_0(m,1/(j+1))$, taking the thresholds increasing. Then $\varepsilon(n)\to0$ and $q(m,n,1,1,1)\le n^{m-5/2+\varepsilon(n)}$ for all large $n$. ∎
+For the $o(1)$ form, apply this with $\varepsilon=1/j$ for $j=1,2,\dots$ and let $\varepsilon(n)=1/j$ for $n_0(m,1/j)\le n<n_0(m,1/(j+1))$, taking the thresholds increasing. Then $\varepsilon(n)\to0$ and $q(m,n,1,1,1)\le n^{m-5/2+\varepsilon(n)}$ for all large $n$. $\square$
 
 Two remarks on the statement. First, the exponent $m-5/2+\varepsilon$ beats the baseline $m-2$ only for $\varepsilon<1/2$. Second, $B$ must grow as $\varepsilon\to0$. For a fixed $B$, $(*)$ gives only $n^{(3/2)(1+\ln(12m)/\ln B)+m-4+o(1)}$, so the radix overhead adds a positive constant to the exponent.
 

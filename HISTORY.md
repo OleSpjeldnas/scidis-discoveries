@@ -4,6 +4,9 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-24
 
+- Revised `one-bit-probe-membership-sharp-error-lower-bound` to 1.0.1 for portable preprint glyphs.
+- Revised `mr-grid-h1-sphere-labeling-field-size-m-minus-5-2` to 1.0.1 for portable preprint glyphs.
+- Revised `wsept-fixed-machines-exact-variance-exponent` to 1.0.1 for portable preprint glyphs.
 - Published `one-bit-probe-membership-sharp-error-lower-bound`, a Lean-verified lower bound with the sharp $\varepsilon^{-2}$ error dependence for one-bit-probe set membership.
 - Published `mr-grid-h1-sphere-labeling-field-size-m-minus-5-2`, a field-size bound $n^{m-5/2+o(1)}$ for maximally recoverable grid codes with one global parity.
 - Published `wsept-fixed-machines-exact-variance-exponent`, a Lean-verified $\Theta_m(\Delta^{(m-1)/(2m)})$ bound on the WSEPT ratio for a fixed number of machines.

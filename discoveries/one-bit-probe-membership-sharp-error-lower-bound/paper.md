@@ -70,11 +70,11 @@ $$\sum_{i\in B,\ E_{ij}\cap B\neq\varnothing} w_{ij}\ \le\ 4\,\mathbb E_\beta\su
 
 *Proof.* Let $T=\sum_{i\in B}w_{ij}$. If $T=0$ both sides vanish. Otherwise let $u$ be the first row of $B$ in column $j$, which has maximum weight. Every other row of $B$ is preceded by $u$, so the left side equals $L=T-w_{uj}$. Write $E(\beta)$ for the inner sum on the right. If $\beta_i\ne\beta_h$, then at least one of the two labels differs from $\alpha(\beta)$. Hence
 $$\sum_{i,h\in B}w_{ij}w_{hj}\mathbf 1[\beta_i\ne\beta_h]\ \le\ \sum_{i,h\in B}w_{ij}w_{hj}\bigl(\mathbf 1[\beta_i\ne\alpha(\beta)]+\mathbf 1[\beta_h\ne\alpha(\beta)]\bigr)=2T\,E(\beta).$$
-Distinct labels disagree with probability $1/2$, so the expectation of the left side is $\frac12\sum_{i\in B}w_{ij}(T-w_{ij})\ge\frac12T(T-w_{uj})=\frac12TL$. Divide by $T/2$. ∎
+Distinct labels disagree with probability $1/2$, so the expectation of the left side is $\frac12\sum_{i\in B}w_{ij}(T-w_{ij})\ge\frac12T(T-w_{uj})=\frac12TL$. Divide by $T/2$. $\square$
 
 **Lemma 2.** If $|B|\le r$, then $\sum_{i\in B}d_i(B)\le\theta|B|$.
 
-*Proof.* For a labeling $\beta$, the set $A_\beta=\{i\in B:\beta_i=1\}$ has at most $r$ elements, so the scheme answers correctly on it up to error $\varepsilon$. Apply Lemma 1 to each column with $\alpha(\beta)$ the answer of that column on the encoding of $A_\beta$, and sum over columns. The left side becomes $\sum_{i\in B}d_i(B)$. The right side is $4\,\mathbb E_\beta$ of the sum over $i\in B$ of the error of query $i$ on $A_\beta$, which is at most $4\varepsilon|B|$. ∎
+*Proof.* For a labeling $\beta$, the set $A_\beta=\{i\in B:\beta_i=1\}$ has at most $r$ elements, so the scheme answers correctly on it up to error $\varepsilon$. Apply Lemma 1 to each column with $\alpha(\beta)$ the answer of that column on the encoding of $A_\beta$, and sum over columns. The left side becomes $\sum_{i\in B}d_i(B)$. The right side is $4\,\mathbb E_\beta$ of the sum over $i\in B$ of the error of query $i$ on $A_\beta$, which is at most $4\varepsilon|B|$. $\square$
 
 **Lemma 3.** Assume $r\ge16$ and $\theta>0$.
 (a) $d_i(B\cup\{h\})\le d_i(B)+2\theta$ for all $i$, $h$ and $B$.
@@ -83,7 +83,7 @@ Distinct labels disagree with probability $1/2$, so the expectation of the left 
 *Proof.* (a) A column counted in $d_i(B\cup\{h\})$ but not in $d_i(B)$ has $h\in E_{ij}$, so it is counted in $d_i(\{i,h\})$. By Lemma 2, $d_i(\{i,h\})\le\theta|\{i,h\}|\le2\theta$.
 (b) Otherwise choose a set $T$ of exactly $\lfloor r/2\rfloor$ such rows and put $C=B\cup T$, so $|C|\le r$. By monotonicity and Lemma 2,
 $$8\theta\lfloor r/2\rfloor\le\sum_{i\in T}d_i(C)\le\sum_{i\in C}d_i(C)\le\theta r.$$
-But $8\lfloor r/2\rfloor\ge4(r-1)>r$, a contradiction. ∎
+But $8\lfloor r/2\rfloor\ge4(r-1)>r$, a contradiction. $\square$
 
 ### 4.2 Discarding entries with too few predecessors
 
@@ -93,11 +93,11 @@ Let $A,D>0$. Call the entry $(i,j)$ *kept* if $a_{ij}e^{Dw_{ij}}\ge A$ and *reje
 
 *Proof.* At most one row has rank zero, and its weight is at most one. A rejected entry with rank $a\ge1$ satisfies $Dw_{ij}<\ln(A/a)$, and in particular $a\le A$. The ranks are distinct, so it suffices to show $\sum_{k=1}^{\lfloor A\rfloor}\ln(A/k)\le A$; all terms in this sum are nonnegative. Let $g(0)=0$ and $g(k)=k(1+\ln(A/k))$ for $k\ge1$. From $\ln x\le x-1$ we get $g(k)\le A$. For $k\ge1$,
 $$g(k+1)-g(k)=\ln\frac{A}{k+1}+1-k\ln\frac{k+1}{k}\ \ge\ \ln\frac{A}{k+1},$$
-because $k\ln(1+1/k)\le1$, and for $k=0$ the same inequality holds since $g(1)=1+\ln A$. Telescoping gives the claim. ∎
+because $k\ln(1+1/k)\le1$, and for $k=0$ the same inequality holds since $g(1)=1+\ln A$. Telescoping gives the claim. $\square$
 
 **Lemma 5.** If $M(1+A/D)\le n/8$, then at least $n/2$ rows have kept weight at least $1/2$.
 
-*Proof.* The total rejected weight is at most $n/8$. Any other row has rejected weight more than $1/2$, so there are at most $n/4$ of them. ∎
+*Proof.* The total rejected weight is at most $n/8$. Any other row has rejected weight more than $1/2$, so there are at most $n/4$ of them. $\square$
 
 ### 4.3 Transport by insertion
 
@@ -115,7 +115,7 @@ $$V(C)=V(B)\,p\,e^{D(d_i(C)-d_i(B))}\ \ge\ V(B)\,p\,e^{Dw_{ij}}\ \ge\ V(B)\,\fra
 where the last step uses that $(i,j)$ is kept. The mass received in column $j$ is therefore at most $V(C)w_{ij}/(pA)$. Summing over the columns hit by $C$, the total received by $C$ is at most $V(C)d_i(C)/(pA)\le\frac{10\theta}{512\theta}V(C)\le\frac1{32}V(C)$.
 
 *Conclusion.* Total mass sent equals total mass received, so $\frac38\sum_{B\text{ light}}V(B)\le\frac1{32}\sum_BV(B)$. Hence the sets that are not light carry at least half of $\sum_BV(B)$. Since $p^{|B|}\le V(B)\le e^{10D\theta}p^{|B|}$,
-$$Z\le\sum_BV(B)\le2\sum_{B\text{ not light}}V(B)\le2e^{10D\theta}\sum_{B\text{ not light}}p^{|B|}.\qquad∎$$
+$$Z\le\sum_BV(B)\le2\sum_{B\text{ not light}}V(B)\le2e^{10D\theta}\sum_{B\text{ not light}}p^{|B|}.\qquad\square$$
 
 ### 4.4 Double counting
 
@@ -123,16 +123,16 @@ From now on let $p=r/(64n)$.
 
 **Lemma 7.** $\displaystyle\sum_{|B|>\lfloor r/2\rfloor}p^{|B|}\le e^{-7r/32}$.
 
-*Proof.* Such $B$ have $|B|\ge r/2$, so $e^{r/4}\le e^{|B|/2}\le2^{|B|}$. Hence $e^{r/4}\sum p^{|B|}\le\sum_B(2p)^{|B|}=(1+2p)^n\le e^{2pn}=e^{r/32}$. ∎
+*Proof.* Such $B$ have $|B|\ge r/2$, so $e^{r/4}\le e^{|B|/2}\le2^{|B|}$. Hence $e^{r/4}\sum p^{|B|}\le\sum_B(2p)^{|B|}=(1+2p)^n\le e^{2pn}=e^{r/32}$. $\square$
 
 **Lemma 8.** Assume $r\ge16$, $0<\theta\le1/64$, $pA\ge512\theta$ and $M(1+A/D)\le n/8$. With $X=10D\theta$,
 $$\frac1{4e^X}\ \le\ \frac rn+e^{-7r/32}.$$
 
-*Proof.* Let $K(B)$ be the number of rows with $d_i(B)\ge8\theta$. By Lemmas 5 and 6, $\sum_BK(B)p^{|B|}\ge\frac n2\cdot\frac Z{2e^X}$. By Lemma 3(b), $K(B)\le r$ when $|B|\le\lfloor r/2\rfloor$, and always $K(B)\le n$. By Lemma 7 and $Z\ge1$, $\sum_BK(B)p^{|B|}\le rZ+ne^{-7r/32}Z$. Divide by $nZ$. ∎
+*Proof.* Let $K(B)$ be the number of rows with $d_i(B)\ge8\theta$. By Lemmas 5 and 6, $\sum_BK(B)p^{|B|}\ge\frac n2\cdot\frac Z{2e^X}$. By Lemma 3(b), $K(B)\le r$ when $|B|\le\lfloor r/2\rfloor$, and always $K(B)\le n$. By Lemma 7 and $Z\ge1$, $\sum_BK(B)p^{|B|}\le rZ+ne^{-7r/32}Z$. Divide by $nZ$. $\square$
 
 **Lemma 9.** Let $r\ge16$, $n\ge64r$ and $v=\min\{r,\ln(n/r)\}$. The conclusion of Lemma 8 implies $v\le32X$.
 
-*Proof.* Let $\ell=\ln(n/r)\ge\ln64\ge4$ and $q=\min\{\ell,\frac7{32}r\}$, so $q\ge\frac72$. The right side in Lemma 8 is at most $2e^{-q}$, so $e^{-X}\le8e^{-q}$ and $X\ge q-\ln8\ge q-3\ge q/7$. Finally $v\le\frac{32}7q$ in both cases of the minimum. ∎
+*Proof.* Let $\ell=\ln(n/r)\ge\ln64\ge4$ and $q=\min\{\ell,\frac7{32}r\}$, so $q\ge\frac72$. The right side in Lemma 8 is at most $2e^{-q}$, so $e^{-X}\le8e^{-q}$ and $X\ge q-\ln8\ge q-3\ge q/7$. Finally $v\le\frac{32}7q$ in both cases of the minimum. $\square$
 
 ### 4.5 Small error: $\varepsilon\le1/256$
 
@@ -146,13 +146,13 @@ Therefore $rv/\varepsilon^2\le2684354560\,M\le16106127360\,m<2^{34}m$, which is 
 
 ### 4.6 Large error: $1/256<\varepsilon\le1/4$
 
-Distinct sets $S,S'$ of size at most $r$ have distinct encodings. Suppose they had the same encoding, and take $i$ in exactly one of them. Query $i$ then has the same answer distribution on both, so its two error probabilities add up to one, while each is at most $1/4$. Hence $2^m\ge\binom nr\ge(n/r)^r$, and $m\ge m\ln2\ge r\ln(n/r)\ge rv$. Since $1/\varepsilon^2<2^{16}$, we get $rv/\varepsilon^2\le2^{16}m$. This completes the proof of Theorem 1. (The Lean proof uses a slightly weaker binomial estimate, which costs a factor of two here.) ∎
+Distinct sets $S,S'$ of size at most $r$ have distinct encodings. Suppose they had the same encoding, and take $i$ in exactly one of them. Query $i$ then has the same answer distribution on both, so its two error probabilities add up to one, while each is at most $1/4$. Hence $2^m\ge\binom nr\ge(n/r)^r$, and $m\ge m\ln2\ge r\ln(n/r)\ge rv$. Since $1/\varepsilon^2<2^{16}$, we get $rv/\varepsilon^2\le2^{16}m$. This completes the proof of Theorem 1. (The Lean proof uses a slightly weaker binomial estimate, which costs a factor of two here.) $\square$
 
 ### 4.7 Proof of Theorem 2
 
 *Lower bound.* Let $\ln n\le r\le n^{1-b}$. Then $\ln(n/r)\ge b\ln n$ and $r\ge\ln n\ge b\ln n$, so $\min\{r,\ln(n/r)\}\ge b\ln n$. For $n$ large in terms of $b$ we also have $r\ge\ln n\ge16$ and $n/r\ge n^b\ge64$. Theorem 1 gives $m\ge2^{-40}\min\{n,b\,r\ln n/\varepsilon^2\}\ge2^{-40}b\min\{n,r\ln n/\varepsilon^2\}$.
 
-*Upper bound.* The characteristic vector uses $n$ bits and has zero error. Theorem 1 of [1] gives a scheme with $O(r\log n/\varepsilon^2)$ bits for every $0<\varepsilon\le1/4$. Its query probes one bit chosen by the item and the random coins, so it is a scheme in the sense of Section 2. Take the smaller of the two. ∎
+*Upper bound.* The characteristic vector uses $n$ bits and has zero error. Theorem 1 of [1] gives a scheme with $O(r\log n/\varepsilon^2)$ bits for every $0<\varepsilon\le1/4$. Its query probes one bit chosen by the item and the random coins, so it is a scheme in the sense of Section 2. Take the smaller of the two. $\square$
 
 ### 4.8 Formalization
 

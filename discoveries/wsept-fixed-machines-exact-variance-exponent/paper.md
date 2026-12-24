@@ -110,11 +110,11 @@ Throughout, $J$ is a set of jobs and costs are those of its equal-ratio version 
 
 **Lemma 1 (start/size independence).** For every policy and job $j$, the start time $S_j$ is independent of $P_j$. Hence $\mathbb E[P_j\,g(S_j)]=\mu_j\,\mathbb E\,g(S_j)$ for every nonnegative measurable $g$, and the same holds with $P_j$ replaced by $\min(P_j,a)$ and $\mu_j$ by $\mathbb E\min(P_j,a)$. In particular $\mathbb E\,C_j=\mathbb E\,S_j+\mu_j$ and $\mathrm{OPT}\ge\mathrm{own}:=\sum_jw_j\mu_j$.
 
-*Proof.* Until $j$ starts, the observations do not depend on $P_j$, because a job's length is revealed only at its completion. So $S_j$ is a function of the seed and of $(P_k)_{k\ne j}$, which are independent of $P_j$. The last claim uses $C_j\ge P_j$. ∎
+*Proof.* Until $j$ starts, the observations do not depend on $P_j$, because a job's length is revealed only at its completion. So $S_j$ is a function of the seed and of $(P_k)_{k\ne j}$, which are independent of $P_j$. The last claim uses $C_j\ge P_j$. $\square$
 
 **Lemma 2 (removal).** Let $J'\subseteq J$ keep the weights of $J$. For every policy $\pi$ for $J$ there is a policy for $J'$ whose cost is $\sum_{j\in J'}w_j\mathbb E\,C^\pi_j$. In particular $\mathrm{OPT}(J')\le\mathrm{OPT}(J)$.
 
-*Proof.* Run $\pi$. Whenever $\pi$ starts a job $k\notin J'$, draw an independent copy of $P_k$ from the seed and keep the chosen machine busy for that long. The jobs of $J'$ then have the same joint law of completion times as under $\pi$. ∎
+*Proof.* Run $\pi$. Whenever $\pi$ starts a job $k\notin J'$, draw an independent copy of $P_k$ from the seed and keep the chosen machine busy for that long. The jobs of $J'$ then have the same joint law of completion times as under $\pi$. $\square$
 
 **Identities.** By Fubini, $\int_0^\infty Q_J=\sum_{j\in J}\mu_j=:G(J)$, $\int_0^aQ_J=\sum_j\mathbb E\min(P_j,a)$, and
 $$\int_0^\infty u\,Q_J(u)\,du=\tfrac12\sum_j\mathbb E P_j^2\ \le\ \tfrac12(\Delta+1)\sum_j\mu_j^2\ \le\ \tfrac12(\Delta+1)\,\mathrm{OPT}(J)\tag{1}$$
@@ -146,7 +146,7 @@ using $1-e^{-x}\ge x/2$ on $[0,1]$. Consecutive intervals are separated by gaps 
 
 *Blocking.* Let $\tau=S_{J_{r^*}}$. Every job started after $J_{r^*}$ starts at time at least $t$. If $\tau\ge t$ this is clear, since starts are chronological. If $\tau<t$, the $m$ long jobs above started by time $\tau$ and finish after $t$, so all $m$ machines are busy on $[\tau,t]$ and nothing else starts before $t$. The jobs after $r^*$ have total tail $Q-H_{r^*}\ge\hat Q/2$, hence total weight $\sum\mu_j\ge t\hat Q/2$, and each has $C_j\ge t$. Therefore
 $$\mathrm{cost}\ \ge\ \Pr[A]\cdot t\cdot\frac{t\hat Q}2\ \ge\ \frac{t^2\hat Q^{m+1}}{2(8m)^m}=c_Ht^2\hat Q^{m+1}.$$
-Taking the infimum over policies proves Theorem 4. ∎
+Taking the infimum over policies proves Theorem 4. $\square$
 
 The Lean proof avoids constructing the Poisson process. It proves $\Pr[A']\ge(1-e^{-\delta})^m$ directly by backward induction over the decisions, where $A'$ is the event that every $I_a$ meets the segment of some long job, using $1-q\le e^{-q}$.
 
@@ -159,7 +159,7 @@ The Lean proof avoids constructing the Poisson process. It proves $\Pr[A']\ge(1-
 *Case $G'\ge2mt^*$.* At time $s$, the jobs started by $s$ satisfy $\sum_{S_j\le s}P'_j\le ms+mt^*$. Completed jobs contribute at most the work done by time $s$, which is at most $ms$, and the at most $m$ running jobs add at most $t^*$ each. By Lemma 1, $\mathbb E\sum_{S_j\le s}\mu'_j\le ms+mt^*$. Hence
 $$\mathrm{cost}\ \ge\ \sum_j\mu'_j\,\mathbb E\,S_j=\int_0^\infty\mathbb E\!\!\sum_{S_j>s}\!\!\mu'_j\,ds\ \ge\ \int_0^\infty(G'-mt^*-ms)^+ds=\frac{(G'-mt^*)^2}{2m}\ge\frac{G'^2}{8m}.$$
 
-*Case $G'<2mt^*$.* Then $t^*>0$ and $Q>1$ on $[0,t^*)$. Theorem 4 at every $t<t^*$ gives $\mathrm{OPT}\ge c_Ht^2$, hence $\mathrm{OPT}\ge c_Ht^{*2}>c_HG'^2/(4m^2)$. ∎
+*Case $G'<2mt^*$.* Then $t^*>0$ and $Q>1$ on $[0,t^*)$. Theorem 4 at every $t<t^*$ gives $\mathrm{OPT}\ge c_Ht^2$, hence $\mathrm{OPT}\ge c_Ht^{*2}>c_HG'^2/(4m^2)$. $\square$
 
 ### 4.5 List start times (Theorem 5)
 
@@ -175,7 +175,7 @@ So
 $$\mathbb E\,S_j\ \le\ \Bigl(1+\frac1{m!}\Bigr)\int_0^{t^*}Q+\frac2{m!}\int_{t^*}^\infty Q^m.$$
 Lemma 4 for $J_{<j}$ gives $\int_0^{t^*}Q\le\sqrt{\mathrm{OPT}(J_{<j})/c_W}$. On $[t^*,\infty)$ we have $Q\le1$, and Theorem 4 gives $u^2Q(u)^{m+1}\le M^2$ with $M=\sqrt{\mathrm{OPT}(J_{<j})/c_H}$. Hence $Q^m\le\min\{1,(M/u)^{2m/(m+1)}\}$, and
 $$\int_{t^*}^\infty Q^m\le\int_0^\infty\min\{1,(M/u)^{2m/(m+1)}\}\,du=\frac{2m}{m-1}M.$$
-Finally $\mathrm{OPT}(J_{<j})\le\mathrm{OPT}(J)$ by Lemma 2. This gives $\mathbb E\,S_j\le C_B\sqrt{\mathrm{OPT}(J)}$. ∎
+Finally $\mathrm{OPT}(J_{<j})\le\mathrm{OPT}(J)$ by Lemma 2. This gives $\mathbb E\,S_j\le C_B\sqrt{\mathrm{OPT}(J)}$. $\square$
 
 ### 4.6 Total expected work
 
@@ -190,12 +190,12 @@ $$\int_{t^*}^{M'}Q\le c_H^{-1/(m+1)}O^{1/(m+1)}\frac{m+1}{m-1}T^{(m-1)/(m+1)}=\f
 since $T^{(m-1)/(m+1)}=O^{(m-1)/(2(m+1))}(\Delta+1)^\theta$ and $\frac1{m+1}+\frac{m-1}{2(m+1)}=\frac12$. The interval is empty when $t^*\ge T$.
 3. $(M',\infty)$: by (1), $\int_{M'}^\infty Q\le\frac1T\int_0^\infty uQ\le\frac{(\Delta+1)O}{2T}=\frac12(\Delta+1)^\theta\sqrt O$.
 
-Use $(\Delta+1)^\theta\ge1$ for the first part. ∎
+Use $(\Delta+1)^\theta\ge1$ for the first part. $\square$
 
 ### 4.7 Proof of Theorem 2
 
 By Lemma 3 it suffices to show $L(J)\le C^{\mathrm{up}}_m(\Delta+1)^\theta\,\mathrm{OPT}(J)$ for every equal-ratio $J$ with SCV at most $\Delta$ and every order. Let $K_m=c_W^{-1/2}+\frac{m+1}{m-1}c_H^{-1/(m+1)}+\frac12$, so that $C^{\mathrm{up}}_m=1+C_BK_m$. By Lemma 1, Theorem 5 and Lemma 5,
-$$L(J)=\sum_j\mu_j^2+\sum_j\mu_j\mathbb E\,S_j\le\mathrm{OPT}(J)+G(J)\max_j\mathbb E\,S_j\le\bigl(1+C_BK_m(\Delta+1)^\theta\bigr)\mathrm{OPT}(J)\le C^{\mathrm{up}}_m(\Delta+1)^\theta\,\mathrm{OPT}(J).\ ∎$$
+$$L(J)=\sum_j\mu_j^2+\sum_j\mu_j\mathbb E\,S_j\le\mathrm{OPT}(J)+G(J)\max_j\mathbb E\,S_j\le\bigl(1+C_BK_m(\Delta+1)^\theta\bigr)\mathrm{OPT}(J)\le C^{\mathrm{up}}_m(\Delta+1)^\theta\,\mathrm{OPT}(J).\ \square$$
 
 ### 4.8 The lower-bound family (Theorem 3)
 
@@ -213,13 +213,13 @@ $$\mathrm{WSEPT}\ \ge\ 2m+N k^{1-m}=k^{m-1}+2m.$$
 $$\mathrm{ALT}\ \le\ k^{1-m}(NLq+LK)+2\Bigl(mLq+\frac{m(m+1)}2\Bigr)=(Nk^{1-m}+2m)\,L\,q+k^{1-m}L\,K+m(m+1).$$
 Now $\mathbb E K=Np=k^{-2}$, and $q\le\binom Km$ (for $K\ge m$, $\binom Km=\frac Km\binom{K-1}{m-1}\ge\frac Km$). So $\mathbb E q\le\binom Nmp^m\le(Np)^m/m!=k^{-2m}/m!$. With $Nk^{1-m}=k^{m-1}$ and $Lk^{-2m}=k^{1-m}$,
 $$\mathbb E\,\mathrm{ALT}\ \le\ \frac{(k^{m-1}+2m)\,k^{1-m}}{m!}+k^{1-m}k^{m+1}k^{-2}+m(m+1)\ \le\ 2+1+m(m+1).$$
-Hence $\mathrm{OPT}\le m(m+1)+3$, and $\mathrm{OPT}\ge\mathrm{own}\ge2m>0$ by Lemma 1. The ratio bound follows. ∎
+Hence $\mathrm{OPT}\le m(m+1)+3$, and $\mathrm{OPT}\ge\mathrm{own}\ge2m>0$ by Lemma 1. The ratio bound follows. $\square$
 
 ### 4.9 Proof of Theorem 1
 
 *Lower bound.* Let $\Delta\ge2^{2m}-1$, $x=(\Delta+1)^{1/(2m)}\ge2$ and $k=\lfloor x\rfloor\ge2$. Then $k^{2m}-1\le\Delta$, so $I_{m,k}$ has SCV at most $\Delta$. Also $k\ge x/2$, so $k^{m-1}\ge(\Delta+1)^\theta/2^{m-1}\ge\Delta^\theta/2^{m-1}$. Theorem 3 gives ratio at least $k^{m-1}/(m(m+1)+3)\ge c_m\Delta^\theta$. (Lean: `lb_ratio_continuous`.)
 
-*Upper bound.* For $\Delta\ge1$ and $\theta\le1$, $(\Delta+1)^\theta\le(2\Delta)^\theta\le2\Delta^\theta$. Theorem 2 gives $\mathrm{WSEPT}\le2C^{\mathrm{up}}_m\Delta^\theta\,\mathrm{OPT}$. ∎
+*Upper bound.* For $\Delta\ge1$ and $\theta\le1$, $(\Delta+1)^\theta\le(2\Delta)^\theta\le2\Delta^\theta$. Theorem 2 gives $\mathrm{WSEPT}\le2C^{\mathrm{up}}_m\Delta^\theta\,\mathrm{OPT}$. $\square$
 
 ### 4.10 Formalization
 

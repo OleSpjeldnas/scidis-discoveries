@@ -1,6 +1,6 @@
 # Sharp Error Dependence for One-Bit-Probe Set Membership
 
-Data Structures · Computational Complexity · Formal Verification · Research Result · 2026-12-24 · v1.0.0
+Data Structures · Computational Complexity · Formal Verification · Research Result · 2026-12-24 · v1.0.1
 
 > Any static structure that stores each set of at most $r$ items from an $n$-item universe in $m$ bits, and answers membership with one randomized bit probe and two-sided error $\varepsilon$, needs $m \ge 2^{-40}\min\{n,\ r\min\{r,\ln(n/r)\}/\varepsilon^2\}$ (machine-checked in Lean 4 for $r \ge 16$, $n \ge 64r$, $0<\varepsilon\le 1/4$).
 
@@ -50,7 +50,7 @@ Developed via AI-assisted research and formalization (`review_status: internally
   author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {scidis Discoveries, version 1.0.0, published 2026-12-24}
+  note   = {scidis Discoveries, version 1.0.1, published 2026-12-24}
 }
 ```
 

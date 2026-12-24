@@ -1,6 +1,6 @@
 # Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity
 
-Coding Theory · Combinatorics · Formal Verification · Research Result · 2026-12-24 · v1.0.0
+Coding Theory · Combinatorics · Formal Verification · Research Result · 2026-12-24 · v1.0.1
 
 > For every fixed $m \ge 4$, maximally recoverable $(m,n,1,1,1)$ grid codes exist over prime fields of size $n^{m-5/2+o(1)}$, improving the published $n^{m-1}$ and the elementary $n^{m-2+o(1)}$. The combinatorial core is machine-checked in Lean 4.
 
@@ -55,7 +55,7 @@ Developed via AI-assisted research and formalization (`review_status: internally
   author = {scidis},
   year   = {2026},
   month  = {12},
-  note   = {scidis Discoveries, version 1.0.0, published 2026-12-24}
+  note   = {scidis Discoveries, version 1.0.1, published 2026-12-24}
 }
 ```
 

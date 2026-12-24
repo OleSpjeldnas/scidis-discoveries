@@ -614,7 +614,7 @@
       "status": "active",
       "summary": "For every fixed m >= 4 and epsilon > 0, maximally recoverable (m,n,1,1,1) grid codes exist over prime fields of size at most n^(m-5/2+epsilon) for all large n, so q(4,n,1,1,1) <= n^(3/2+o(1)), improving the published n^(m-1) and the elementary n^(m-2+o(1)). The four-row sphere labeling at the core, the private-coordinate extension and the reduction modulo a prime are machine-checked in Lean 4; the counting and exponent steps are a paper proof.",
       "title": "Field Size n^(m\u22125/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "category": "research-result",
@@ -774,7 +774,7 @@
       "status": "active",
       "summary": "Every static scheme that deterministically stores each subset of [n] of size at most r in m bits and answers membership with one randomized bit probe and two-sided error 0 < epsilon <= 1/4 needs m >= 2^{-40} min{n, r min{r, ln(n/r)}/epsilon^2} for r >= 16 and n >= 64r (machine-checked in Lean 4). This matches the epsilon^{-2} dependence of the 2002 upper bound of Buhrman, Miltersen, Radhakrishnan and Venkatesh up to constants when ln n <= r <= n^{1-b} for fixed b > 0.",
       "title": "Sharp Error Dependence for One-Bit-Probe Set Membership",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "category": "research-result",
@@ -1358,7 +1358,7 @@
       "status": "active",
       "summary": "For stochastic scheduling on m >= 2 identical machines with weighted completion times, the worst-case ratio of WSEPT to the optimal adaptive policy over instances with squared coefficients of variation at most Delta is Theta_m(Delta^((m-1)/(2m))), answering whether a Delta-independent guarantee exists for fixed m. Both bounds, and the model of adaptive, randomized, idling policies, are machine-checked in Lean 4.",
       "title": "The Exact Variance Exponent of WSEPT on a Fixed Number of Machines",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ],
   "schema_version": "1.0"
