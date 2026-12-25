@@ -2,6 +2,13 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2026-12-25
+
+- Published `cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold`, the sharp asymptotic capacity $\rho_L R^2(1+o(1))$ of projected second and third cryo-EM moments for heterogeneous mixtures on $R$ shells, proving the leading term and the linear dimension counts of Conjecture B.1 of Bandeira et al. (analytical proof + exact census).
+- Published `heterogeneous-cyclic-dihedral-mra-sharp-capacity`, the sharp leading-order capacity $p/(6b)$ of heterogeneous cyclic ($b=1$) and dihedral ($b=2$) multireference alignment from second and third moments, with a matching known-weight dimension converse (analytical proof + exact determinant certificates).
+- Published `randomized-k-component-dynamization-k-over-log-k`, a randomized online algorithm for $k$-Component Dynamization with expected competitive ratio $(1+o(1))k/\ln k$ against an oblivious adversary, answering the randomized $o(k)$ question of Mathieu et al. (analytical proof).
+- Published `quantized-fnn-floating-point-bv-reach-nexptime-complete`, a Lean 4 formalization (`workspace: local`, Lean `v4.36.0`, core Lean only) of reductions from exponential square tiling showing that floating-point bit-vector reachability for quantized ReLU networks is NEXPTIME-hard, and NEXPTIME-complete for effective languages (polynomial-time arithmetic, codecs and summation orders), answering the open question of Alsmann, Lange and Sälzer.
+
 ## 2026-12-24
 
 - Revised `wsept-fixed-machines-exact-variance-exponent` to 1.0.2 to state that the cited $O(\sqrt\Delta)$ guarantee formula holds for $\Delta\ge1$.

@@ -1,0 +1,84 @@
+id: heterogeneous-cyclic-dihedral-mra-sharp-capacity
+title: "Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections"
+version: "1.0.0"
+published: 2026-12-25
+status: active
+category: research-result
+fields: [signal-processing, inverse-problems, invariant-theory]
+review_status: internally-reviewed
+summary: "For K generic real signals of length p under random cyclic shifts (b = 1) or shifts and reflections (b = 2), the second and third moments determine the weights and signals up to symmetry when K ≤ p/(6b) − 64√p or p ≥ 60⌈bK/2⌉ + 240, while finite-list recovery fails for K > p/(6b) + 4, so the capacity is p/(6b) + O(√p). The proof is hand-written with six exact determinant certificates; the exact finite threshold of Conjecture 4.9 of Bandeira et al. remains open."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "Let b = 1 (random cyclic shifts) or b = 2 (random shifts and reflections) act on K real signals of length p mixed with fixed positive weights summing to one. If K ≤ p/(6b) − 64√p, then for signals outside a proper real algebraic subset, every K-component mixture with positive weights summing to one and the same population second and third moments agrees with the true one up to relabeling and an independent shift (and, for b = 2, reflection) of each signal; in particular the weights are recovered."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/finite_diagnostics.py"]
+        expected:
+          stdout_lines:
+            - "72 lengths, strong ordered pairs=125358, role checks=1403298"
+            - "p=60..360 spare and deleted-frequency checks"
+
+  - id: T2
+    kind: theorem
+    statement: "The conclusion of T1 holds whenever p ≥ 60⌈bK/2⌉ + 240."
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/finite_diagnostics.py"]
+        expected:
+          stdout_lines:
+            - "control: Nyquist deleted at unadjusted length, h=5 p=540, one disconnected graph"
+            - "connected winding graphs, full=720 with Nyquist dropped=360"
+
+  - id: N1
+    kind: negative
+    statement: "If K > p/(6b) + 4, then for fixed positive weights and real signals outside a proper real algebraic subset, the real signal tuples with the same weights and the same first, second and third population moments form a positive-dimensional set near the true tuple, so even finite-list identification fails."
+    paper_anchor: "#n1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/finite_diagnostics.py"]
+        expected:
+          stdout_lines:
+            - "p=3..90 triples=43272 reversal orbits=22692"
+
+  - id: T3
+    kind: theorem
+    statement: "Under the hypothesis of T1 or of T2, for fixed nonzero complex weights summing to one and complex signals outside a proper Zariski-closed subset, every complex K-component mixture with nonzero weights summing to one and the same second and third moments agrees with the true one up to relabeling and independent shifts (and, for b = 2, reflections) of the signals."
+    paper_anchor: "#t3"
+    evidence:
+      - method: analytical-proof
+
+  - id: T4
+    kind: theorem
+    statement: "If each sample is a uniformly shifted copy x of one of K real signals chosen with positive weights summing to one, and only y_j = x_j + x_{c-j} is observed for a fixed known c, then for generic signals the second and third moments of y determine the weights and the signals up to relabeling and independent shifts and reversals whenever K ≤ p/12 − 64√p or p ≥ 60K + 240. For even p and odd c, modulo the invisible alternating component of each signal, the same holds with 72K + 288 in place of 60K + 240."
+    paper_anchor: "#t4"
+    evidence:
+      - method: analytical-proof
+
+  - id: T5
+    kind: theorem
+    statement: "The critical number of components for generic identification from moments of order at most three is p/(6b) + O(√p): unique recovery holds for every K ≤ p/(6b) − 64√p and finite-list recovery fails for every K > p/(6b) + 4. For b = 1 this is the leading-order behavior p/6 of the threshold in Conjecture 4.9 of Bandeira et al., whose exact finite form remains open."
+    paper_anchor: "#t5"
+    evidence:
+      - method: analytical-proof
+
+  - id: C1
+    kind: construction
+    statement: "For each r0 in {0, ..., 5}, the explicit 36×36 block-convolution matrix M_r0(X, Y) over Z[X, Y] defined by the away vectors (6) and rows (7) has determinant at X = 2, Y = 3 equal to 387522257002640179200, 2105730963483918336, -41350754929213440, -772252222095360, -58092567920640 and 4247011721216 respectively, so every det M_r0 is a nonzero polynomial. By the reduction of Section 4.6 these six matrices cover every system of the block construction, for all lengths and both b."
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_determinants.py"]
+        expected:
+          stdout_lines:
+            - "24 sign/residue systems reduce to the six matrices M_r0"
+            - "r0=0 det(X=2,Y=3)=387522257002640179200 det(X=1,Y=1)=0"
+            - "r0=1 det(X=2,Y=3)=2105730963483918336 det(X=1,Y=1)=0"
+            - "r0=2 det(X=2,Y=3)=-41350754929213440 det(X=1,Y=1)=0"
+            - "r0=3 det(X=2,Y=3)=-772252222095360 det(X=1,Y=1)=0"
+            - "r0=4 det(X=2,Y=3)=-58092567920640 det(X=1,Y=1)=0"
+            - "r0=5 det(X=2,Y=3)=4247011721216 det(X=1,Y=1)=0"
+            - "All six 36x36 determinants match the stated nonzero values exactly."

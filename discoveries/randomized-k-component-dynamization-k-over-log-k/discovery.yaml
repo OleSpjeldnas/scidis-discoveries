@@ -1,0 +1,32 @@
+id: randomized-k-component-dynamization-k-over-log-k
+title: "A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization"
+version: "1.0.0"
+published: 2026-12-25
+status: active
+category: research-result
+fields:
+  - online-algorithms
+  - data-structures
+  - theoretical-computer-science
+review_status: internally-reviewed
+summary: "Against an oblivious adversary, an explicit randomized online algorithm for k-Component Dynamization with arbitrary non-negative weights keeps at most k components and has expected cost at most (1+o(1))k/ln k times the offline optimum, answering the randomized o(k) question of Mathieu, Rajaraman, Young and Yousefi. The proof is written by hand, the bound beats the deterministic ratio k only for k >= 166, and no matching randomized lower bound is known."
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every integer k >= 2, every n >= 1 and every input sequence I = (I_1, ..., I_n) of pairwise-disjoint finite sets of items with arbitrary non-negative weights, fixed in advance by an oblivious adversary, the explicit randomized online algorithm A_k of Section 4.4 holds, for every realization of its coins and at every step, a cover of all inserted items by at most k components, and its expected total build cost is at most c(k) * OPT_k(I), where c(k) = c_k + a_k depends on k only and satisfies c(k) <= 4e ln(2k) + 4k ln(2k)/(ln(k+1))^3 + (k-1)/ln(e + k/(ln(k+1))^3) = (1+o(1)) k/ln k; in particular c(k)/k -> 0."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        # Optional auxiliary regression checks (finite, mostly floating point); not a proof.
+        command: ["python3", "verification/verify_k_comp_sublinear.py"]
+        expected:
+          stdout_lines:
+            - "block1_exact_fraction_dp_vs_bruteforce_checks=60"
+            - "block1_exact_fraction_quadrangle_inequality_checks=486000"
+            - "block2_random_shift_phase_decomp_checks=75"
+            - "block3_ode_dual_feasibility_checks=160"
+            - "block4_end_to_end_Ak_steps_verified=4200"
+            - "block6_recurrence_below_k_for_all_k_from=166_to_5000"
+            - "block6_closed_form_below_k_for_all_k_from=352_to_5000"
+            - "ALL_CHECKS_PASSED=true"

@@ -1,0 +1,82 @@
+id: cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold
+title: "Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM"
+version: "1.0.0"
+published: 2026-12-25
+status: active
+category: research-result
+fields: [mathematical-imaging, inverse-problems, invariant-theory]
+review_status: internally-reviewed
+summary: "With R labelled shells, projected second and third cryo-EM moments generically identify a mixture of K structures when K <= rho_L R^2 - 20 R^(5/3) or R >= 20 ceil(sqrt K) + 3, and cannot when K > rho_L R^2 + 8R, proving the leading term of Conjecture B.1 of Bandeira et al. The proof is analytical, with exact finite cross-checks; the sharp bound applies only for R above 512,000."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "Let a in {0,1} be the lowest harmonic degree, L >= 2 (or a = 0, L = 1) the cutoff, N_L = (L+1)^2 - a, m_L = 1 + 3L(L+1)/2 - 6a and rho_L = m_L/(6 N_L). For any fixed positive weights, if R >= 20 ceil(sqrt K) + 3 or K <= rho_L R^2 - 20 R^(5/3), then outside a proper real-algebraic subset of tuples of K signals on R labelled shells, the population second and third projected moments determine the signals and weights up to permutation and independent O(3) transformations, against all real positive-weight K-component competitors. In particular R >= 43 sqrt K suffices."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+  - id: N1
+    kind: negative
+    statement: "For R >= 3 and K > rho_L R^2 + 8R, generic finite-list recovery fails: for every fixed weight vector, at every tuple in a nonempty open dense set, the tuples with the same weights and the same first, second and third projected moments form infinitely many equivalence classes."
+    paper_anchor: "#n1"
+    evidence:
+      - method: analytical-proof
+  - id: T2
+    kind: theorem
+    statement: "Identification holds for K <= rho_L R^2 - 20 R^(5/3) and generic finite-list recovery fails for K > rho_L R^2 + 8R; since 1/12 <= rho_L < 1/4, the relative width of this window is at most 240 R^(-1/3) + 96/R, uniformly in L, and rho_L increases to 1/4."
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+  - id: T3
+    kind: theorem
+    statement: "For every R >= 1 the projected third moment spans exactly D_3(R) linear dimensions and the second moment exactly (L-a+1)(R+1)R/2; for a = 1 the mode-class coordinates satisfy exactly R^3 + R^2 independent linear relations, 2k per three-element shell multiset with k distinct shells, proving the dim U_2 and dim U_3 = |X(S,F)| - E(S) formulas of Conjecture B.1 of Bandeira et al. and the relation pattern of their Appendix B.6.2."
+    paper_anchor: "#t3"
+    evidence:
+      - method: analytical-proof
+  - id: T4
+    kind: theorem
+    statement: "Under either bound of T1, for every fixed vector of nonzero complex weights summing to one and generic complex signals, every complex K-component competitor with weights summing to one and the same complexified second and third moments agrees up to permutation and independent O(3,C) actions with equal weights; the exceptional set is also proper jointly in signals and weights, giving generic unique de-mixing in the sense of Definition 3.37 of Bandeira et al."
+    paper_anchor: "#t4"
+    evidence:
+      - method: analytical-proof
+  - id: T5
+    kind: theorem
+    statement: "For unprojected Haar-averaged moments through order three, under either bound of T1 and for any fixed positive weights (equal weights included), generic tuples are determined up to permutation and independent rotations in SO(3), with equal weights."
+    paper_anchor: "#t5"
+    evidence:
+      - method: analytical-proof
+  - id: N2
+    kind: negative
+    statement: "For a = 1, L = 2 and four shells, at every K-tuple whose dipole matrices have rank three, the differential of the pooled projected third moment alone has a non-rotational kernel direction in every component, so its rank is at most 28K instead of the rotation bound 29K."
+    paper_anchor: "#n2"
+    evidence:
+      - method: analytical-proof
+  - id: C1
+    kind: construction
+    statement: "Exact integer and rational checks for a in {0,1} and cutoffs 2 to 12: the least-degree triples of zero-sum mode triples are exactly the blocks of the leading map, the mode-class and labelled-block counts are 1 + 3L(L+1)/2 and m_L, the subset inequality holds for all 24,564 degree subsets, and |X(R,L)| - D_3(R) = a(R^3 + R^2) for R = 1 to 4; plus the codimension inequality for S <= 84 and d <= 3S + 1, the split-ratio inequalities for 3 <= j <= 2000, and 20 ceil(sqrt K) + 3 <= 43 sqrt K for K in {d^2 - 1, d^2, d^2 + 1}, d <= 1000."
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_census.py", "combinatorics"]
+        expected:
+          stdout_lines:
+            - "degree triples and mode classes: cutoffs 2..12, both models"
+            - "subset inequality checks=24564"
+            - "shell orbit counts=88 (R=1..4)"
+            - "incidence dimension checks=10794"
+            - "split ratio checks=1998 (j=3..2000)"
+            - "rounding checks=2999 (d=1..1000)"
+            - "C1 PASS"
+  - id: C2
+    kind: construction
+    statement: "For a = 1 and L = 2, at fixed pseudo-random integer points, the Jacobian of the pooled projected third moment has rank modulo 1000003 equal to K(8S - 3), namely 37, 74 and 135, for (S,K) = (5,1), (5,2), (6,3), and equal to 56 for (S,K) = (4,2); with the rotation bound and N2 these are the exact generic ranks."
+    paper_anchor: "#c2"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_census.py", "jacobian"]
+        expected:
+          stdout_lines:
+            - "L=2 a=1 S=4 K=2 cubic only rank=56 orbit bound=58 defect=2"
+            - "L=2 a=1 S=5 K=1 rows=110 rank mod 1000003=37 expected=37"
+            - "L=2 a=1 S=5 K=2 rows=110 rank mod 1000003=74 expected=74"
+            - "L=2 a=1 S=6 K=3 rows=182 rank mod 1000003=135 expected=135"
+            - "C2 PASS"

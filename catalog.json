@@ -1,5 +1,5 @@
 {
-  "count": 29,
+  "count": 33,
   "discoveries": [
     {
       "category": "research-result",
@@ -369,6 +369,110 @@
     },
     {
       "category": "research-result",
+      "claim_count": 9,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "Let a in {0,1} be the lowest harmonic degree, L >= 2 (or a = 0, L = 1) the cutoff, N_L = (L+1)^2 - a, m_L = 1 + 3L(L+1)/2 - 6a and rho_L = m_L/(6 N_L). For any fixed positive weights, if R >= 20 ceil(sqrt K) + 3 or K <= rho_L R^2 - 20 R^(5/3), then outside a proper real-algebraic subset of tuples of K signals on R labelled shells, the population second and third projected moments determine the signals and weights up to permutation and independent O(3) transformations, against all real positive-weight K-component competitors. In particular R >= 43 sqrt K suffices."
+        },
+        {
+          "id": "N1",
+          "kind": "negative",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#n1",
+          "statement": "For R >= 3 and K > rho_L R^2 + 8R, generic finite-list recovery fails: for every fixed weight vector, at every tuple in a nonempty open dense set, the tuples with the same weights and the same first, second and third projected moments form infinitely many equivalence classes."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Identification holds for K <= rho_L R^2 - 20 R^(5/3) and generic finite-list recovery fails for K > rho_L R^2 + 8R; since 1/12 <= rho_L < 1/4, the relative width of this window is at most 240 R^(-1/3) + 96/R, uniformly in L, and rho_L increases to 1/4."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "For every R >= 1 the projected third moment spans exactly D_3(R) linear dimensions and the second moment exactly (L-a+1)(R+1)R/2; for a = 1 the mode-class coordinates satisfy exactly R^3 + R^2 independent linear relations, 2k per three-element shell multiset with k distinct shells, proving the dim U_2 and dim U_3 = |X(S,F)| - E(S) formulas of Conjecture B.1 of Bandeira et al. and the relation pattern of their Appendix B.6.2."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "Under either bound of T1, for every fixed vector of nonzero complex weights summing to one and generic complex signals, every complex K-component competitor with weights summing to one and the same complexified second and third moments agrees up to permutation and independent O(3,C) actions with equal weights; the exceptional set is also proper jointly in signals and weights, giving generic unique de-mixing in the sense of Definition 3.37 of Bandeira et al."
+        },
+        {
+          "id": "T5",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t5",
+          "statement": "For unprojected Haar-averaged moments through order three, under either bound of T1 and for any fixed positive weights (equal weights included), generic tuples are determined up to permutation and independent rotations in SO(3), with equal weights."
+        },
+        {
+          "id": "N2",
+          "kind": "negative",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#n2",
+          "statement": "For a = 1, L = 2 and four shells, at every K-tuple whose dipole matrices have rank three, the differential of the pooled projected third moment alone has a non-rotational kernel direction in every component, so its rank is at most 28K instead of the rotation bound 29K."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "Exact integer and rational checks for a in {0,1} and cutoffs 2 to 12: the least-degree triples of zero-sum mode triples are exactly the blocks of the leading map, the mode-class and labelled-block counts are 1 + 3L(L+1)/2 and m_L, the subset inequality holds for all 24,564 degree subsets, and |X(R,L)| - D_3(R) = a(R^3 + R^2) for R = 1 to 4; plus the codimension inequality for S <= 84 and d <= 3S + 1, the split-ratio inequalities for 3 <= j <= 2000, and 20 ceil(sqrt K) + 3 <= 43 sqrt K for K in {d^2 - 1, d^2, d^2 + 1}, d <= 1000."
+        },
+        {
+          "id": "C2",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c2",
+          "statement": "For a = 1 and L = 2, at fixed pseudo-random integer points, the Jacobian of the pooled projected third moment has rank modulo 1000003 equal to K(8S - 3), namely 37, 74 and 135, for (S,K) = (5,1), (5,2), (6,3), and equal to 56 for (S,K) = (4,2); with the rotation bound and N2 these are the exact generic ranks."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "mathematical-imaging",
+        "inverse-problems",
+        "invariant-theory"
+      ],
+      "id": "cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold",
+      "path": "discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold",
+      "published": "2026-12-25",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "With R labelled shells, projected second and third cryo-EM moments generically identify a mixture of K structures when K <= rho_L R^2 - 20 R^(5/3) or R >= 20 ceil(sqrt K) + 3, and cannot when K > rho_L R^2 + 8R, proving the leading term of Conjecture B.1 of Bandeira et al. The proof is analytical, with exact finite cross-checks; the sharp bound applies only for R above 512,000.",
+      "title": "Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 1,
       "claims": [
         {
@@ -465,6 +569,92 @@
       "status": "active",
       "summary": "Five agents can divide a finite set of indivisible goods so that each receives her one-out-of-six maximin share. Each agent may value the same items differently, and an item can go to only one agent.",
       "title": "A one-out-of-six maximin share for five agents",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 7,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "Let b = 1 (random cyclic shifts) or b = 2 (random shifts and reflections) act on K real signals of length p mixed with fixed positive weights summing to one. If K \u2264 p/(6b) \u2212 64\u221ap, then for signals outside a proper real algebraic subset, every K-component mixture with positive weights summing to one and the same population second and third moments agrees with the true one up to relabeling and an independent shift (and, for b = 2, reflection) of each signal; in particular the weights are recovered."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "The conclusion of T1 holds whenever p \u2265 60\u2308bK/2\u2309 + 240."
+        },
+        {
+          "id": "N1",
+          "kind": "negative",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#n1",
+          "statement": "If K > p/(6b) + 4, then for fixed positive weights and real signals outside a proper real algebraic subset, the real signal tuples with the same weights and the same first, second and third population moments form a positive-dimensional set near the true tuple, so even finite-list identification fails."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "Under the hypothesis of T1 or of T2, for fixed nonzero complex weights summing to one and complex signals outside a proper Zariski-closed subset, every complex K-component mixture with nonzero weights summing to one and the same second and third moments agrees with the true one up to relabeling and independent shifts (and, for b = 2, reflections) of the signals."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "If each sample is a uniformly shifted copy x of one of K real signals chosen with positive weights summing to one, and only y_j = x_j + x_{c-j} is observed for a fixed known c, then for generic signals the second and third moments of y determine the weights and the signals up to relabeling and independent shifts and reversals whenever K \u2264 p/12 \u2212 64\u221ap or p \u2265 60K + 240. For even p and odd c, modulo the invisible alternating component of each signal, the same holds with 72K + 288 in place of 60K + 240."
+        },
+        {
+          "id": "T5",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t5",
+          "statement": "The critical number of components for generic identification from moments of order at most three is p/(6b) + O(\u221ap): unique recovery holds for every K \u2264 p/(6b) \u2212 64\u221ap and finite-list recovery fails for every K > p/(6b) + 4. For b = 1 this is the leading-order behavior p/6 of the threshold in Conjecture 4.9 of Bandeira et al., whose exact finite form remains open."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "For each r0 in {0, ..., 5}, the explicit 36\u00d736 block-convolution matrix M_r0(X, Y) over Z[X, Y] defined by the away vectors (6) and rows (7) has determinant at X = 2, Y = 3 equal to 387522257002640179200, 2105730963483918336, -41350754929213440, -772252222095360, -58092567920640 and 4247011721216 respectively, so every det M_r0 is a nonzero polynomial. By the reduction of Section 4.6 these six matrices cover every system of the block construction, for all lengths and both b."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "signal-processing",
+        "inverse-problems",
+        "invariant-theory"
+      ],
+      "id": "heterogeneous-cyclic-dihedral-mra-sharp-capacity",
+      "path": "discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity",
+      "published": "2026-12-25",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For K generic real signals of length p under random cyclic shifts (b = 1) or shifts and reflections (b = 2), the second and third moments determine the weights and signals up to symmetry when K \u2264 p/(6b) \u2212 64\u221ap or p \u2265 60\u2308bK/2\u2309 + 240, while finite-list recovery fails for K > p/(6b) + 4, so the capacity is p/(6b) + O(\u221ap). The proof is hand-written with six exact determinant certificates; the exact finite threshold of Conjecture 4.9 of Bandeira et al. remains open.",
+      "title": "Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections",
       "version": "1.0.0"
     },
     {
@@ -896,6 +1086,141 @@
       "status": "active",
       "summary": "If two polynomial constraints g\u2081, g\u2082 meet transversally at a point z where all other constraints are positive, then any Putinar certificate of g\u2081g\u2082 + \u03b5 needs degree at least c\u00b7\u03b5^{-1/4} for all small \u03b5 > 0. This is the lower half of Conjecture 2 of Baldi and Ko\u010dvara. The statement is formalized in Lean without an Archimedean hypothesis. Combined with a published upper bound, it gives a \u0398(\u03b5^{-1/4}) rate for Archimedean quadratic modules.",
       "title": "Putinar Degree Lower Bound \u03a9(\u03b5^{-1/4}) for g\u2081g\u2082 + \u03b5 at Transversal Corners",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 8,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "LSB-first literals, biased exponent codecs. For every tiling instance I with I.wf (prefix length at most 2^n, prefix entries below T), every c in {1, 2}, every SignedArith R for the format (p, E) = (4^n + 2^n, 2n + 3) of reduceZBiased c I (operations add, mul and quantization of integers that return the exact result whenever it is a representable signed float or zero, and are arbitrary otherwise), and every family ord of per-neuron summation orders with each ord v a permutation of the d inputs: (reduceZBiased c I).SatSignedLSB (biasedEnc E c) R ord holds iff I.Solvable. SatSignedLSB asks for well-formed inputs (zero or (-1)^s 2^e (1 + k/2^p) with -(2^(E-1) - 2) <= e <= 2^(E-1) - 1 and k < 2^p) whose words satisfy phi1 and whose ReLU-neuron outputs, evaluated in R with bias added last, have words satisfying phi2. Words have length 1 + E + p (sign, E exponent bits of code e = e + 2^(E-1) - c least significant first, mantissa bits of weight 2^-1 .. 2^-p; zero is the all-zero word), and literal bit i sits at word position i."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "LSB-first literals, unsigned-extended exponent codecs. For every tiling instance I with I.wf, every UnsignedExtEnc enc of width E = 2n + 3 (an injective exponent code into [0, 2^E) with code n = n for 0 <= n < 2^(E-1) and code e >= 2^(E-1) for negative e, which includes two's complement, sign-magnitude and one's complement), every SignedArith R for the format (p, E) = (4^n + 2^n, 2n + 3) of reduceZ I, and every family ord of per-neuron summation orders that are permutations of the d inputs: (reduceZ I).SatSignedLSB enc R ord holds iff I.Solvable, with the semantics of T1 and words written with enc."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "MSB-first literals, biased exponent codecs. For every tiling instance I with I.wf, every c in {1, 2}, every SignedArith R for the format (p, E) = (8 * 4^n - 2, 2n + 4) of reduceMSBBiased c I, and every family ord of per-neuron summation orders that are permutations of the d inputs: (reduceMSBBiased c I).SatSignedMSB (biasedEnc E c) R ord holds iff I.Solvable. SatSignedMSB is the semantics of T1 except that literal c places bit l - 1 - i of c at word position i (l = 1 + E + p); the network has integer weights and biases, and its specifications use only the literals 0, 1 and 3."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "MSB-first literals, unsigned-extended exponent codecs. For every tiling instance I with I.wf, every UnsignedExtEnc enc of width E = 2n + 3, every SignedArithH R for the format (p, E) = (4 * 4^n - 2, 2n + 3) of reduceMSBUext I (a SignedArith whose quantization of the bias 1/2 returns 1/2 when E >= 3), and every family ord of per-neuron summation orders that are permutations of the d inputs: (reduceMSBUext I).SatSignedMSB enc R ord holds iff I.Solvable, with MSB-first literals as in T3. The network has one constant neuron with bias 1/2; all other weights and biases are integers."
+        },
+        {
+          "id": "T5",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t5",
+          "statement": "Size bounds. Let S = T + |init| + n + 1. The size of an instance is size(phi1) + size(phi2) + (number of neurons), where formula size counts 1 for every operator node (equality, negation, conjunction, bitwise NOT, AND, OR) and floor(log2 x) + 2 for every leaf, that is, every literal or variable index x (with log2 0 = 0); weights and biases are not counted. (a) For every c and every I with I.wf, reduceZBiased c I has size at most 12000 S^3 and every literal of phi1 and phi2 is below 2^(E+1); the same holds for reduceZ I. (b) For every c and I, every literal of reduceMSBBiased c I is at most 3, every neuron weight has absolute value at most 3, every bias has absolute value at most 17 * 2^c, p = 2^(E-1) - 2 and log2 p <= 2n + 3; if I.wf, its size is at most 200000 S^3 and d <= 12 S. (c) For every I, reduceMSBUext I has largest literal at most 3 in phi1 and phi2 and log2 p <= 2n + 2; if I.wf, its size is at most 100000 S^3 and d <= 12 S."
+        },
+        {
+          "id": "T6",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t6",
+          "statement": "NEXPTIME-hardness. Fix a literal bit order (LSB-first or MSB-first), an exponent codec family (the biased codec with c = 1 or with c = 2 for every width, or any unsigned-extended family), an arithmetic family that returns exact results whenever they are representable (and quantizes 1/2 exactly), and a summation-order convention. Reach(F, BV) over floating-point formats with binary-encoded widths is then NEXPTIME-hard under polynomial-time many-one reductions. The polynomial running time of the reduction and the NEXPTIME-hardness of exponential square tiling with a first-row prefix are argued in the paper, not formalized."
+        },
+        {
+          "id": "T7",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t7",
+          "statement": "NEXPTIME-completeness for effective languages. Fix a language as in T6 that is effective: the rounding fixes representable values, the arithmetic operations, parameter quantization, and the exponent codec with its inverse are computable in time polynomial in the word length 1 + E + p and the parameter sizes, and the summation order of every neuron is computable in polynomial time from the instance (for example a fixed canonical order such as input order). Then Reach(F, BV) for this language is NEXPTIME-complete, and it is not in PSPACE unless PSPACE = NEXPTIME. Membership is Proposition 14 of Alsmann, Lange and Saelzer (arXiv:2605.29537), applied to the fixed language; it is cited, not re-proved. Completeness holds only for effective arithmetic and codecs, and it also needs effective summation orders."
+        },
+        {
+          "id": "N1",
+          "kind": "negative",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#n1",
+          "statement": "Completeness does not extend to all unsigned-extended codec families. There is a family of unsigned-extended exponent codecs (code_E) for E >= 3, legal in the sense of T2, such that Reach(F, BV) with LSB-first literals over this family is undecidable for every arithmetic family that returns exact results whenever they are representable and quantizes 1/2 exactly (as every rounding that fixes representable values does), including effective ones. One constant neuron with bias 1/2 and one bit-vector equality on its exponent field decide membership of E in a fixed nonrecursive set."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "computational-complexity",
+        "neural-network-verification",
+        "formal-verification"
+      ],
+      "id": "quantized-fnn-floating-point-bv-reach-nexptime-complete",
+      "path": "discoveries/quantized-fnn-floating-point-bv-reach-nexptime-complete",
+      "published": "2026-12-25",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Reachability with bit-vector specifications for ReLU networks evaluated in floating point with binary-encoded mantissa and exponent widths, Reach(F, BV) in the model of Alsmann, Lange and Saelzer, is NEXPTIME-hard for every rounding behaviour that is exact on representable results, every summation order, both literal bit orders, biased exponent codecs and every exponent codec that writes nonnegative exponents in plain binary. Correctness of the four reductions from exponential square tiling and their size bounds are machine-checked in Lean 4. With the cited NEXPTIME membership result this gives NEXPTIME-completeness only for languages whose arithmetic, quantization and exponent codec are effective and whose per-neuron summation orders are computable in polynomial time from the instance.",
+      "title": "Bit-Vector Reachability for Floating-Point Neural Networks Is NEXPTIME-Complete for Effective Arithmetic",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every integer k >= 2, every n >= 1 and every input sequence I = (I_1, ..., I_n) of pairwise-disjoint finite sets of items with arbitrary non-negative weights, fixed in advance by an oblivious adversary, the explicit randomized online algorithm A_k of Section 4.4 holds, for every realization of its coins and at every step, a cover of all inserted items by at most k components, and its expected total build cost is at most c(k) * OPT_k(I), where c(k) = c_k + a_k depends on k only and satisfies c(k) <= 4e ln(2k) + 4k ln(2k)/(ln(k+1))^3 + (k-1)/ln(e + k/(ln(k+1))^3) = (1+o(1)) k/ln k; in particular c(k)/k -> 0."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "online-algorithms",
+        "data-structures",
+        "theoretical-computer-science"
+      ],
+      "id": "randomized-k-component-dynamization-k-over-log-k",
+      "path": "discoveries/randomized-k-component-dynamization-k-over-log-k",
+      "published": "2026-12-25",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Against an oblivious adversary, an explicit randomized online algorithm for k-Component Dynamization with arbitrary non-negative weights keeps at most k components and has expected cost at most (1+o(1))k/ln k times the offline optimum, answering the randomized o(k) question of Mathieu, Rajaraman, Young and Yousefi. The proof is written by hand, the bound beats the deterministic ratio k only for k >= 166, and no matching randomized lower bound is known.",
+      "title": "A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization",
       "version": "1.0.0"
     },
     {

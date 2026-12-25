@@ -1,0 +1,7 @@
+name = "qfnn-reach"
+version = "0.1.0"
+defaultTargets = ["QFnnReach"]
+
+[[lean_lib]]
+name = "QFnnReach"
+roots = ["QFnnReach", "QFnnReachDefs", "QFnnReachBits", "QFnnReachBridge", "QFnnReachPure", "QFnnReachOut", "QFnnReachPaper", "QFnnReachSize", "QFnnReachZero", "QFnnReachMSB", "QFnnReachSigned", "QFnnReachSignedBiased", "QFnnReachSignedUext", "QFnnReachSignedUextUncond"]
