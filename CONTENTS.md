@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 33
-- **Total claims:** 104
-- **By category:** `research-result`: 33
-- **By status:** `active`: 33
+- **Discoveries:** 35
+- **Total claims:** 108
+- **By category:** `research-result`: 35
+- **By status:** `active`: 35
 
 ## By Field
 
@@ -38,6 +38,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `data-structures` | [Sharp Error Dependence for One-Bit-Probe Set Membership](discoveries/one-bit-probe-membership-sharp-error-lower-bound/README.md) | `research-result` | 2026-12-24 | `active` | 2 |
 | `data-structures` | [A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization](discoveries/randomized-k-component-dynamization-k-over-log-k/README.md) | `research-result` | 2026-12-25 | `active` | 1 |
 | `databases` | [Vertex-cover reductions for nonbipartite chain-query resilience](discoveries/rpq-resilience-nonbipartite-chain-language-np-hard/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
+| `differential-geometry` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `distributed-computing` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
 | `fair-division` | [A one-out-of-six maximin share for five agents](discoveries/five-agent-one-out-of-six-ordinal-mms-existence/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `formal-verification` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
@@ -75,6 +76,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `motion-planning` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `network-entanglement` | [Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques](discoveries/noisy-network-gme-clique-chain-polylog-degree-agme/README.md) | `research-result` | 2026-12-20 | `active` | 4 |
 | `neural-network-verification` | [Bit-Vector Reachability for Floating-Point Neural Networks Is NEXPTIME-Complete for Effective Arithmetic](discoveries/quantized-fnn-floating-point-bv-reach-nexptime-complete/README.md) | `research-result` | 2026-12-25 | `active` | 8 |
+| `numerical-analysis` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `online-algorithms` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `online-algorithms` | [A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization](discoveries/randomized-k-component-dynamization-k-over-log-k/README.md) | `research-result` | 2026-12-25 | `active` | 1 |
 | `online-algorithms` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
@@ -94,8 +96,11 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `scheduling` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `scheduling` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `scheduling` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
+| `shape-optimization` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `signal-processing` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `research-result` | 2026-12-25 | `active` | 7 |
+| `spectral-geometry` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `spectral-graph-theory` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `spectral-theory` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `statistical-verification` | [Square-root sample verification for unions of planar rectangles](discoveries/pac-verification-2d-rectangles-sqrtk-verifier/README.md) | `research-result` | 2026-12-22 | `active` | 1 |
 | `streaming-codes` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `research-result` | 2026-12-19 | `active` | 2 |
 | `sum-of-squares` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
@@ -130,6 +135,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `T1` | 2026-12-17 |
 | `analytical-proof` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `T2` | 2026-12-17 |
 | `analytical-proof` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `T1` | 2026-12-17 |
+| `analytical-proof` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `T1` | 2026-12-26 |
 | `analytical-proof` | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `T1` | 2026-12-19 |
 | `analytical-proof` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `A1`, `N1` | 2026-12-17 |
 | `analytical-proof` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `T1` | 2026-12-20 |
@@ -137,6 +143,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `T1` | 2026-12-19 |
 | `analytical-proof` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `T1`, `T2`, `N1`, `T3`, `T4`, `T5` | 2026-12-25 |
 | `analytical-proof` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `T2` | 2026-12-17 |
+| `analytical-proof` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `T1`, `C1` | 2026-12-26 |
 | `analytical-proof` | [Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity](discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2/README.md) | `T1` | 2026-12-24 |
 | `analytical-proof` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `T3` | 2026-12-17 |
 | `analytical-proof` | [Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques](discoveries/noisy-network-gme-clique-chain-polylog-degree-agme/README.md) | `T3` | 2026-12-20 |
@@ -153,6 +160,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `T1`, `T2` | 2026-12-20 |
 | `exact-computation` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `C1` | 2026-12-17 |
 | `exact-computation` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `C1` | 2026-12-17 |
+| `exact-computation` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `C1` | 2026-12-26 |
 | `exact-computation` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `C1`, `C2` | 2026-12-25 |
 | `exact-computation` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `C1` | 2026-12-19 |
@@ -168,6 +176,8 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-26 | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `spectral-theory`, `numerical-analysis`, `shape-optimization` | `analytical-proof` | `1.0.0` |
+| 2026-12-26 | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `differential-geometry`, `spectral-geometry` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-25 | [A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization](discoveries/randomized-k-component-dynamization-k-over-log-k/README.md) | `online-algorithms`, `data-structures`, `theoretical-computer-science` | `analytical-proof` | `1.0.0` |
 | 2026-12-25 | [Bit-Vector Reachability for Floating-Point Neural Networks Is NEXPTIME-Complete for Effective Arithmetic](discoveries/quantized-fnn-floating-point-bv-reach-nexptime-complete/README.md) | `computational-complexity`, `neural-network-verification`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
 | 2026-12-25 | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `signal-processing`, `inverse-problems`, `invariant-theory` | `analytical-proof`, `exact-computation` | `1.0.0` |

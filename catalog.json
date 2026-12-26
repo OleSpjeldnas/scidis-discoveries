@@ -1,5 +1,5 @@
 {
-  "count": 33,
+  "count": 35,
   "discoveries": [
     {
       "category": "research-result",
@@ -129,6 +129,50 @@
       "status": "active",
       "summary": "For every fixed rational \u03b1 in (1/2, 1), deciding whether a binary linear code has minimum distance at least \u2113 while its coset s + C reaches every read-out value u with a vector of weight at most \u03b1\u2113 is \u03a0\u2082\u1d56-complete, by a deterministic many-one reduction from McLoughlin's covering-radius problem using a degree-t one-hot tensor gadget with an exact coset floor. The proof is a hand proof, not machine-checked; a finite census on idealized rows is sanity evidence only.",
       "title": "The binary locally dense code recognition problem (\u03b1-LDCP) is \u03a0\u2082\u1d56-complete for every rational \u03b1 in (1/2, 1)",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "Among closed connected orientable hyperbolic genus-two orbifolds of curvature \u22121, the Bolza surface uniquely maximizes the first positive Laplace eigenvalue up to isometry. Its value lies in [3.83888725, 3.83888727]."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation",
+            "exact-computation",
+            "exact-computation",
+            "exact-computation",
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "The rational and interval certificates pass, including a period cover with 1134778 evaluations and no undecided boxes under the stated arithmetic assumptions."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "differential-geometry",
+        "spectral-geometry"
+      ],
+      "id": "bolza-surface-maximizes-lambda1-genus-two-orbifolds",
+      "path": "discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "A computer-assisted proof uses Pioline's expansion of the Kawazumi\u2013Zhang invariant to localize every possible maximizer, then proves strict local maximality.",
+      "title": "The Bolza surface uniquely maximizes the spectral gap in genus two",
       "version": "1.0.0"
     },
     {
@@ -726,6 +770,46 @@
       "status": "active",
       "summary": "For fixed window length and deletion count above half the window length, a single code family attains first-order optimal redundancy through two deletions below the window length.",
       "title": "First-order deletion codes for the large-deletion read channel",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every a > 0 and real constant field B, the magnetic Dirichlet ground energy on the a by 1/a rectangle is at least that on the unit square."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "At any fixed positive perimeter and constant field, the square minimizes the magnetic Dirichlet ground energy among rectangles."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "spectral-theory",
+        "numerical-analysis",
+        "shape-optimization"
+      ],
+      "id": "magnetic-dirichlet-square-optimal-rectangle",
+      "path": "discoveries/magnetic-dirichlet-square-optimal-rectangle",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every constant magnetic field the square minimizes the lowest Dirichlet eigenvalue among rectangles of given area. The computer-assisted proof combines analytic comparisons with two overlapping numerical covers.",
+      "title": "The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area",
       "version": "1.0.0"
     },
     {

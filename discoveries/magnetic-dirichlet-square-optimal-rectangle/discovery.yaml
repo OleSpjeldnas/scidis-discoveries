@@ -1,0 +1,23 @@
+id: magnetic-dirichlet-square-optimal-rectangle
+title: "The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [spectral-theory, numerical-analysis, shape-optimization]
+review_status: internally-reviewed
+summary: "For every constant magnetic field the square minimizes the lowest Dirichlet eigenvalue among rectangles of given area. The computer-assisted proof combines analytic comparisons with two overlapping numerical covers."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every a > 0 and real constant field B, the magnetic Dirichlet ground energy on the a by 1/a rectangle is at least that on the unit square."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/check.py"]
+  - id: C1
+    kind: theorem
+    statement: "At any fixed positive perimeter and constant field, the square minimizes the magnetic Dirichlet ground energy among rectangles."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof

@@ -1,0 +1,41 @@
+id: bolza-surface-maximizes-lambda1-genus-two-orbifolds
+title: "The Bolza surface uniquely maximizes the spectral gap in genus two"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [differential-geometry, spectral-geometry]
+review_status: internally-reviewed
+summary: "A computer-assisted proof uses Pioline's expansion of the Kawazumi–Zhang invariant to localize every possible maximizer, then proves strict local maximality."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "Among closed connected orientable hyperbolic genus-two orbifolds of curvature −1, the Bolza surface uniquely maximizes the first positive Laplace eigenvalue up to isometry. Its value lies in [3.83888725, 3.83888727]."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+  - id: C1
+    kind: construction
+    statement: "The rational and interval certificates pass, including a period cover with 1134778 evaluations and no undecided boxes under the stated arithmetic assumptions."
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "-I", "verification/replay.py", "scripts"]
+        expected:
+          stdout_lines: ["scripts PROVED"]
+      - method: exact-computation
+        command: ["python3", "-I", "verification/replay.py", "0"]
+        expected:
+          stdout_lines: ["0 PROVED"]
+      - method: exact-computation
+        command: ["python3", "-I", "verification/replay.py", "1"]
+        expected:
+          stdout_lines: ["1 PROVED"]
+      - method: exact-computation
+        command: ["python3", "-I", "verification/replay.py", "2"]
+        expected:
+          stdout_lines: ["2 PROVED"]
+      - method: exact-computation
+        command: ["python3", "-I", "verification/replay.py", "3"]
+        expected:
+          stdout_lines: ["3 PROVED"]

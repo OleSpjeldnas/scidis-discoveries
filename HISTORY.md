@@ -2,6 +2,11 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2026-12-26
+
+- Published `magnetic-dirichlet-square-optimal-rectangle`, a computer-assisted proof of square optimality among equal-area rectangles for every constant magnetic field.
+- Published `bolza-surface-maximizes-lambda1-genus-two-orbifolds`, a computer-assisted proof of the unique genus-two spectral gap maximum.
+
 ## 2026-12-25
 
 - Published `cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold`, the sharp asymptotic capacity $\rho_L R^2(1+o(1))$ of projected second and third cryo-EM moments for heterogeneous mixtures on $R$ shells, proving the leading term and the linear dimension counts of Conjecture B.1 of Bandeira et al. (analytical proof + exact census).
