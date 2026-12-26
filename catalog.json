@@ -1,5 +1,5 @@
 {
-  "count": 43,
+  "count": 47,
   "discoveries": [
     {
       "category": "research-result",
@@ -264,6 +264,55 @@
       "status": "active",
       "summary": "An explicit graph family separates coding from fixed-index routing by an unbounded factor in synchronous broadcast.",
       "title": "An unbounded completion-time coding gap for undirected broadcast",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 3,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For a word of length n \u2265 2 over any linearly ordered alphabet with r \u2265 2 linear runs in its sentinel-free cyclic BWT, a single letter insertion, deletion or substitution leaves at most 12000 r log(n)/log(r) runs."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Along any sequence of such edits with initial run count r tending to infinity, the resulting run count divided by r log(n) tends to zero, even for varying alphabets."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "Under T1, r \u2265 n^c for fixed c > 0 bounds the ratio by 12000/c. An additive increase of \u03c9(r) requires r = n^{o(1)}."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "theoretical-computer-science",
+        "combinatorics-on-words"
+      ],
+      "id": "bwt-runs-single-edit-polynomial-r-constant-sensitivity",
+      "path": "discoveries/bwt-runs-single-edit-polynomial-r-constant-sensitivity",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For n letters and r \u2265 2 cyclic BWT runs, one edit leaves at most 12000 r log(n)/log(r) runs. Lean verifies this bound and rules out logarithmic multiplicative growth when r tends to infinity.",
+      "title": "How much can one edit increase the number of cyclic BWT runs?",
       "version": "1.0.0"
     },
     {
@@ -729,6 +778,56 @@
       "status": "active",
       "summary": "For K generic real signals of length p under random cyclic shifts (b = 1) or shifts and reflections (b = 2), the second and third moments determine the weights and signals up to symmetry when K \u2264 p/(6b) \u2212 64\u221ap or p \u2265 60\u2308bK/2\u2309 + 240, while finite-list recovery fails for K > p/(6b) + 4, so the capacity is p/(6b) + O(\u221ap). The proof is hand-written with six exact determinant certificates; the exact finite threshold of Conjecture 4.9 of Bandeira et al. remains open.",
       "title": "Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 3,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every n >= 1 and independent Bernoulli rate matrix with maximum row or column sum 0 < rho < 1, the infimum Q* of stationary mean total backlog satisfies Q* <= C n (1 + ln(2n))^3 / (1-rho) for an absolute C."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Under T1's hypotheses, for each delta > 0 there exists c(delta) such that Q* <= c(delta) n^(1+delta) / (1-rho) uniformly in n and the rates."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "In the same model the infimum of uniform size exponents with inverse load slack dependence is one, using the published uniform-traffic lower bound."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "applied-probability",
+        "queueing-theory",
+        "formal-verification"
+      ],
+      "id": "input-queued-switch-near-linear-queue-scaling-all-rates",
+      "path": "discoveries/input-queued-switch-near-linear-queue-scaling-all-rates",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For independent Bernoulli traffic, a cut decomposition gives a stationary backlog bound uniform over admissible matrices. Lean verifies the upper bound including the transfer to stationary policies.",
+      "title": "Near-linear queue scaling for input-queued switches at arbitrary admissible rates",
       "version": "1.0.0"
     },
     {
@@ -1936,6 +2035,36 @@
     },
     {
       "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For fixed 0 < \u03b8 < 1 and \u03b4 > 0 and all sufficiently large n, a randomized polynomial-time non-adaptive simple binary design independent of the uniform size-k support, k = floor(n^\u03b8), uses at most (1+\u03b4)2(1\u2212\u03b8)k/\u03b8 noiseless count pools and permits polynomial-time exact recovery with probability at least 1\u2212O(1/n)."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "coding-theory",
+        "group-testing"
+      ],
+      "id": "sublinear-qgt-polynomial-time-information-threshold",
+      "path": "discoveries/sublinear-qgt-polynomial-time-information-threshold",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Spatially coupled thresholding and local correction achieve the information threshold up to arbitrary fixed relative slack. A written proof bounds the errors simultaneously across compartments.",
+      "title": "Polynomial-Time Recovery at the Information Threshold for Sublinear Quantitative Group Testing",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 3,
       "claims": [
         {
@@ -1982,6 +2111,47 @@
       "status": "active",
       "summary": "Mode-independent robust feedback stabilizability (RFS) of any discrete-time switched linear system under arbitrary switching implies strict feasibility of the source-indexed De Bruijn LMIs (13) at every order l >= T, where T is a uniform basis-contraction horizon, settling Conjecture 1 of Della Rossa, Alves Lima, Jungers, and Jungers (Automatica 2024). The proof is elementary and hand-written (not machine-checked), and an analogous mode-dependent implication conflicts with a Remark 5 citation to an uninspected paywalled paper (Lee and Khargonekar 2009).",
       "title": "Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every integer \u0394 \u2265 4, the largest proper input palette reducible to \u0394+1 colors by a TwoRoundAlgo on all finite simple graphs of maximum degree at most \u0394 is 8 for \u0394 = 4, 9 for \u0394 = 5 and \u0394+3 for \u0394 \u2265 6."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "The same thresholds hold for deterministic two-round port-blind anonymous LOCAL protocols with known graph size, degree bound and own degree."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "distributed-computing",
+        "graph-theory",
+        "formal-verification"
+      ],
+      "id": "two-round-color-reduction-delta-plus-one-exact-threshold",
+      "path": "discoveries/two-round-color-reduction-delta-plus-one-exact-threshold",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Lean establishes the exact palette threshold for degree-labelled radius-two rules. Explicit broadcast implementations attain it in anonymous port-blind networks.",
+      "title": "Exact Two-Round Color Reduction to \u0394+1 Colors in Anonymous Port-Blind Networks",
       "version": "1.0.0"
     },
     {

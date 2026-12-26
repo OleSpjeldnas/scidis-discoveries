@@ -1,0 +1,25 @@
+id: two-round-color-reduction-delta-plus-one-exact-threshold
+title: "Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [distributed-computing, graph-theory, formal-verification]
+review_status: internally-reviewed
+summary: "Lean establishes the exact palette threshold for degree-labelled radius-two rules. Explicit broadcast implementations attain it in anonymous port-blind networks."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every integer Δ ≥ 4, the largest proper input palette reducible to Δ+1 colors by a TwoRoundAlgo on all finite simple graphs of maximum degree at most Δ is 8 for Δ = 4, 9 for Δ = 5 and Δ+3 for Δ ≥ 6."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: TwoRoundColorReduction
+        declaration: TwoRoundColorReduction.exact_threshold
+  - id: C1
+    kind: theorem
+    statement: "The same thresholds hold for deterministic two-round port-blind anonymous LOCAL protocols with known graph size, degree bound and own degree."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof

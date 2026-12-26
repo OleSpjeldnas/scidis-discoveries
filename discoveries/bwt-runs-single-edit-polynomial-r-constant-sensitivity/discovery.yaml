@@ -1,0 +1,36 @@
+id: bwt-runs-single-edit-polynomial-r-constant-sensitivity
+title: "How much can one edit increase the number of cyclic BWT runs?"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields:
+  - theoretical-computer-science
+  - combinatorics-on-words
+review_status: internally-reviewed
+summary: "For n letters and r ≥ 2 cyclic BWT runs, one edit leaves at most 12000 r log(n)/log(r) runs. Lean verifies this bound and rules out logarithmic multiplicative growth when r tends to infinity."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For a word of length n ≥ 2 over any linearly ordered alphabet with r ≥ 2 linear runs in its sentinel-free cyclic BWT, a single letter insertion, deletion or substitution leaves at most 12000 r log(n)/log(r) runs."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: BWTEditBound
+        declaration: BWTEditBound.bwt_edit_runs_bound
+  - id: T2
+    kind: theorem
+    statement: "Along any sequence of such edits with initial run count r tending to infinity, the resulting run count divided by r log(n) tends to zero, even for varying alphabets."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: BWTEditBound
+        declaration: BWTEditBound.side_b_corollary
+  - id: C1
+    kind: theorem
+    statement: "Under T1, r ≥ n^c for fixed c > 0 bounds the ratio by 12000/c. An additive increase of ω(r) requires r = n^{o(1)}."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof

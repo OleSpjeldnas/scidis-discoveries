@@ -1,0 +1,6 @@
+name = "TwoRoundColorReduction"
+version = "0.1.0"
+defaultTargets = ["TwoRoundColorReduction"]
+
+[[lean_lib]]
+name = "TwoRoundColorReduction"

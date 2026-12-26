@@ -1,0 +1,37 @@
+id: input-queued-switch-near-linear-queue-scaling-all-rates
+title: "Near-linear queue scaling for input-queued switches at arbitrary admissible rates"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields:
+  - applied-probability
+  - queueing-theory
+  - formal-verification
+review_status: internally-reviewed
+summary: "For independent Bernoulli traffic, a cut decomposition gives a stationary backlog bound uniform over admissible matrices. Lean verifies the upper bound including the transfer to stationary policies."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every n >= 1 and independent Bernoulli rate matrix with maximum row or column sum 0 < rho < 1, the infimum Q* of stationary mean total backlog satisfies Q* <= C n (1 + ln(2n))^3 / (1-rho) for an absolute C."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: Switch
+        declaration: Switch.Qstar_le_polylog
+  - id: T2
+    kind: theorem
+    statement: "Under T1's hypotheses, for each delta > 0 there exists c(delta) such that Q* <= c(delta) n^(1+delta) / (1-rho) uniformly in n and the rates."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: Switch
+        declaration: Switch.optimal_scaling
+  - id: C1
+    kind: theorem
+    statement: "In the same model the infimum of uniform size exponents with inverse load slack dependence is one, using the published uniform-traffic lower bound."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof

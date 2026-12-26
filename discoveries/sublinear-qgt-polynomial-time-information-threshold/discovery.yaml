@@ -1,0 +1,21 @@
+id: sublinear-qgt-polynomial-time-information-threshold
+title: "Polynomial-Time Recovery at the Information Threshold for Sublinear Quantitative Group Testing"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields:
+  - coding-theory
+  - group-testing
+review_status: internally-reviewed
+summary: "Spatially coupled thresholding and local correction achieve the information threshold up to arbitrary fixed relative slack. A written proof bounds the errors simultaneously across compartments."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For fixed 0 < θ < 1 and δ > 0 and all sufficiently large n, a randomized polynomial-time non-adaptive simple binary design independent of the uniform size-k support, k = floor(n^θ), uses at most (1+δ)2(1−θ)k/θ noiseless count pools and permits polynomial-time exact recovery with probability at least 1−O(1/n)."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/check.py"]
+        expected:
+          stdout_regex: "ALL VERIFICATION CHECKS PASSED"
