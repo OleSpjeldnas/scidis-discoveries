@@ -1,0 +1,25 @@
+id: wcoj-near-total-projection-fan-in-lower-bound
+title: "Near-Total Projection Fan-In for Full Joins Under Local Degree Caps"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [data-management, database-theory]
+review_status: internally-reviewed
+summary: "For every m >= 12, one input per witness size forces adaptive typed explicit plans of projection fan-in at most m-10 to exceed the input-plus-maximum-output budget by a polynomial factor. An analytical proof uses an exact two-block rank census and entropy identity."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every m >= 12 there exists a connected full join of m distinct four-column atoms on separate symbols with pairwise overlap at most two. Under exactly the within-atom caps d^(min(3,|W|)-min(3,|U|)) for U contained in W, the maximum legal output is at most d^(43/11) and for arbitrarily large integers d one legal input of m d^3 rows forces at least d^4/16 work for every adaptive typed explicit plan of projection fan-in at most m-10 in Section 2."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+  - id: C1
+    kind: construction
+    statement: "The core and all eight single-link cuts at m=16 have independent triples in both blocks and simultaneous rank-three quartets exactly on retained atoms. The copy identity has zero residual and the five keys close at path lengths 4, 5 and 8."
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/check.py"]
+        expected:
+          stdout_exact: "Verified core, copy identity, three closure tests and eight cuts"

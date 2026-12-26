@@ -4,6 +4,8 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-26
 
+- Published `wcoj-near-total-projection-fan-in-lower-bound`, a near-total projection fan-in lower bound for adaptive explicit joins under local degree caps.
+
 - Published `sublinear-qgt-polynomial-time-information-threshold`, polynomial-time exact recovery at the sublinear quantitative group testing information threshold up to arbitrary fixed relative slack.
 - Published `two-round-color-reduction-delta-plus-one-exact-threshold`, establishing exact two-round color-reduction thresholds of 8, 9 and Δ+3 for degree bounds 4, 5 and at least 6, respectively.
 - Published `bwt-runs-single-edit-polynomial-r-constant-sensitivity`, a Lean-verified upper bound on cyclic BWT run growth after one edit.
