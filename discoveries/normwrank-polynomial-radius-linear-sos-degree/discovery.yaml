@@ -1,0 +1,25 @@
+id: normwrank-polynomial-radius-linear-sos-degree
+title: "How the norm budget determines sum-of-squares degree for weak rank"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [theoretical-computer-science, proof-complexity]
+review_status: internally-reviewed
+summary: "For the identity target at half rank, the excess norm budget determines real sum-of-squares refutation degree up to absolute factors. The written proof is supported by finite rational checks."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For all sufficiently large n and real B>2n, the minimum real SoS refutation degree of XY^T=I_n, ||X||_F^2+||Y||_F^2+t^2=B for distinct n by floor(n/2) variable matrices and scalar t is Theta(1+min{n,sqrt(D),D/sqrt(n)}) with D=B-2n and absolute constants."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/check.py"]
+        expected:
+          stdout_exact: 'CHECKS PASSED'
+  - id: T2
+    kind: theorem
+    statement: "For the same system with n >= 200 and B=n^28, every real SoS refutation has degree greater than 2 floor(n/100)."
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof

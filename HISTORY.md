@@ -4,6 +4,11 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-26
 
+- Published `normwrank-polynomial-radius-linear-sos-degree`, a tight radius–degree tradeoff for norm-constrained weak rank at half rank.
+- Published `stratified-couette-boussinesq-viscosity-scale-stability-threshold`, a viscosity-scale sufficient stability radius for non-rotating stratified Couette flow.
+- Published `hypergraph-uf-transversal-cnot-linear-effective-distance`, proving linear effective distance for exact-validity hypergraph Union-Find across fixed-depth non-local transversal CNOT layers.
+- Published `union-find-surface-code-linear-effective-distance`, a Lean-verified linear effective-distance bound for synchronous Union-Find on an encoded rotated surface code Z-memory circuit.
+
 - Published `wcoj-near-total-projection-fan-in-lower-bound`, a near-total projection fan-in lower bound for adaptive explicit joins under local degree caps.
 
 - Published `sublinear-qgt-polynomial-time-information-threshold`, polynomial-time exact recovery at the sublinear quantitative group testing information threshold up to arbitrary fixed relative slack.

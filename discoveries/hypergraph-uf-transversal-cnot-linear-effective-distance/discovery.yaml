@@ -1,0 +1,59 @@
+id: hypergraph-uf-transversal-cnot-linear-effective-distance
+title: "Linear effective distance for hypergraph Union-Find across transversal CNOT layers"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [quantum-information-science, quantum-error-correction, formal-verification]
+review_status: internally-reviewed
+summary: "At fixed depth, exact-validity hypergraph Union-Find suppresses failure of each logical Z readout with an exponent linear in surface-code distance. Lean checks the bound and the transfer to the corrected S1 circuit."
+claims:
+  - id: T1
+    kind: theorem
+    statement: For fixed positive D and r the encoded circuit of Section 2 has per-block
+      logical Z failure probability at most (p/p0)^ceil(d/C) for positive p0 and positive
+      integer C uniform over allowed sizes, matchings, local stochastic noise below
+      p0 and local solutions.
+    paper_anchor: '#t1'
+    evidence:
+    - method: lean-formalized
+      workspace: local
+      target: HUFTransversalCNOT
+      declaration: HUFTransversalCNOT.main_theorem
+  - id: T2
+    kind: theorem
+    statement: For odd d >= 3 the corrected S1 and encoded schedules agree on faces,
+      CNOT gates and idle data sites.
+    paper_anchor: '#t2'
+    evidence:
+    - method: lean-formalized
+      workspace: local
+      target: S1Equivalence
+      declaration: PaperS1.schedule_equivalence
+  - id: T3
+    kind: theorem
+    statement: For d >= 3 every assignment of X faces to the printed Z gate targets
+      produces a qubit collision at each of the four steps.
+    paper_anchor: '#t3'
+    evidence:
+    - method: lean-formalized
+      workspace: local
+      target: S1Equivalence
+      declaration: PaperS1.printed_target_invalid
+  - id: T4
+    kind: theorem
+    statement: The bound of T1 holds for the corrected S1 model of Section 2 for every
+      allowed detector hypergraph indexing and every exact-validity HUF output.
+    paper_anchor: '#t4'
+    evidence:
+    - method: lean-formalized
+      workspace: local
+      target: S1Equivalence
+      declaration: PaperS1.s1_main_theorem
+  - id: C1
+    kind: theorem
+    statement: The proof witnesses for T1 and T4 give C = 2175 and p0 = 1/(870 A 2^1740
+      B^435), where A = 10 times 2^D times (Dr+1) and B = 2 times (5184 times 36)^2.
+    paper_anchor: '#c1'
+    evidence:
+    - method: analytical-proof

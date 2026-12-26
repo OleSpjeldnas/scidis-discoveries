@@ -1,5 +1,5 @@
 {
-  "count": 48,
+  "count": 52,
   "discoveries": [
     {
       "category": "research-result",
@@ -782,6 +782,74 @@
     },
     {
       "category": "research-result",
+      "claim_count": 5,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For fixed positive D and r the encoded circuit of Section 2 has per-block logical Z failure probability at most (p/p0)^ceil(d/C) for positive p0 and positive integer C uniform over allowed sizes, matchings, local stochastic noise below p0 and local solutions."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For odd d >= 3 the corrected S1 and encoded schedules agree on faces, CNOT gates and idle data sites."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "For d >= 3 every assignment of X faces to the printed Z gate targets produces a qubit collision at each of the four steps."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "The bound of T1 holds for the corrected S1 model of Section 2 for every allowed detector hypergraph indexing and every exact-validity HUF output."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "The proof witnesses for T1 and T4 give C = 2175 and p0 = 1/(870 A 2^1740 B^435), where A = 10 times 2^D times (Dr+1) and B = 2 times (5184 times 36)^2."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "quantum-information-science",
+        "quantum-error-correction",
+        "formal-verification"
+      ],
+      "id": "hypergraph-uf-transversal-cnot-linear-effective-distance",
+      "path": "discoveries/hypergraph-uf-transversal-cnot-linear-effective-distance",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "At fixed depth, exact-validity hypergraph Union-Find suppresses failure of each logical Z readout with an exponent linear in surface-code distance. Lean checks the bound and the transfer to the corrected S1 circuit.",
+      "title": "Linear effective distance for hypergraph Union-Find across transversal CNOT layers",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 3,
       "claims": [
         {
@@ -1360,6 +1428,45 @@
       "status": "active",
       "summary": "An explicit chain of cliques K_m joined by complete bipartite K_{m,m} links is genuinely multipartite entangled in every local dimension d >= 2 and visibility p >= 3/sqrt(10) at maximum degree O((log N)^{log_2 5}), formalized in Lean 4, and reaches O(log N) when using the published hashing distillation bound.",
       "title": "Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For all sufficiently large n and real B>2n, the minimum real SoS refutation degree of XY^T=I_n, ||X||_F^2+||Y||_F^2+t^2=B for distinct n by floor(n/2) variable matrices and scalar t is Theta(1+min{n,sqrt(D),D/sqrt(n)}) with D=B-2n and absolute constants."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For the same system with n >= 200 and B=n^28, every real SoS refutation has degree greater than 2 floor(n/100)."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "theoretical-computer-science",
+        "proof-complexity"
+      ],
+      "id": "normwrank-polynomial-radius-linear-sos-degree",
+      "path": "discoveries/normwrank-polynomial-radius-linear-sos-degree",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For the identity target at half rank, the excess norm budget determines real sum-of-squares refutation degree up to absolute factors. The written proof is supported by finite rational checks.",
+      "title": "How the norm budget determines sum-of-squares degree for weak rank",
       "version": "1.0.0"
     },
     {
@@ -2044,6 +2151,36 @@
             "analytical-proof"
           ],
           "paper_anchor": "#t1",
+          "statement": "For fixed positive stratification, integer s at least four and equal diffusivity and viscosity in (0,1), divergence-free data on T x R x T satisfying (1.2)\u2013(1.4) yield a unique global strong solution of (1.1) with damping, enhanced dissipation at rate proportional to viscosity to the one-third power and uniform mean bounds (1.5)\u2013(1.6)."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "partial-differential-equations",
+        "fluid-dynamics"
+      ],
+      "id": "stratified-couette-boussinesq-viscosity-scale-stability-threshold",
+      "path": "discoveries/stratified-couette-boussinesq-viscosity-scale-stability-threshold",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "A written energy argument gives a sufficient perturbation radius proportional to viscosity for non-rotating stratified Couette flow. Rational checks cover selected identities and exponent arithmetic.",
+      "title": "Viscosity-scale stability of perpendicularly stratified Couette flow",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
           "statement": "For fixed 0 < \u03b8 < 1 and \u03b4 > 0 and all sufficiently large n, a randomized polynomial-time non-adaptive simple binary design independent of the uniform size-k support, k = floor(n^\u03b8), uses at most (1+\u03b4)2(1\u2212\u03b8)k/\u03b8 noiseless count pools and permits polynomial-time exact recovery with probability at least 1\u2212O(1/n)."
         }
       ],
@@ -2182,6 +2319,47 @@
       "status": "active",
       "summary": "A conditional hardness region connects runtime, cost approximation and radius stretch for undirected spanning trees.",
       "title": "Cost, time and length slack for undirected spanning trees",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For odd d >= 3 on the encoded d-round rotated Z-memory schedule under any local stochastic Pauli noise with 0 <= p < p0 = 1/(2^140 * 1728^14), synchronous Union-Find with peeling satisfies p_L <= (p/p0)^ceil(d/14) and p_L^14 <= (p/p0)^d for split and merged boundaries and, conditionally, for the compatible graphs of Section 2."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "On the split graph a distribution supported on a row of final readout flips and the clean configuration achieves failure probability p^d, excluding a uniform superlinear exponent."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "quantum-information-science",
+        "quantum-error-correction",
+        "formal-verification"
+      ],
+      "id": "union-find-surface-code-linear-effective-distance",
+      "path": "discoveries/union-find-surface-code-linear-effective-distance",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Lean verifies a linear exponent for synchronous Union-Find under local stochastic Pauli faults in one rotated surface code Z-memory circuit. The circuit differs from the literal supplementary S1 schedule.",
+      "title": "Linear Effective Distance for Union-Find on a Rotated Surface Code Memory Circuit",
       "version": "1.0.0"
     },
     {

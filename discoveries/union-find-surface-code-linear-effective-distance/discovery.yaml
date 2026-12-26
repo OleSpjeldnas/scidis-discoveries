@@ -1,0 +1,26 @@
+id: union-find-surface-code-linear-effective-distance
+title: "Linear Effective Distance for Union-Find on a Rotated Surface Code Memory Circuit"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [quantum-information-science, quantum-error-correction, formal-verification]
+review_status: internally-reviewed
+summary: "Lean verifies a linear exponent for synchronous Union-Find under local stochastic Pauli faults in one rotated surface code Z-memory circuit. The circuit differs from the literal supplementary S1 schedule."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For odd d >= 3 on the encoded d-round rotated Z-memory schedule under any local stochastic Pauli noise with 0 <= p < p0 = 1/(2^140 * 1728^14), synchronous Union-Find with peeling satisfies p_L <= (p/p0)^ceil(d/14) and p_L^14 <= (p/p0)^d for split and merged boundaries and, conditionally, for the compatible graphs of Section 2."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: UFEffectiveDistance
+        declaration: UFEffectiveDistance.main_theorem
+        allowed_axioms: [propext, Classical.choice, Quot.sound]
+  - id: C1
+    kind: theorem
+    statement: "On the split graph a distribution supported on a row of final readout flips and the clean configuration achieves failure probability p^d, excluding a uniform superlinear exponent."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof

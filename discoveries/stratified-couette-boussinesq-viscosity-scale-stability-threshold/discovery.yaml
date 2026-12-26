@@ -1,0 +1,17 @@
+id: stratified-couette-boussinesq-viscosity-scale-stability-threshold
+title: "Viscosity-scale stability of perpendicularly stratified Couette flow"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [partial-differential-equations, fluid-dynamics]
+review_status: internally-reviewed
+summary: "A written energy argument gives a sufficient perturbation radius proportional to viscosity for non-rotating stratified Couette flow. Rational checks cover selected identities and exponent arithmetic."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For fixed positive stratification, integer s at least four and equal diffusivity and viscosity in (0,1), divergence-free data on T x R x T satisfying (1.2)–(1.4) yield a unique global strong solution of (1.1) with damping, enhanced dissipation at rate proportional to viscosity to the one-third power and uniform mean bounds (1.5)–(1.6)."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "-I", "verification/check.py"]

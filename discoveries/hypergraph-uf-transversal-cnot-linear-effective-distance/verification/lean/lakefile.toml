@@ -1,0 +1,9 @@
+name = "S1Equivalence"
+version = "0.1.0"
+defaultTargets = ["S1Equivalence"]
+
+[[lean_lib]]
+name = "HUFTransversalCNOT"
+
+[[lean_lib]]
+name = "S1Equivalence"

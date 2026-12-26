@@ -1,0 +1,6 @@
+name = "UFEffectiveDistance"
+version = "0.1.0"
+defaultTargets = ["UFEffectiveDistance"]
+
+[[lean_lib]]
+name = "UFEffectiveDistance"
