@@ -1,0 +1,240 @@
+# Regime S (small core): Theorem S
+
+**Theorem S.** There are β > 0 and n0 such that for n ≥ n0 every oriented tree T with n vertices, k leaves and
+m = n − k ≤ βk is contained in every tournament G on N = n + k − 1 = 2k + m − 1 vertices.
+
+## Summary
+
+
+
+The proof uses three published theorems as black boxes. listed below.
+
+* **(C1)** El Sahili (JCTB 92, 2004): for M ≥ 2, every tournament of order 3M − 3 contains every oriented tree of order M.
+* **(C2)** Dross–Havet (arXiv:1812.05167, Thm 12): every arborescence of order q with s leaves (the root is not counted) is contained in every
+  tournament of order q + s − 1. (Used with one vertex to spare, so it does not matter whether a root of degree one
+  is counted as a leaf.)
+* **(C3)** Benford–Montgomery (arXiv:2207.06384), as quoted in the introduction of arXiv:2612.28847: for α > 0 there are
+  c(α) > 0 and n(α) such that u(T) ≤ ⌈(1+α)|T|⌉ if |T| ≥ n(α) and Δ(T) ≤ c(α)|T|. Used only with α = 1/4; c0 := min{c(1/4), 1}.
+
+The constants β, n0 depend on c0 and are not optimised. Theorems 1.2, 1.3 of arXiv:2612.28847 are not used.
+
+Plan: §1 tools; §2 one vertex has almost all leaves, with one orientation; §3 otherwise, either T embeds with linear slack
+or G is close to Y ⇒ X with X, Y nearly regular; §4 in that structure, either T embeds with slack or almost all leaves are
+out-leaves at x and in-leaves at y with y = x or y an ancestor of x; §5 exact count for this last case.
+
+## 0. Notation
+
+K = T − {leaves} is the core, a tree on m ≥ 1 vertices (every leaf hangs at a vertex of K, as n ≥ 3). For v ∈ K, a_v and
+b_v are the numbers of out-leaves and in-leaves of T at v. A = Σa_v, B = Σb_v, A + B = k. For S ⊆ K × {+,−}, D(S) is the sum of the
+demands (a_v for (v,+), b_v for (v,−)). For φ: K → G put N(S) = ∪_{(v,σ)∈S} N^σ(φ(v)).
+d^±_W(v) is the out/in-degree into W. In G, d^+(v) + d^−(v) = N − 1 = 2k + m − 2. "Semidegree ≥ t" means d^+, d^− ≥ t.
+"Embed" means injective and arc preserving. *Dual* means: reverse all arcs of T and G. This swaps out/in, a/b, A/B; it preserves the statement.
+k is always assumed large in terms of the constants.
+
+**(0.1)** Let P be a non-empty subtree of K. Each component C of K − P contains a vertex with a T-leaf attached.
+*Proof.* C is joined to P by one edge. If |C| = 1 its vertex has K-degree 1 and T-degree ≥ 2. If |C| ≥ 2, C has two leaves, one of them is
+not the end of the joining edge, so it has K-degree 1 and T-degree ≥ 2. ∎
+
+## 1. Tools
+
+**Lemma 1 (Hall).** An embedding φ of K extends to T if |N(S)| ≥ D(S) + m for every non-empty S consisting of pairs of positive demand.
+*Proof.* Then |N(S) \ φ(K)| ≥ D(S); apply Hall's theorem with each pair repeated according to its demand. ∎
+
+**Lemma 1'.** Let 𝓜 be a set of pairs ("main"), and let the other pairs have total demand ≤ ℓ. φ extends to T if every other pair of positive
+demand has |N^σ(φ(v))| ≥ ℓ + m and |N(S)| ≥ D(S) + ℓ + m for all non-empty S ⊆ 𝓜.
+*Proof.* Attach the other leaves greedily (fewer than ℓ + m vertices are used before each step), then use Hall for 𝓜, avoiding the ≤ ℓ + m used vertices. ∎
+
+**Lemma 2.** A tournament of order ≥ 3M contains every oriented forest of order ≤ M (M ≥ 1). *(C1; add arcs to make the forest a tree.)*
+
+**Hanging principle.** Let K' be a non-empty subtree of K already embedded. For each component C of K − K', joined to v ∈ K' by an
+arc of sign σ (σ = + if the arc leaves v), let Z_C ⊆ N^σ(φ(v)) with |Z_C| ≥ 4m. Then φ extends to K with φ(C) ⊆ Z_C for all C.
+*Proof.* One component at a time; at most m vertices are ever used, so ≥ 3m remain in Z_C; Lemma 2. ∎
+
+**Lemma 3.** In a tournament, fewer than 2t + 1 vertices have out-degree < t (t > 0), and the same for in-degree. So for W ⊆ V(G) all but
+fewer than 4t + 2 vertices of W have semidegree ≥ t inside W.
+*Proof.* If q vertices have out-degree ≤ d, where d < t is an integer, then q(q−1)/2 ≤ qd. ∎
+
+**Lemma 4 (window).** Let W ⊆ V(G), |W| ≥ 200m, |W| large, and x* ∈ K. There is an embedding φ of K into G[W] such that for all z ∈ K \ {x*} and all
+signs σ, τ:  |N^σ(φ(x*)) ∪ N^τ(φ(z))| ≥ min{d^σ(φ(x*)), d^τ(φ(z))} + |W|/25.
+*Proof.* By Lemma 3 with t = |W|/5 some v ∈ W has semidegree ≥ |W|/5 in W. Let F^± = N^±(v) ∩ W. By Lemma 3 at least |F^+|/5 − 2 ≥ |W|/25 − 2 ≥ 4m
+vertices z ∈ F^+ have semidegree ≥ |F^+|/5 ≥ |W|/25 inside F^+; likewise for F^−. Put x* at v and hang the components of K − x*
+on such vertices of F^+, F^− (|W|/25 − 2 ≥ 4m as |W| ≥ 200m and |W| is large).
+Let z ∈ F^+ be such a vertex. N^{−τ}(z) contains ≥ |W|/25 vertices of N^+(v), so |N^+(v) ∩ N^τ(z)| ≤ d^+(v) − |W|/25 and
+|N^+(v) ∪ N^τ(z)| ≥ d^τ(z) + |W|/25. Also N^τ(z) has ≥ |W|/25 vertices in N^+(v), which is disjoint from N^−(v), so
+|N^−(v) ∪ N^τ(z)| ≥ d^−(v) + |W|/25. The case z ∈ F^− is dual. ∎
+
+### Constants
+η = 10^{−5};  λ1 = min{η, c0}/16;  ζ = λ1/10;  τ = ζ/1000;  ϑ = c0τ/100;  θ = ϑ/4;  ν = θ/10;  ρ = (ν/20)²;  λ = ρ/1200;  β = λ/100.
+So β ≪ λ ≪ ρ ≪ ν ≪ θ < ϑ ≪ τ ≪ ζ ≪ λ1 ≪ η. We assume m ≤ βk and k large.
+
+## 2. One dominant pair
+
+**Proposition 5.** If a_x ≥ (1 − η)k for some x ∈ K, then T ⊆ G. Dually if b_x ≥ (1 − η)k.
+
+*Proof.* Let a = a_x, ℓ = k − a ≤ ηk, and let c = c^+ be the number of out-neighbours of x in K. By (0.1), ℓ ≥ c. Also m ≤ ηk.
+Let J be the set of vertices of semidegree ≥ ℓ + m; |V \ J| < 4(ℓ+m) + 2 ≤ 9ηk. Let P = {v : d^+(v) ≥ k + m}.
+
+*Step 1: some u ∈ P has d^−(u) ≥ 20ηk.* Put x at u; hang the in-components of K − x in N^−(u) ∩ J (≥ 11ηk ≥ 4m) and the out-components in
+N^+(u) ∩ J. Lemma 1' with 𝓜 = {(x,+)} applies: d^+(u) ≥ k + m = a + ℓ + m, and all other pairs have ≥ ℓ + m neighbours of the right sign.
+
+So assume d^−(u) < 20ηk for all u ∈ P. By Lemma 3 in G[P], |P| ≤ 41ηk. Let R = V \ P; d^+ ≤ k + m − 1 on R.
+The average of d^+ over R is at least (|R| − 1)/2 ≥ k − 21ηk, so the average of (1+η)k − d^+ ≥ 0 over R is ≤ 22ηk, and
+Λ = {v ∈ R : d^+(v) < 0.95k} has |Λ| ≤ 440η|R| ≤ 1000ηk. Let E = P ∪ Λ, |E| ≤ 1041ηk < 0.011k.
+Every r ∉ E has d^+(r) ≥ 0.95k and d^−(r) = 2k + m − 2 − d^+(r) ≥ k − 1.
+
+*Step 2: some u has a + c ≤ d^+(u) < k + m.* Put F = N^+(u), F^− = N^−(u); (1−η)k ≤ |F| ≤ (1+η)k, |F^−| ≥ k − 1.
+Let Z_r be the set of r ∈ F \ E with semidegree ≥ k/5 in F; |Z_r| ≥ (1−η)k − 0.8k − 2 − 0.011k ≥ k/10. For r ∈ Z_r and either σ,
+|N^σ(r) ∩ F| ≤ |F| − k/5 ≤ 0.81k, so |N^σ(r) ∩ F^−| ≥ 0.95k − 0.81k − 1 ≥ 0.13k.
+Let Z^− be the set of z ∈ F^− with semidegree ≥ 2ηk inside F^−; |F^− \ Z^−| ≤ 8ηk + 2.
+Put x at u, the c out-neighbours r_1, …, r_c of x in K at distinct vertices of Z_r, the components of K − {x, r_1, …, r_c} attached to r_i in
+N^σ(r_i) ∩ Z^− (≥ 0.12k ≥ 4m), and the in-components at x in Z^−. Then φ(K) ∩ F = {r_1, …, r_c}, so |N^+(u) \ φ(K)| ≥ a.
+All pairs other than (x,+) have ≥ 2ηk ≥ ℓ + m neighbours of the right sign inside F^−, so their ≤ ℓ leaves can be attached greedily inside
+F^−. The a out-leaves of x then fit in F \ φ(K).
+
+*Step 3: every vertex has d^+ ≥ k + m or d^+ ≤ a + c − 1.* Then |R| ≤ 2(a+c) − 1, so |P| ≥ 2k + m − 1 − 2(a+c) + 1 = m + 2(ℓ − c) ≥ 1.
+Let 𝒜 be the set of vertices of T (leaves included) with a directed path to x, x ∈ 𝒜. T[𝒜] is an in-arborescence with root x.
+
+Claim: G[P] contains T[𝒜]. If 𝒜 = {x} this is clear. Otherwise let s1 be the number of T-leaves in 𝒜, and s2 the number of sources
+of T[𝒜] that lie in K. T-leaves in 𝒜 are sources of T[𝒜], so T[𝒜] has s = s1 + s2 sources (x is not one). A source w ∈ K has T-degree ≥ 2 and only
+out-arcs, so T has a branch at w not containing x, and that branch contains a T-leaf. No vertex of this branch is in 𝒜 (its path to x would enter w
+along an arc into w), so the branches of distinct sources are disjoint. They are also disjoint from the c components of K − x at out-neighbours of x (with their leaves),
+each of which has a T-leaf by (0.1). None of these leaves is an out-leaf at x. Hence s1 + s2 + c ≤ ℓ. The c out-neighbours of x in K are not in 𝒜, so
+|𝒜| ≤ m − c + s1 and |𝒜| + s ≤ m − c + 2s1 + s2 ≤ m − c + 2(ℓ − c) ≤ |P|. By (C2) (dual form) T[𝒜] ⊆ G[P].
+
+Fix this embedding. Every arc of T between 𝒜 and its complement leaves 𝒜. Each φ(v), v ∈ 𝒜, has d^+ ≥ k + m. Embed the components of K − 𝒜 one by
+one in N^+(φ(v)) ∩ J, where v ∈ 𝒜 is the attachment vertex, avoiding the ≤ m + ℓ ≤ 2ηk used vertices (Lemma 2). All in-leaves at vertices of 𝒜 are already in 𝒜.
+The remaining leaves not at (x,+) are attached greedily: apart from the out-leaves of x, T has m + ℓ vertices, so before each step at most
+m + ℓ − 1 vertices are used, and one of them is the parent; the relevant degree is ≥ m + ℓ. Finally d^+(φ(x)) ≥ a + ℓ + m leaves room for the a out-leaves of x. ∎
+
+## 3. No dominant pair: linear slack or structure
+
+From now on a_v, b_v < (1 − η)k for all v. If Δ(T) ≤ c0 n then by (C3) u(T) ≤ ⌈5n/4⌉ ≤ n + k − 1. So assume some x1 has T-degree > c0 n; then
+
+(3.1) a_{x1} + b_{x1} ≥ c0k − m ≥ c0k/2.
+
+**Lemma 6.** Let λ ≤ λ' ≤ λ1 and W = {v : |d^+(v) − k| ≤ λ'k}. If |W| ≥ 200λ'k then T ⊆ G.
+*Proof.* On W, both semidegrees are ≥ (1 − λ')k − 2. Apply Lemma 4 with x* = x1 (|W| ≥ 200m holds). Check Lemma 1 for S:
+S = {(x1,σ)}: D(S) + m ≤ (1 − η + β)k ≤ (1 − λ')k − 2.
+S ⊇ {(x1,+),(x1,−)}: |N(S)| ≥ N − 1 = 2k + m − 2 ≥ k + m.
+S without x1: D(S) + m ≤ (1 − c0/2 + β)k ≤ (1 − λ')k − 2 by (3.1).
+S containing (x1,σ) and some (z,τ), z ≠ x1: |N(S)| ≥ (1 − λ')k − 2 + 8λ'k ≥ k + m. ∎
+
+So assume from now on that the set in Lemma 6 has fewer than 200λ'k elements, for λ' = λ and for λ' = λ1. Let w = 200λ,
+L = {d^+ < (1−λ)k}, H = {d^+ > (1+λ)k}; |V \ (L ∪ H)| < wk.
+
+If L' = {v ∈ L : d^+(v) ≥ A + wk} has |L'| ≥ wk, embed K in G[L'] (Lemma 2). Lemma 1 holds: if S has only + pairs, |N(S)| ≥ A + wk ≥ D(S) + m; if S
+has a − pair, |N(S)| ≥ 2k + m − 2 − (1−λ)k ≥ k + m. So T ⊆ G. The dual argument applies to H' = {v ∈ H : d^−(v) ≥ B + wk} (on H, d^+ > (1+λ)k ≥ k + m).
+So assume |L'|, |H'| < wk and put X0 = L \ L', Y0 = H \ H'. They are disjoint, d^+ < A + wk on X0, d^− < B + wk on Y0, and |X0| + |Y0| ≥ N − 3wk.
+By Lemma 3, |X0| ≤ 2A + 2wk + 1, |Y0| ≤ 2B + 2wk + 1, hence |X0| ≥ 2A − 6wk, |Y0| ≥ 2B − 6wk. With ρ = 6w:
+
+(3.2) d^+ ≤ A + ρk on X0, d^− ≤ B + ρk on Y0, 2A − ρk ≤ |X0| ≤ 2A + 2ρk, 2B − ρk ≤ |Y0| ≤ 2B + 2ρk.
+
+**(3.3) A, B ≥ ζk.** Suppose A < ζk (B is dual). Then |Y0| ≥ (2 − 2ζ − ρ)k, d^− ≤ (1+ρ)k on Y0, and the average of d^− on Y0 is ≥ (|Y0| − 1)/2 ≥ (1 − ζ − ρ)k.
+So the average of (1+ρ)k − d^− ≥ 0 is ≤ (ζ + 2ρ)k ≤ 1.5ζk = 0.15λ1k, and at most 0.3|Y0| vertices have d^− < (1+ρ)k − λ1k/2.
+The other ≥ 0.7|Y0| ≥ k vertices have (1 − λ1/2)k ≤ d^− ≤ (1+ρ)k, so |d^+ − k| ≤ λ1k. As 200λ1 < 1 this contradicts the assumption after Lemma 6 for λ' = λ1.
+
+**Lemma 7 (structure).** There are disjoint X, Y ⊆ V(G) with
+(s1) |V \ (X ∪ Y)| ≤ νk, | |X| − 2A | ≤ νk, | |Y| − 2B | ≤ νk;
+(s2) for v ∈ X: d^±_X(v) ≥ A − νk, |N^+(v) ∩ Y| ≤ νk, d^+(v) ≤ A + νk;
+(s3) for v ∈ Y: d^±_Y(v) ≥ B − νk, |N^−(v) ∩ X| ≤ νk, d^−(v) ≤ B + νk.
+*Proof.* Let μ = 2√ρ, so ν = 10μ. By (3.2), Σ_{X0} d^+ ≤ |X0|(A + ρk) while Σ_{X0} d^+_{X0} = |X0|(|X0| − 1)/2 ≥ |X0|(A − ρk/2 − 1/2). So
+Σ_{X0} |N^+(v) \ X0| ≤ 2ρk|X0| and Σ_{X0} (A + ρk − d^+_{X0}(v)) ≤ 2ρk|X0|, all summands being ≥ 0.
+Let X = {v ∈ X0 : |N^+(v) \ X0| ≤ μk, d^+_{X0}(v) ≥ A − μk}. Then |X0 \ X| ≤ (4ρ/μ)|X0| = μ|X0| ≤ 3μk. Define Y dually. For v ∈ X, d^−_{X0}(v) = |X0| − 1 − d^+_{X0}(v) ≥ A − 3ρk.
+So d^±_X(v) ≥ A − 4μk, |N^+(v) ∩ Y| ≤ μk, d^+(v) ≤ A + ρk, 2A − 4μk ≤ |X| ≤ 2A + 2ρk, and dually. Finally |V \ (X∪Y)| ≤ N − 2A − 2B + 8μk ≤ 9μk. ∎
+
+By (s2), v ∈ X has d^−(v) ≥ 2k + m − 2 − A − νk ≥ k + B − 2νk. All vertices of X ∪ Y have semidegree ≥ ζk − νk ≥ ζk/2.
+
+## 4. Reduction to a trapped pair
+
+Let x maximise a_v and y maximise b_v over K.
+
+**(i) θk ≤ a_x ≤ A − θk ⇒ T ⊆ G.** Apply Lemma 4 with W = X, x* = x. Check Lemma 1. S with a − pair: |N(S)| ≥ k + B − 2νk ≥ k + m. S with only + pairs:
+if |S| = 1 or (x,+) ∉ S then D(S) ≤ A − θk ≤ (A − νk) − m; otherwise |N(S)| ≥ A − νk + |X|/25 ≥ A − νk + ζk/25 ≥ A + m.
+**(ii)** Dually, θk ≤ b_y ≤ B − θk ⇒ T ⊆ G.
+**(iii) a_x < θk and b_y < θk** contradicts (3.1), as 2θ < c0/2.
+**(iv) a_x < θk and b_y > B − θk ⇒ T ⊆ G.** Let T' be T without the in-leaves at y. T' is a tree with ζk ≤ A ≤ |T'| ≤ m + A + θk ≤ A + 2θk and
+Δ(T') ≤ θk + θk + m ≤ 3θk ≤ c0ζk ≤ c0|T'|. By (C3), u(T') ≤ 5(A + 2θk)/4 + 2 ≤ 2A − νk ≤ |X|. So T' ⊆ G[X]. The image of y has ≥ |Y| − νk ≥ 2B − 2νk ≥ B ≥ b_y in-neighbours
+in Y, all unused; attach the in-leaves there.
+**(v)** Dually if a_x > A − θk and b_y < θk.
+**(vi)** There remains a := a_x > A − θk and b := b_y > B − θk. Let ℓ = k − a − b < 2θk, so ℓ + m ≤ 3θk.
+
+*(vi-1) y ≠ x and the path of K between y and x is not a directed path from y to x.* Then it has an arc w → w' with w on the side of x and w' on the side of y. Let K_x ∋ x, w and K_y ∋ y, w' be the components of K − ww'.
+Embed K_x in G[Y], then K_y in N^+(φ(w)) ∩ X, which has ≥ |X| − νk vertices by (s3). Use Lemma 1' with 𝓜 = {(x,+),(y,−)}:
+other pairs have degree ≥ ζk/2 ≥ ℓ + m; |N^+(φ(x))| ≥ |X| − νk + B − νk ≥ 2A + B − 3νk ≥ a + ℓ + m; dually for (y,−); and
+|N^+(φ(x)) ∪ N^−(φ(y))| ≥ (|X| − νk) + (|Y| − νk) ≥ 2k − 4νk ≥ k + ℓ + m. So T ⊆ G.
+
+*(vi-2)* Otherwise K contains a directed path **y = y_0 → y_1 → … → y_h = x**, h ≥ 0 (h = 0 means x = y). This is treated in §5.
+
+## 5. The trapped pair: exact count
+
+As A − θk < a ≤ A, B − θk < b ≤ B and ϑ = 4θ, Lemma 7 gives, with a, b ≥ ζk/2:
+(t1) |V \ (X∪Y)| ≤ ϑk, | |X| − 2a | ≤ ϑk, | |Y| − 2b | ≤ ϑk, ℓ + m ≤ ϑk;
+(t2) v ∈ X: d^±_X(v) ≥ a − ϑk, |N^+(v) ∩ Y| ≤ ϑk, d^+(v) ≤ a + ϑk;
+(t3) v ∈ Y: d^±_Y(v) ≥ b − ϑk, |N^−(v) ∩ X| ≤ ϑk, d^−(v) ≤ b + ϑk.
+So v ∈ X has |N^−(v)| ≥ (a − ϑk) + (|Y| − ϑk) ≥ a + 2b − 3ϑk. The setting is self-dual (x ↔ y, X ↔ Y, a ↔ b).
+
+Let c^+ be the number of out-neighbours of x in K, and c^− the number of in-neighbours of y in K. The corresponding components of
+K − {y_0,…,y_h} are distinct, so by (0.1)
+
+(5.1) ℓ ≥ c^+ + c^−.
+
+**Lemma 8.** Let u ∈ V(G) with d^+(u) ≥ a + c^+, |N^−(u) ∩ X| ≥ τk and, if h = 0, d^−(u) ≥ b + ℓ + m. Then T ⊆ G or u is *1-bad*:
+d^+(u) < a + ℓ + m, |N^−(u) ∩ X| ≥ |X| − τk − 1, |N^+(u) ∩ Y| ≥ |Y| − 10τk, and |a − 2b| ≤ 11τk.
+
+*Proof.* Put x at u. If h ≥ 1, y lies in an in-component of K − x, and that component will be embedded in X, so φ(y) ∈ X.
+
+(1a) d^+(u) ≥ a + ℓ + m. Hang in-components in N^−(u) ∩ X and out-components in N^+(u) ∩ (X∪Y). Lemma 1' with 𝓜 = {(x,+),(y,−)}: other pairs at vertices of X∪Y have degree ≥ ζk/2 − ϑk ≥ ℓ + m;
+if h ≥ 1, (x,−) has ≥ τk ≥ ℓ + m. (x,+) has ≥ a + ℓ + m. If h ≥ 1, |N^−(φ(y))| ≥ a + 2b − 3ϑk ≥ a + b + ℓ + m, which covers {(y,−)} and {(x,+),(y,−)}.
+If h = 0, d^−(u) ≥ b + ℓ + m, and N^+(u) ∪ N^−(u) has 2k + m − 2 ≥ a + b + ℓ + m elements. So T ⊆ G.
+
+(1b) d^+(u) < a + ℓ + m ≤ a + ϑk. Let F = N^+(u), F^− = N^−(u), F_X = F ∩ X, F_Y = F ∩ Y; |F_X| + |F_Y| ≥ a − ϑk. Call r ∈ F ∩ (X∪Y) *useful* if
+|N^σ(r) ∩ F^− ∩ (X∪Y)| ≥ 2τk for both σ. I show that there are ≥ m useful vertices unless u is 1-bad.
+ * |F_X| ≥ τk. At least |F_X|/5 − 2 ≥ m vertices r ∈ F_X have semidegree ≥ |F_X|/5 in F_X. For these |N^σ(r) ∩ F_X| ≤ 0.8|F_X| ≤ 0.8(a + ϑk), so
+   |N^σ(r) ∩ X ∩ F^−| ≥ (a − ϑk) − 0.8(a + ϑk) − 1 ≥ 0.2a − 2ϑk ≥ 2τk. They are useful.
+ * |F_X| < τk and |Y \ F| ≥ 10τk. Now |F_Y| ≥ a − 2τk ≥ ζk/4. For r ∈ F_Y, |N^+(r) ∩ X ∩ F^−| ≥ |X| − ϑk − τk − 1 ≥ 2τk. The average over r ∈ F_Y of
+   |N^−(r) ∩ (Y \ F)| is ≥ b − ϑk − |F_Y|/2 ≥ b − ϑk − (2b + ϑk − |Y \ F|)/2 ≥ 5τk − 1.5ϑk ≥ 4τk. Each value is ≤ |Y| ≤ 3k, so at least
+   ((2τk − 1)/3k)|F_Y| ≥ τζk/8 ≥ m vertices r ∈ F_Y have value ≥ 2τk + 1. These are useful (discard u if u ∈ Y).
+ * |F_X| < τk and |Y \ F| < 10τk. Then |N^−(u) ∩ X| ≥ |X| − τk − 1 and |N^+(u) ∩ Y| ≥ |Y| − 10τk. Moreover 2b − ϑk − 10τk ≤ |F| < a + ϑk and
+   a ≤ |F| ≤ |Y| + τk + ϑk ≤ 2b + τk + 2ϑk, so |a − 2b| ≤ 11τk. So u is 1-bad.
+
+Suppose u is not 1-bad. Let Z be the set of z ∈ F^− ∩ (X∪Y) with semidegree ≥ ϑk inside F^−; it misses at most 4ϑk + 2 vertices of F^− ∩ (X∪Y). Put the c^+ (≤ m) out-neighbours r_i of x
+at distinct useful vertices, hang the components of K − {x, r_1, …} attached to r_i in N^σ(φ(r_i)) ∩ Z (≥ 2τk − 5ϑk ≥ 4m), and the in-components at x in F^− ∩ X ∩ Z (≥ τk − 5ϑk ≥ 4m).
+Then φ(K) ∩ F has c^+ elements, so |F \ φ(K)| ≥ a: the out-leaves of x fit in F. All other leaves go into F^−: the pairs other than (x,+),(y,−) have ≥ ϑk ≥ ℓ + m neighbours of the right sign in F^−
+(if h ≥ 1, (x,−) has |F^−| ≥ τk), so they are attached greedily. For (y,−): if h ≥ 1, |N^−(φ(y)) ∩ F^−| ≥ a + 2b − 3ϑk − |F| − 1 ≥ 2b − 5ϑk ≥ b + ℓ + m; if h = 0, |F^−| ≥ b + ℓ + m.
+So the b in-leaves of y still fit. Hence T ⊆ G. ∎
+
+**Lemma 8\* (dual).** Let d^−(u) ≥ b + c^−, |N^+(u) ∩ Y| ≥ τk and, if h = 0, d^+(u) ≥ a + ℓ + m. Then T ⊆ G or u is *2-bad*:
+d^−(u) < b + ℓ + m, |N^+(u) ∩ Y| ≥ |Y| − τk − 1, |N^−(u) ∩ X| ≥ |X| − 10τk, |b − 2a| ≤ 11τk.
+
+**Conclusion.** Suppose T ⊄ G. Let X1 = {d^+ ≤ a + c^+ − 1}, Y1 = {d^− ≤ b + c^− − 1}, Q = V \ (X1 ∪ Y1). X1 ∩ Y1 = ∅, since d^+ + d^− = 2k + m − 2 > a + b + ℓ (k large). By Lemma 3 write
+|X1| = 2(a + c^+) − 1 − g1, |Y1| = 2(b + c^−) − 1 − g2 with integers g1, g2 ≥ 0. Then, using (5.1),
+
+(5.2) |Q| = 2k + m − 1 − |X1| − |Y1| = m + 1 + 2(ℓ − c^+ − c^−) + g1 + g2 ≥ m + 1 + g1 + g2.
+
+Let u ∈ Q: d^+(u) ≥ a + c^+ and d^−(u) ≥ b + c^−. Call u *middle* if |N^−(u) ∩ X| < τk and |N^+(u) ∩ Y| < τk.
+A middle u has |N^+(u) ∩ X| ≥ |X| − τk − 1 ≥ 2a − 2τk and |N^−(u) ∩ Y| ≥ 2b − 2τk. Note that d^+(u) < a + ℓ + m implies d^−(u) ≥ b + ℓ + m, and conversely d^−(u) < b + ℓ + m implies d^+(u) ≥ a + ℓ + m.
+
+**Case h ≥ 1.** *Every u ∈ Q is middle.* If |N^−(u) ∩ X| ≥ τk, then by Lemma 8 u is 1-bad, so |N^+(u) ∩ Y| ≥ τk and d^−(u) ≥ b + ℓ + m. Then u is not 2-bad and Lemma 8* gives T ⊆ G, a contradiction.
+If |N^+(u) ∩ Y| ≥ τk, the dual argument applies.
+By (5.2) |Q| ≥ m + 1 ≥ h + 1, so by Rédei's theorem G[Q] has a directed path u_0 → … → u_h. Put y_i at u_i. Hang the other components of K − {y_0,…,y_h}: those at out-arcs of y_i in N^+(u_i) ∩ X, those at in-arcs in N^−(u_i) ∩ Y.
+Lemma 1' with 𝓜 = {(x,+),(y,−)}: vertices of X∪Y and of Q have semidegree ≥ ζk/4 ≥ ℓ + m; |N^+(u_h)| ≥ 2a − 2τk ≥ a + ℓ + m; |N^−(u_0)| ≥ 2b − 2τk ≥ b + ℓ + m;
+the union contains N^+(u_h) ∩ X and N^−(u_0) ∩ Y, so it has ≥ 2a + 2b − 4τk ≥ a + b + ℓ + m elements. So T ⊆ G, a contradiction.
+
+**Case h = 0.** *No u ∈ Q is middle:* otherwise put x at u and hang out-components in N^+(u) ∩ X, in-components in N^−(u) ∩ Y; as d^+(u) ≥ 2a − 2τk ≥ a + ℓ + m and d^−(u) ≥ 2b − 2τk ≥ b + ℓ + m, Lemma 1' gives T ⊆ G.
+*Every u ∈ Q is 1-bad or 2-bad.* Say |N^−(u) ∩ X| ≥ τk (the other case is dual). If d^−(u) ≥ b + ℓ + m, Lemma 8 shows u is 1-bad. If d^−(u) < b + ℓ + m, then d^+(u) ≥ a + ℓ + m and
+|N^+(u) ∩ Y| ≥ |Y| − 1 − b − ϑk ≥ τk, so by Lemma 8* u is 2-bad.
+1-bad and 2-bad vertices do not both exist: a ≥ 2b − 11τk and b ≥ 2a − 11τk give b ≥ 4b − 33τk, so b ≤ 11τk < ζk/2.
+By duality let all u ∈ Q be 1-bad. A vertex u ∈ X has |N^−(u) ∩ X| ≤ |X| − 1 − (a − ϑk), so it is not 1-bad; and u ∈ X has d^−(u) ≥ a + 2b − 3ϑk, so u ∉ Y1. Hence X ⊆ X1. A vertex of Y has d^+ ≥ 2k + m − 2 − b − ϑk ≥ a + c^+, so Y ∩ X1 = ∅.
+Thus X ⊆ X1 ⊆ V \ Y, |X1 \ X| ≤ ϑk and |X1| ≥ 2a − ϑk ≥ ζk/2.
+Each u ∈ Q has at least |X| − τk − 1 ≥ |X1| − 2τk > |X1|/2 in-neighbours in X1, so e(X1 → Q) > |Q||X1|/2. On the other hand
+|X1|(a + c^+ − 1) ≥ Σ_{X1} d^+ = |X1|(|X1| − 1)/2 + e(X1 → V \ X1), so e(X1 → V \ X1) ≤ |X1|(a + c^+ − 1 − (a + c^+ − 1 − g1/2)) = |X1| g1/2.
+Hence |Q| < g1, contradicting (5.2). ∎
+
+This proves Theorem S: Proposition 5 covers the case of a dominant pair, and §§3–5 cover all others. All bounds used only 1 ≤ m ≤ βk and k large, so they are uniform in m;
+k ≥ n/(1+β) is large when n is. ∎
+
+## Remarks on scope
+
+* The proof depends on (C1)–(C3) as stated in the literature. (C3) is an asymptotic theorem with a non-explicit constant, so β and n0 are not explicit.
+* Nothing here treats regime L (m ≥ βk).
+* The single-vertex slack is used at: Prop. 5 Step 3 (|P| ≥ m + 2(ℓ − c)), and (5.2) (|Q| ≥ m + 1 + g1 + g2).

@@ -1,0 +1,25 @@
+id: stembridge-monomial-character-interval-products
+title: "Stembridge's Monomial Characters on Products of Interval Sums"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [combinatorics, representation-theory]
+review_status: internally-reviewed
+summary: "A written proof derives nonnegativity for all shapes and all finite products of interval sums by extracting a coefficient of a larger monomial immanant. Exact finite checks support the formulas."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every n >= 1 and partition of n, the corresponding monomial character is nonnegative on every finite product of sums over permutations supported on consecutive intervals in S_n."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "-B", "verification/verify_all.py"]
+        expected:
+          stdout_regex: "ALL CHECKS PASSED"
+  - id: T2
+    kind: theorem
+    statement: "For every N >= 1 and partition of N, the monomial immanant of U diag(t) L in the triangular factor orders of Section 2 has nonnegative coefficients in all independent factor and diagonal variables."
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof

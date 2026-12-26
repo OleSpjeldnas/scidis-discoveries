@@ -1,0 +1,192 @@
+# Statement D (dichotomy): proof
+
+**Theorem D.** For all C, K0, β, θ > 0 there is n0 such that for n ≥ n0: if T, G are as in the setting of regime_l_plan.txt and T ⊄ G, then (D1), (D2), (D3) hold.
+
+## Summary
+
+
+
+Citations (not re-proved):
+* **(B2)** Benford–Montgomery, arXiv:2103.06229: u(F) ≤ |F| + 500(exc(F) + 2) for forests, exc(F) = Σ(d_F(v) − 2)^+. **(B3)** u(F) ≤ 3|F|.
+* **(R)** item 3 of Theorem R of reduction.txt: for each ε > 0 there is δ(ε) > 0 such that, as T ⊄ G and n is large, all but ≤ εk leaves are at the ≤ 2/δ vertices of degree > δk. (From [LG, Thm 1.3].)
+* **(P)** the path structure in the setting (reduction.txt, Lemma 2; it uses T ⊄ G): K has a set E ⊇ {vertices carrying T-leaves} with |E| ≤ K1√n such that K − E is a union of ≤ K1√n disjoint directed paths whose vertices
+  have in- and out-degree 1 in T; the external neighbours of each path are in E. (If an end of a path of reduction.txt carries a T-leaf, move it to E; there are ≤ p ≤ K0√n leaf-carrying vertices.) Here K1 depends on C, K0, β only.
+
+G is cut into *blocks* C_1, …, C_q (few arcs go backwards, each large block is robustly strongly connected). K is spread over a window of consecutive blocks. Only the two end blocks of the window matter.
+Part I (§§1–4) shows for **every** T in the setting that T ⊆ G or (D3); no information on centres is needed, because all O(√n) leaf-carrying vertices are put on vertices of large degree.
+Part II (§5) derives (D1), (D2) from (D3), using (R) and the idea of Lemma 4 of regime_s.txt.
+
+Conventions. N = 2k + m − 1, 2k ≤ N ≤ (C+2)k, m ≥ βk. Lengths and sizes are often written in units of k ("|X| ≥ 2A − γ" means 2A − γk). O(√n) and O(1) terms are absorbed for n large. By duality **B ≤ A**, so A ≥ k/2.
+Dual = reverse all arcs. exc(K) ≤ p, K has ≤ p leaves and maximum degree ≤ p = O(√n).
+
+---
+# Part I. T ⊆ G or G has the structure (D3)
+
+## 1. Blocks
+
+**Lemma 1.** Let 0 < κ ≤ η³ < 10^{-6}. V(G) has an ordered partition (C_1, …, C_q), |C_i| ≥ ηN, with at most (κ/η)N² arcs from a later to an earlier block, such that for each block C:
+(★) if C = P ∪ P' is a partition with |P|, |P'| ≥ ηN, then e(P → P') ≥ κN².
+*Proof.* Start with (V). If a block C has a partition violating (★), replace C by P', P in this order. This creates < κN² new backward arcs. All blocks have ≥ ηN vertices, so there are < 1/η steps. ∎
+
+Put λ = (κ/η)^{1/2}. A vertex v ∈ C_i is *typical* if all but ≤ λN vertices of the later blocks are out-neighbours of v and all but ≤ λN vertices of the earlier blocks are in-neighbours. At most 2λN vertices are not typical.
+
+**Lemma 2 (connectors).** There are Λ ∈ ℕ and c > 0, depending on η, κ, such that for each block C with |C| ≥ 100ηN, all u ≠ w in V(G) with d^+_C(u) ≥ 4ηN and d^−_C(w) ≥ 4ηN, and each integer ℓ ∈ [Λ, 3Λ],
+there are ≥ cN internally disjoint directed u–w paths with exactly ℓ internal vertices, all of them in C.
+*Proof.* Let c' = κ/8. It suffices to find one such path avoiding any given Z ⊆ C with |Z| ≤ c'N, u, w ∉ C \ Z; then take c = c'/(4Λ) and choose greedily.
+Let F = N^+_C(u) \ Z, |F| ≥ 3ηN, and S_0 = {a ∈ F : d^−_F(a) ≥ ηN/4}; |S_0| ≥ 3ηN − ηN/2 − 1 ≥ 2ηN. Let S_{t+1} be S_t together with all z ∈ C \ (Z ∪ S_t) having ≥ κN/4 in-neighbours in S_t.
+If |C \ S_t| ≥ ηN, (★) gives e(S_t → C \ S_t) ≥ κN². At most κN²/8 of these arcs end in Z, so |S_{t+1} \ S_t| ≥ (7/8 − 1/4)κN ≥ κN/2. So |C \ S_t| < ηN for some t ≤ T0 := ⌈2/κ⌉.
+As |N^−_C(w) \ Z| ≥ 3ηN, some z ∈ S_t is an in-neighbour of w. Going back through the levels gives a directed path a = z_0 → … → z_j = z with a ∈ S_0, j ≤ T0, distinct vertices, outside Z.
+Let ℓ ∈ [Λ, 3Λ], Λ = T0 + 2. The set N^−(a) ∩ F minus the path has ≥ ηN/4 − T0 − 1 ≥ 3Λ vertices. Take ℓ − j − 1 ≥ 1 of them, in the order b_1 → b_2 → … of a Hamiltonian path of the tournament they induce. All are in N^+(u) ∩ N^−(a).
+So u → b_1 → b_2 → … → a → z_1 → … → z → w has ℓ internal vertices. ∎
+
+**Lemma 3 (reserve).** For α > 0 and N large, each block C with |C| ≥ 100ηN contains a set Res with |Res| ≤ 2αN such that in Lemma 2 at least (c/2)α^{3Λ}N of the paths have all internal vertices in Res, for all u, w, ℓ.
+*Proof.* Choose each vertex with probability α. For fixed u, w, ℓ the disjoint paths survive independently, each with probability ≥ α^{3Λ}; Chernoff and a union bound over ≤ 3ΛN² triples. ∎
+
+Call v ∈ C *good* if it is typical and d^±_C(v) ≥ 4ηN. All but ≤ 16ηN + 2 + 2λN vertices of C are good.
+
+**Lemma 4 (filling).** Let C, Res be as in Lemma 3, W ⊆ C \ Res a set of good vertices, and (u_i, w_i, ℓ_i), i ≤ t, requests: u_i ≠ w_i ∈ V(G) \ (W ∪ Res), d^+_C(u_i) ≥ 4ηN, d^−_C(w_i) ≥ 4ηN, ℓ_i ≥ Λ, Σℓ_i ≤ |W|, t = O(√n).
+For N large there are directed u_i–w_i paths with exactly ℓ_i internal vertices, all in W ∪ Res, the interiors being pairwise disjoint.
+*Proof.* If ℓ_i ≤ 3Λ use a path from Lemma 3. If ℓ_i > 3Λ, reserve a segment S_i with ℓ_i − 2Λ vertices of a Hamiltonian directed path of G[W], different segments disjoint. Its ends are good, so Lemma 3 gives connectors with Λ internal vertices in Res from u_i to the first and from the last vertex of S_i to w_i.
+There are ≤ 2t connectors with ≤ 3Λ vertices each; each used vertex spoils at most one path of each family. As t = O(√n), a greedy choice works. ∎
+
+## 2. Constants for Part I and the shape of K
+
+Let γ > 0 be given, γ ≤ min{β, 1}/100, and ρ = γ/8. We assume **(i) B ≤ γ/8** or **(ii) B ≥ 100γ** (units of k). Let ξ = ρ²/(10^4(C+3)), and choose η, then κ, then α so small that
+100ηN, 2λN, 2αN ≤ ξk/10 (possible as N ≤ (C+2)k). Λ, c come from Lemma 2. A block with ≥ ρk/2 vertices is ≥ 100ηN.
+
+Refine (P): paths with < 9Λ vertices are moved to E. So |E| ≤ K2√n, and all paths ("long paths") have ≥ 9Λ vertices. The components of T[E] are called *joints*; each long path goes from one joint to another.
+Contracting joints and long paths gives a tree, whose orientation is acyclic; fix a topological list of joints and long paths.
+
+**Classes.** Given m_s + m_m + m_e = m (non-negative), let the first m_s vertices of K in this list have class s, the next m_m class m, the last m_e class e, where long paths are listed in path order and may be cut. Then make corrections: a joint that is cut goes to one class, and the first 3Λ
+vertices of a long path get the class of the joint before it, the last 3Λ the class of the joint after it. (A class with prescribed size 0 is kept empty: no cut inside a joint is then moved into it.) This changes sizes by O(√n). Classes are non-decreasing (s ≤ m ≤ e) along every arc of K. An arc of K between different
+classes lies inside a long path, and each class that contains an end of a long path Q contains ≥ 3Λ vertices of Q at that end.
+
+## 3. Embedding into a window
+
+Let e_j = |C_1| + … + |C_j|. For a block C = C_i write f1 = e_{i−1}, f2 = e_i ("C occupies (f1, f2]").
+
+**Lemma 5 (different end blocks).** Consider a *start* of one of two kinds:
+ (S0) a cut f = e_i (or f = 0) with f ≥ B + ρ. Put C_s = ∅, start(M) = f, cap_s = 0, L = the blocks before f;
+ (S1) a block C_s = (f1, f2] with f1 < B + ρ, containing ≥ ρk vertices z with f1 + d^−_{C_s}(z) ≥ B + ρ. Put start(M) = f2, cap_s = min{f2 − f1, f2 − B} − ξ, L = the blocks before f1;
+and an *end* of one of two kinds:
+ (E0) a cut e with e ≤ N − A − ρ. Put C_e = ∅, end(M) = e, cap_e = 0, R = the blocks after e;
+ (E1) a block C_e = (e1, e2] with e2 > N − A − ρ, containing ≥ ρk vertices z with (N − e2) + d^+_{C_e}(z) ≥ A + ρ. Put end(M) = e1, cap_e = min{e2, N − A} − e1 − ξ, R = the blocks after e2.
+Let start(M) ≤ end(M), let M be the union of the blocks between, and assume cap_s^+ + (|M| − ξ)^+ + cap_e^+ ≥ m. Then T ⊆ G.
+*(So C_s ≠ C_e, and L, C_s, M, C_e, R are disjoint and in this order.)*
+
+*Proof.* Choose m_s ≤ cap_s^+, m_m ≤ (|M| − ξ)^+, m_e ≤ cap_e^+ with sum m, and the classes of §2. Choose reserves Res_s ⊆ C_s, Res_e ⊆ C_e by Lemma 3.
+
+*Class m.* T[class m] is a forest with O(√n) components and excess O(√n); by (B2) it embeds in the typical vertices of M (≥ |M| − 2λN).
+
+*Joints of class e, s.* Let Z_e be the set of good z ∈ C_e \ Res_e with (N − e2) + d^+_{C_e}(z) ≥ A + ρ; |Z_e| ≥ ρk/2. Embed the forest T[E ∩ class e] in G[Z_e] (B3). Dually use Z_s for class s.
+
+*Leaves.* Now all vertices carrying T-leaves are embedded. Attach the out-leaves one by one in R ∪ C_e, avoiding Res_e and the images so far, and taking a vertex of R whenever possible. In (E1): a vertex in Z_e has ≥ A + ρ − λN out-neighbours in R ∪ C_e; a vertex of class s or m is typical and in an earlier block, so it has
+≥ (N − e1) − λN ≥ A + ρ − λN of them (since C_e contains some z ∈ Z_e). As only A out-leaves are attached and |Res_e| + |E| ≤ ξk/5, this never fails. Vertices of C_e are used only when ≥ |R| − λN of R are used, so at most max{0, A − (N − e2) + λN} of them.
+In (E0), |R| ≥ A + ρ and all images are typical and before R. In-leaves are attached dually in L ∪ C_s, using at most max{0, B − f1 + λN} vertices of C_s. Since C_s ≠ C_e, the two processes do not interfere.
+
+*Long paths.* Let W_e be the set of unused good vertices of C_e \ Res_e. Then |W_e| ≥ |C_e| − max{0, A − N + e2} − ξk/2 ≥ cap_e + ξk/2 ≥ m_e + ξk/2 (if m_e > 0). Consider a long path Q from joint J to joint J' (with arcs j → Q → j').
+ If J, J' have class e: request (φ(j), φ(j'), |Q|) in C_e. If J has class m and J' class e: Q = Q_m Q_e, Q_m is embedded with class m, its last vertex d is mapped to a typical vertex of M, which has ≥ |C_e| − λN ≥ 4ηN out-neighbours in C_e: request (φ(d), φ(j'), |Q_e|) in C_e.
+ Classes s, s and s, m are dual. If J has class s and J' class e: Q = Q_s Q_m Q_e; if Q_m ≠ ∅ make one request in C_s and one in C_e as before. If Q_m = ∅, map the first vertex of Q_e to an unused good vertex h ∈ C_e \ Res_e and make the requests (φ(j), h, |Q_s|) in C_s and (h, φ(j'), |Q_e| − 1) in C_e.
+ All request lengths are ≥ 3Λ − 1 ≥ Λ, there are O(√n) of them, and their sum in C_e is ≤ m_e + O(√n) ≤ |W_e| (remove the O(√n) vertices h from W_e). Lemma 4 in C_e and in C_s completes the embedding. ∎
+
+**Lemma 6 (one block).** Let C = (f1, f2] be a block with f1 < B + ρ and f2 > N − A − ρ which contains ≥ ρk vertices z with f1 + d^−_C(z) ≥ B + ρ, and ≥ ρk vertices z with (N − f2) + d^+_C(z) ≥ A + ρ. Then T ⊆ G.
+*Proof.* Let L, R be the unions of the blocks before and after C, |L| = f1, |R| = N − f2. Put a0 = A + ρ/2 − |R|, b0 = B + ρ/2 − |L|, and let 𝒢 = {z ∈ C : d^+_C(z) ≥ a0, d^−_C(z) ≥ b0}. Then |𝒢| ≥ ρk: if a0 ≤ 0 or b0 ≤ 0 this is a hypothesis. If both are positive,
+at most 2a0 + 2b0 + O(1/k) = 2(k + ρ) − 2(N − |C|) (units of k) vertices of C are not in 𝒢, and |C| − 2 − 2ρ + 2N − 2|C| ≥ N − 2 − 2ρ ≥ m − 3ρ ≥ ρ.
+Split the range of d^+_C into intervals of length ρk/100; one of them contains the values of ≥ ρ²k/(200(C+3)) vertices of 𝒢. Let Z be the set of good ones among them outside Res; |Z| ≥ ρ²k/(400(C+3)) (as ξ = ρ²/(10^4(C+3))). Embed T[E] in G[Z] (B3).
+
+*Leaves.* Attach out-leaves in R and in-leaves in L as long as possible. Every z ∈ Z misses ≤ λN vertices of each, so the remaining demands total at most a2 = max{0, A − |R| + λN} (out) and b2 = max{0, B − |L| + λN} (in). Place them in C' = C \ (Res ∪ φ(E)) by Hall's theorem. Let S be a set of pairs (v, ±).
+Only + pairs: d^+_{C'}(v) ≥ a0 − ξ ≥ a2 if a2 > 0. Only − pairs: the same. S contains (v,+) and (v',−): if a2 = 0 or b2 = 0 the previous bound suffices. Otherwise a2 + b2 = k − N + |C| + 2λN. The vertices of C outside N^+(v) ∪ N^−(v') are in {v, v'} ∪ (N^−(v) ∩ N^+(v')), and
+min{d^−_C(v), d^+_C(v')} ≤ (|C| − 1 − d^+_C(v) + d^+_C(v'))/2 ≤ |C|/2 + ρk/200. So |N(S) ∩ C'| ≥ |C|/2 − ρ − ξ, and |C|/2 − ρ − ξ − a2 − b2 ≥ N − k − |C|/2 − ρ − 2ξ ≥ N/2 − k − 2ρ ≥ m/2 − 3ρ > 0. So Hall's condition holds.
+
+*Long paths.* The number of unused good vertices of C \ Res is ≥ |C| − a2 − b2 − ξ. If a2, b2 > 0 this is ≥ N − k − 2ξ ≥ m + k/2. If a2 = 0 < b2 it is ≥ N − |R| − B − 2ξ ≥ N − A − ρ − B − 2ξ ≥ m + k/2 (as f2 > N − A − ρ); a2 > 0 = b2 is dual; if a2 = b2 = 0 it is ≥ N − A − B − 3ρ ≥ m + k/2.
+All long paths are requests in C (their joints are at good vertices), and Lemma 4 applies. ∎
+
+## 4. The structure
+
+**Proposition 7.** Let γ be as in §2, n large, T ⊄ G. Then there are disjoint X, Q0, Y ⊆ V(G) such that, with γ' = 100√γ (units of k):
+(H1) they miss ≤ γ' vertices; ||X| − 2A| ≤ γ'; ||Q0| − m| ≤ γ'; in case (ii) ||Y| − 2B| ≤ γ'; in case (i) Y = ∅;
+(H2) d^±_X(v) ≥ A − γ' and d^+(v) ≤ A + γ' for v ∈ X; in case (ii) d^±_Y(v) ≥ B − γ' and d^−(v) ≤ B + γ' for v ∈ Y;
+(H3) every vertex has ≤ γ' exceptions to Y ⇒ Q0 ⇒ X, Y ⇒ X, in either direction.
+
+*Proof.* Take the blocks of Lemma 1.
+
+**Failure facts.** *(End)* Let C = (e1, e2] be a block with e2 > N − A − ρ for which (E1) fails. Then all but < ρk vertices of C have d^+_C < A + ρ − (N − e2). By the bound "at most 2d + 1 vertices have out-degree ≤ d", e2 − e1 − ρ ≤ 2(A + ρ − N + e2) + O(1/k), i.e.
+(4.1) e1 + e2 ≥ 2N − 2A − 4ρ.
+*(Start)* Dually, let C = (f1, f2] have f1 < B + ρ and let (S1) fail. Then all but < ρk vertices have d^−_C < B + ρ − f1 and (4.2) f1 + f2 ≤ 2B + 4ρ.
+
+**Step a.** Let C_i = (f1, f2] be the block containing position B + γ (f1 < B + γ ≤ f2).
+Suppose the start is OK: f1 ≥ B + ρ (then use (S0) with f = f1) or (S1) holds for C_i. Put σ = f1 in the first case, σ = max{f1, B} in the second; σ ≤ B + γ in both. So start(M) − cap_s ≤ σ + ξ. Let C_j = (e1, e2] be the block containing position m + B + 2γ; j ≥ i.
+If e2 ≤ N − A − ρ use (E0) with e = e2; if (E1) holds for C_j, use it; end(M) + cap_e ≥ min{e2, N − A} − ξ ≥ m + B + 2γ − ξ, since N − A = m + A + 2B − O(1/k) ≥ m + B + 2γ. The total capacity is ≥ m + γ − 3ξ ≥ m. If the start is (S1), the end is (E1) and i = j, Lemma 6 applies; in all other
+combinations Lemma 5 applies (if i = j, M is empty for (S0)+(E1) and (S1)+(E0), and M = C_i for (S0)+(E0)). So T ⊆ G, a contradiction. Hence, if the start is OK, the end fails: e2 > N − A − ρ and (4.1).
+
+ *Case (i).* The start is always OK: otherwise (4.2) and f2 ≥ B + γ give f1 ≤ B + 4ρ − γ ≤ γ/8 + γ/2 − γ < 0. So (4.1) holds for C_j. With e2 ≤ N: e1 ≥ N − 2A − 4ρ ≥ m + 2B − 5ρ; also e1 ≤ m + B + 2γ, so e2 ≥ 2N − 2A − 4ρ − e1 ≥ N + (m + 2B) − (m + B + 2γ) − 5ρ ≥ N − 3γ.
+ Let X' = C_j, Q' = the blocks before C_j, Y' = ∅.
+
+ *Case (ii).* If the start is OK, then m + 2B − 5ρ ≤ e1 ≤ m + B + 2γ, so B ≤ 3γ, a contradiction. So the start fails: f1 < B + ρ and (4.2). **Step b.** Put f = f2; B + γ ≤ f ≤ 2B + 4ρ. Use (S0) with the cut f, and let C_j = (e1, e2] be the block containing position
+ f + m + γ ≤ m + 2B + 2γ ≤ N − A − ρ (as A ≥ k/2). So j > i. If e2 ≤ N − A − ρ (E0), or (E1) holds for C_j, then the capacity is ≥ m + γ − 3ξ ≥ m and Lemma 5 gives T ⊆ G. So (4.1) holds: e1 ≥ m + 2B − 5ρ, and e1 ≤ f + m + γ gives f ≥ 2B − 2γ, f1 ≤ 2B + 4ρ − f ≤ 3γ;
+ e1 ≤ m + 2B + 2γ gives e2 ≥ 2N − 2A − 4ρ − e1 ≥ N − 3γ. Let Y' = C_i, X' = C_j, Q' = the blocks between.
+
+**Cleaning.** X', Q', Y' miss ≤ 6γ vertices. |X'| = e2 − e1 ∈ [2A − 6γ, 2A + 3γ], | |Q'| − m | ≤ 6γ, and in case (ii) |Y'| = f − f1 ∈ [2B − 5γ, 2B + γ]. All but ρk vertices of X' have d^+_{X'} ≤ A + ρ. The sum of d^+_{X'} over X' is ≥ |X'|(A − 3γ − O(1/k)); the < ρk exceptional vertices contribute ≤ ρ|X'|k. So
+the sum of (A + ρ − d^+_{X'}) over the others is ≤ |X'|·4γk, and ≤ 4√γ|X'| ≤ 12√γ k vertices have d^+_{X'} < A + ρ − √γ. For the rest, d^−_{X'} = |X'| − 1 − d^+_{X'} ≥ A − 8γ. Delete these exceptional vertices and the non-typical ones, < 13√γ k altogether, from X'; do the dual for Y' (case (ii));
+delete the non-typical vertices from Q'. The degrees inside X fall by ≤ 13√γ, d^+(v) ≤ A + ρ + λN + 3γ for v ∈ X, and (H1)–(H3) hold with γ' = 100√γ. ∎
+
+---
+# Part II. (D1) and (D2)
+
+## 5. Moving an up-closed set into X
+
+Let θ > 0; we may assume θ ≤ min(β, 1)/100. Let ε = θ/10, δ = δ(ε) from (R), δ' = min(δε/2, θ/10), g = δ'/1000, g0 = gδ'/2. Assume (H1)–(H3) with γ' ≤ g0/10^4, and one of: **(i)** Y = ∅ and B ≤ γ'; **(ii)** B ≥ 10γ'. Always A ≥ θ.
+Call U ⊆ K *up-closed* if every out-neighbour in K of a vertex of U is in U. An up-closed set of size ≥ r contains one of size r (delete vertices without in-neighbour in the set one at a time).
+For x ∈ K let Anc[x] consist of x and its ancestors in K. K \ Anc[x] is up-closed.
+
+In case (i) let T^- be K with all in-leaves of T; in case (ii) T^- = K. For D ⊆ K let D^- be D with the in-leaves at D in T^-.
+
+**Lemma 8.** Let U ⊆ K be up-closed, D = K \ U, g0k ≤ |U| ≤ gk, and x* ∈ U. Let P^+ ⊆ X ∩ N^+(v), P^− ⊆ X ∩ N^−(v) with v ∈ X, |P^±| ≥ θk/50. Then T^- has an embedding φ in G with φ(x*) = v, φ(U^- \ {x*}) ⊆ P^+ ∪ P^−, φ(D^-) ⊆ Q0.
+*Proof.* All arcs between D^- and U^- go from D^- to U^- . An up-closed set meets each long path of (P) in a final segment, so there are O(√n) such arcs, and the components ("pieces") of T^-[D^-] and T^-[U^- \ {x*}] number ≤ O(√n) + |T^- \ K| ≤ 2γ'k; the total excess of T^- is ≤ p + γ'k + O(1).
+So any piece J embeds in any set of size |J| + 3000γ'k by (B2). Put x* at v and embed the pieces outwards from x*. A piece J ⊆ U^- joined to x* goes into P^σ, σ the sign of the arc; a piece J ⊆ U^- joined to an embedded d ∈ D^- goes into P^− ∩ N^+(φ(d)); a piece J ⊆ D^- is joined to an embedded
+vertex r ∈ U^- by an arc towards r, and goes into Q0 ∩ N^−(φ(r)). (Every piece is joined to exactly one already embedded vertex, and two pieces inside D^-, or inside U^- \ {x*}, are not adjacent.) By (H3) at most γ'k vertices are lost by the neighbourhood condition. Room in P^±: θ/50 − γ' − |U^-| ≥ |U^-| + 3000γ',
+as |U^-| ≤ g + γ' ≤ θ/5000. Room in Q0: |Q0| − γ' ≥ m − 2γ' ≥ |D^-| + 3000γ', because |D^-| ≤ m − g0 + γ'. ∎
+
+**Leaves.** In the situation of Lemma 8 the remaining leaves are: all out-leaves, to be placed in X \ φ(U^-); in case (ii) all in-leaves, to be placed in Y. The in-leaves are no problem: each vertex of Q0 ∪ X has ≥ |Y| − γ' ≥ 2B − 2γ' ≥ B in-neighbours in Y, all unused. For the out-leaves use Hall's theorem: for a set S ⊆ K of vertices
+with out-leaves, we need |N^+(φ(S)) ∩ X \ φ(U^-)| ≥ Σ_{S} a_v. If S contains a vertex of D, the left side is ≥ |X| − γ' − (g + γ') ≥ 2A − 2θ/10 ≥ A. If S ⊆ U is non-empty, it is ≥ A − γ' − (g + γ') ≥ A − 2g by (H2). So
+
+(5.1) T ⊆ G if, for every non-empty S ⊆ U, Σ_S a_v ≤ A − δ' or |N^+_X(φ(S))| ≥ A + 2g.
+
+**Proposition 9.** If T ⊄ G there is x ∈ K with a_x ≥ A − θk, and all but ≤ θk vertices of K are in Anc[x].
+*Proof.* *(1) Every up-closed U ⊆ K with |U| ≥ g0k has Σ_U a_v > A − δ'k.* Otherwise take such U with |U| = ⌈g0k⌉, any x* ∈ U, any v ∈ X of semidegree ≥ |X|/5 in X, P^± = N^±(v) ∩ X (≥ (2A − γ')/5 ≥ θ/50). Lemma 8 and (5.1) give T ⊆ G.
+
+*(2)* Let Σ = {v ∈ K : a_v ≥ δ'k}. By (R), at most εk + (2/δ)δ'k ≤ 2εk out-leaves are not at Σ; as A ≥ θk > 2εk, Σ ≠ ∅. Also |Σ| ≤ 1/δ'. For x ∈ Σ the up-closed set K \ Anc[x] has out-demand ≤ A − a_x ≤ A − δ'k, so by (1) |K \ Anc[x]| < g0k ≤ θk.
+
+*(3) |Σ| = 1.* Suppose |Σ| ≥ 2. The set U1 = Σ ∪ ⋃_{x∈Σ}(K \ Anc[x]) is up-closed (out-neighbours of x are not in Anc[x]) and |U1| ≤ (g0k + 1)/δ' ≤ gk. Enlarge U1 to an up-closed U with |U| = ⌊gk⌋ (add vertices all of whose out-neighbours in K are already in the set). Let x* ∈ Σ.
+As in Lemma 4 of regime_s.txt, take v ∈ X of semidegree ≥ |X|/5 in X, F^± = N^±(v) ∩ X, and let P^± be the set of z ∈ F^± with semidegree ≥ |F^±|/5 inside F^±; |P^±| ≥ |X|/25 − 2 ≥ θk/50. Apply Lemma 8. For z ∈ φ(U) \ {v} the proof of Lemma 4 of regime_s.txt, inside G[X], gives
+|N^+_X(v) ∪ N^+_X(z)| ≥ min{d^+_X(v), d^+_X(z)} + |X|/25 ≥ A − γ' + (2A − γ')/25 ≥ A + 2g.
+Check (5.1): S = {x*}: a_{x*} ≤ A − δ'k since another vertex of Σ has ≥ δ'k out-leaves. x* ∉ S: Σ_S a_v ≤ A − a_{x*} ≤ A − δ'k. x* ∈ S, |S| ≥ 2: the union bound. (In case (i) the vertices of U^- \ U carry no leaves.) So T ⊆ G, a contradiction.
+
+So Σ = {x}, a_x ≥ A − 2εk ≥ A − θk, and |K \ Anc[x]| ≤ θk by (2). ∎
+
+In case (ii) with B ≥ θ the hypotheses are self-dual, and the dual of Proposition 9 gives y ∈ K with b_y ≥ B − θk and all but ≤ θk vertices of K equal to y or descendants of y.
+
+## 6. Proof of Theorem D
+
+Let θ be given. Put θ1 = min{θ, β, 1}/100 and define g0 from θ1 (in place of θ) as in §5. Let γ1 satisfy 100√γ1 ≤ g0/10^4 and γ1 ≤ min{β, 1}/100. Let μ = γ1/8. By duality B ≤ A; then A ≥ k/2.
+ * If B ≤ μk: apply Proposition 7 with γ = γ1, case (i). Here B ≤ γ1k/8 ≤ γ'k with γ' = 100√γ1.
+ * If B > μk: let γ2 = min{γ1, μ/100, (μ/1000)²}. Then B ≥ 100γ2k, γ' = 100√γ2 ≤ μ/10, so B ≥ 10γ'k, and γ' ≤ g0/10^4. Apply Proposition 7 with γ = γ2, case (ii).
+
+In both cases (H1)–(H3) hold with γ' ≤ θ1/10, and the hypotheses of §5 hold for θ1.
+
+ * **(D1), (D2) for x.** Proposition 9, as A ≥ k/2 ≥ θ1k; the errors are ≤ θ1k ≤ θk.
+ * **(D1), (D2) for y, if B ≥ θk.** Then B > μk, so we are in case (ii), and B ≥ θ1k; use the dual of Proposition 9.
+ * **(D3).** A ≥ k/2. If θ > 1/2, prove (D3) with 1/2 in place of θ first; then, whenever A < θk or B < θk, absorb X or Y into Q0 as below. So let θ ≤ 1/2; then A ≥ θk and X is not emptied. If B ≥ θk, the sets X, Q0, Y of Proposition 7 satisfy (D3), with all errors ≤ γ'k ≤ θk. If B < θk, (D3) asks for Y = ∅: replace Q0 by Q0 ∪ Y and Y by ∅.
+   No vertices are lost, and each vertex of the new Q0 has ≥ |X| − γ'k out-neighbours in X by (H3); the conditions involving Y are void. ((D3) contains no condition on |Q0| or on arcs inside Q0.)
+
+The case A < B is dual. ∎
+
+**Combination with Theorem E.** Theorem D is proved in the form stated in regime_l_plan.txt, for every θ > 0, so D and Theorem E (endgame.txt) give: for all C, K0, β there is n0 such that T ⊆ G for all T, G in the setting with n ≥ n0.
+So regime L is closed, subject to the citations of the two files and to the reduction that supplies the setting (reduction.txt), which rests on the unrefereed preprint [LG].
+
+## 7. Test cases
+
+* *Transitive G.* All blocks have < 3ηN vertices (a larger interval has a cut violating (★)), so (S0) and (E0) always apply and T ⊆ G.
+* *G regular with one block.* Lemma 6 applies: f1 = 0, f2 = N, and all degrees are about N/2 = m/2 + k ≥ max{A, B} + ρ.
+* *G = Q0 ⇒ X, |Q0| ≈ m, X regular of order ≈ 2A, B = 0.* The block X has e1 + e2 ≈ 2N − 2A, so (E1) fails and Proposition 7 returns the structure. If K has a linear set of non-ancestors of x, or two centres at the end of K,
+  Proposition 9 embeds T by moving g0k or gk vertices of K into X.

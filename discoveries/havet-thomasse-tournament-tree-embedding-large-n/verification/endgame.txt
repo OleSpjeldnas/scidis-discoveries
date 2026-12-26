@@ -1,0 +1,168 @@
+# Statement E (exact endgame of regime L): proof
+
+**Theorem E.** For all C, K0 ≥ 1 and β > 0 there are θ > 0 and n0 such that for n ≥ n0: if T (n vertices, k leaves, n ≤ Ck, m = n − k ≥ βk,
+at most K0√n vertices carrying leaves) and a tournament G on N = 2k + m − 1 vertices satisfy (D1)–(D3) of regime_l_plan.txt, then T ⊆ G.
+
+## Summary
+
+
+
+Results used as black boxes (not re-proved, stated as quoted in arXiv:2612.28847 = [LG]):
+* **(B1)** [LG, Theorem 1.1]: an absolute constant C1 with u(U) ≤ |U| + k' − 2 for every oriented tree U with k' ≥ 2 leaves and |U| ≥ C1k'. (Preprint.)
+* **(B2)** [BM, arXiv:2103.06229], with the forest form in [LG, §2]: u(F) ≤ |F| + 500(exc(F) + 2), where exc(F) = Σ(d_F(v) − 2)^+.
+* **(B3)** u(F) ≤ 3|F| for oriented forests F.
+
+Key steps:
+* If θk ≤ A but A is only a small multiple of θk, the errors in (D3) are not small compared with A. So two scales are used: a one-sided case (one of A, B is tiny) and a two-sided case (§1).
+* If x and y both exist, no bad vertex survives: if both the placement of x at u and that of y at u fail, then Q0 is almost empty, contradicting m ≥ βk (§4).
+  Deleting bad vertices by an arc count is needed only in the one-sided case.
+* The bare-path structure is not taken from reduction.txt; what is needed follows from (D2) and p ≤ K0√n (§3).
+
+## 0. Notation
+
+As in regime_s.txt §0: K is the core, a_v, b_v the numbers of out- and in-leaves at v, A = Σa_v, B = Σb_v, A + B = k. A *T-leaf* is a leaf of T. p ≤ K0√n is the number of vertices of K
+carrying a T-leaf. *Dual* means reversing all arcs. d^+(v) + d^−(v) = 2k + m − 2 in G. "Ancestor" and "descendant" refer to directed paths in T.
+
+**(0.1)** If P is a non-empty subtree of K, each component of K − P contains a vertex with a T-leaf (regime_s.txt (0.1)) and a leaf of K (if it is a single vertex, that vertex; otherwise one of its two or more leaves is not
+the end of the joining edge). Every leaf of K carries a T-leaf, so K has ≤ p leaves and every v ∈ K has K-degree ≤ p.
+
+**(0.2)** In a tournament at most 2d + 1 vertices have out-degree ≤ d. If W is a set of vertices, at least |W|/5 − 2 vertices of W have in- and out-degree ≥ |W|/5 inside W.
+
+## 1. Constants, the two cases, and a self-dual structure
+
+For ζ ∈ (0, 1/2] put τ = min(ζ, β)/100, σ = τ/100, ε(ζ) = min{σ/10^5, β/(10C1)}. Let ζ1 = 1/2, ε1 = ε(ζ1), ζ2 = ε1/10, ε2 = ε(ζ2), and let θ be so small that
+θ ≤ ε2/10 and 4(C+4)√θ ≤ ε2/2. Then n0 is taken large; in particular p ≤ K0√n ≤ εk below, and additive constants are absorbed.
+
+**Cleaning.** Let X, Q0, Y be as in (D3), and |Q0| + |X| + |Y| ≤ N ≤ (C+2)k. By (D3) each vertex of Q0 ∪ Y has at most θk non-out-neighbours in X, and each vertex of Q0 has at most θk non-in-neighbours in Y.
+So all but ≤ √θ(|Q0| + |Y|) vertices of X have ≤ √θk non-in-neighbours in Q0 and ≤ 2√θk in Q0 ∪ Y in total (Markov with threshold √θk on each part; the loss is √θ|Q0| + √θ|Y|), and all but ≤ √θ|Q0| vertices of Y have ≤ √θk
+non-out-neighbours in Q0. Delete the exceptional vertices, at most (C+2)√θk from each of X and Y.
+
+**Two-sided case: A, B ≥ ζ2k.** Put ζ = ζ2, ε = ε2. **One-sided case: B < ζ2k or A < ζ2k.** By duality B < ζ2k; put ζ = ζ1 = 1/2, ε = ε1, and replace Y by ∅ (we lose ≤ 2B + θk ≤ 3ζ2k vertices).
+As ζ2 ≥ θ and A ≥ (1 − ζ2)k ≥ θk, x exists in both cases, y exists in the two-sided case; in the one-sided case we do not use y even if it exists. In both cases, with the ε of the case:
+
+(H1) X, Q0, Y are disjoint and miss ≤ εk vertices; | |X| − 2A | ≤ εk; | |Y| − 2B | ≤ εk (two-sided), Y = ∅ and B ≤ εk (one-sided). As N − 2A − 2B = m − 1, | |Q0| − m | ≤ 4εk.
+(H2) d^±_X(v) ≥ A − εk for v ∈ X; d^±_Y(v) ≥ B − εk for v ∈ Y.
+(H3) All but ≤ εk of the arcs at any vertex to another part go in the direction Y → Q0 → X, Y → X. (For v ∈ X: ≤ εk vertices of Q0 ∪ Y are not in-neighbours; for v ∈ Q0: ≤ εk of X are not out-neighbours, ≤ εk of Y are not in-neighbours; for
+v ∈ Y: ≤ εk of Q0 ∪ X are not out-neighbours.)
+(H4) a := a_x ≥ A − εk; all but ≤ εk vertices of K are ancestors of x or x. Two-sided: b := b_y ≥ B − εk; all but ≤ εk vertices of K are descendants of y or y.
+(H5) A ≥ ζk; two-sided: B ≥ ζk. p ≤ εk. ζ ≥ 100τ, β ≥ 100τ, τ = 100σ, σ ≥ 10^5ε, ε ≤ β/(10C1).
+
+In the two-sided case (H1)–(H5) are self-dual (x ↔ y, X ↔ Y, A ↔ B).
+
+*Two-sided: y is a proper ancestor of x.* At least m − 2εk ≥ 2 vertices w satisfy (y = w or y ⇝ w) and (w = x or w ⇝ x). If x = y this forces w = x since T has no directed cycle. So x ≠ y and y ⇝ x.
+
+Let c^+ be the number of out-neighbours of x in K, and in the two-sided case c^− the number of in-neighbours of y in K; in the one-sided case put b = 0, c^− = 0. Put c = c^+ + c^−, ℓ = k − a − b. Then ℓ ≤ 2εk
+(one-sided: ℓ = (A − a) + B). The *out-components at x* are the components of K − x at out-neighbours of x together with their T-leaves; the *in-components at y* are defined dually. They are c disjoint sets, each has a T-leaf (not an out-leaf at x nor an in-leaf at y), so
+
+(1.1) ℓ ≥ c.
+
+Vertices of K in out-components at x are not ancestors of x. So all out-components at x together have ≤ εk + ℓ ≤ 3εk vertices. Dually for y.
+
+## 2. The set Q and the tree T°
+
+Let X1 = {v : d^+(v) ≤ a + c^+ − 1}, |X1| = 2(a + c^+) − 1 − g1, g1 ≥ 0 by (0.2). Two-sided: Y1 = {v : d^−(v) ≤ b + c^− − 1}, |Y1| = 2(b + c^−) − 1 − g2, g2 ≥ 0; it is disjoint from X1 because d^+ + d^− = 2k + m − 2 > k.
+Q is the complement of X1 ∪ Y1 (of X1 if one-sided). Then
+
+(2.1) two-sided: |Q| = m + 1 + 2(ℓ − c) + g1 + g2;  one-sided: |Q| = 2k + m − 1 − 2(a + c^+) + 1 + g1 = m + 2(ℓ − c) + g1.
+
+Let **T°** be T minus the out-leaves at x, the out-components at x, and (two-sided) the in-leaves at y and the in-components at y. T° is a tree containing x (and y). It has ≤ m − c vertices of K (each removed component contains
+a vertex of K) and ≤ ℓ − c T-leaves. A vertex of K in T° other than x, y has the same degree as in T, so T° has at most ℓ − c + 2 leaves (two-sided), ℓ − c + 1 (one-sided). Also |T°| ≥ m − 2εk ≥ βk/2 ≥ C1(2εk + 2). By (B1)
+
+(2.2) two-sided: u(T°) ≤ (m + ℓ − 2c) + (ℓ − c + 2) − 2 ≤ m + 2(ℓ − c) < |Q|;  one-sided: u(T°) ≤ m + 2(ℓ − c) − 1 < |Q| − g1.
+
+For u ∈ V(G) put i(u) = |N^−(u) ∩ X| and o(u) = |N^+(u) ∩ Y|.
+
+**Lemma 1 (finish).** Let Q' ⊆ Q \ (X ∪ Y) with |Q'| ≥ u(T°), i(u) < τk for all u ∈ Q', and in the two-sided case o(u) < τk for all u ∈ Q'. Then T ⊆ G.
+*Proof.* Embed T° in G[Q'], x at u, y at v. N^+(u) ∩ X has ≥ |X| − τk − 1 ≥ 2A − 2τk vertices, all unused. Embed the out-components at x there (≤ 3εk vertices, (B3), one by one). At least 2A − 2τk − 3εk ≥ A ≥ a
+vertices remain, for the out-leaves at x. Two-sided: do the same for y in N^−(v) ∩ Y, which is disjoint from X. ∎
+
+So it remains to deal with u ∈ Q having i(u) ≥ τk or o(u) ≥ τk.
+
+## 3. Cutting T and embedding it in Q0 ∪ X
+
+Let **T¹** be T minus the out-leaves at x, the out-components at x, and the in-leaves at y (two-sided). The in-components at y stay. T¹ is a tree, all neighbours of x in T¹ are in-neighbours, and
+m − εk ≤ m1 := |T¹| ≤ m + ℓ ≤ m + 2εk. It has at most ℓ + 2 leaves, so exc(T¹) ≤ ℓ ≤ 2εk.
+Let U* be the set of in-neighbours of x in T¹ and all their descendants in T¹ (so x ∈ U*).
+
+**Lemma 2 (cut).** |U*| ≤ 5εk, and for each integer r with 5εk ≤ r ≤ m1 there is a partition V(T¹) = D ∪ R with |R| = r, U* ⊆ R, every arc between D and R going from D to R, and such that
+the components of T¹[D] and of T¹[R \ {x}] ("pieces") number ≤ 7εk altogether.
+*Proof.* If v → x and v ⇝ w, w an ancestor of x, then w = v, because the directed path from v to x is unique. So U* consists of x, in-neighbours of x in K (≤ p), non-ancestors of x in K (≤ εk) and T-leaves (≤ ℓ).
+Let I be the set of ancestors of x in K that are not in-neighbours of x. Each v ∈ I has exactly one out-neighbour that is x or an ancestor of x. All in-neighbours in K of v ∈ I are in I (w → v with w → x would close a cycle in the underlying tree).
+So each component of T[I] is an in-arborescence and its sources have no in-neighbour in K. Such a source s is a leaf of K, or has a branch in K not containing x, and this branch contains a leaf of K. The branches of distinct sources are disjoint
+and contain no other source in I (a directed path from such a source to x would enter s). So there are ≤ p sources. Following from each source the unique out-arc inside I until an already covered vertex partitions I into ≤ p directed paths.
+Take these paths and all other vertices of T¹ as single vertices as *nodes*; there are ≤ p + (1 + p + εk + ℓ) ≤ 6εk nodes.
+U* is a union of single-vertex nodes. Contracting the nodes (connected sets) gives an oriented tree, which is acyclic. Order the nodes topologically with the nodes of U* (closed under descendants) last, and list the vertices of T¹ accordingly, path nodes in path order.
+Every arc of T¹ goes forward in the list. Let R be the last r vertices. At most one node is cut, into two directed paths, so D and R \ {x} are unions of ≤ 6εk + 1 connected sets. ∎
+
+**Lemma 3.** Let u ∈ V(G), let D, R be as in Lemma 2, S_X ⊆ X ∩ N^−(u), S_Q ⊆ Q0 \ {u}, |S_X| ≥ |R| + 10^4εk, and |S_Q| ≥ |D| + 10^4εk or D = ∅. Then T¹ has an embedding φ with φ(x) = u,
+φ(R \ {x}) ⊆ S_X, φ(D) ⊆ S_Q.
+*Proof.* Put x at u. Each component of T¹ − x contains one neighbour of x; it is an in-neighbour, so it lies in U* ⊆ R. Embed the pieces of this component outwards from the piece containing that neighbour.
+That first piece goes into the unused part of S_X ⊆ N^−(u). A later piece J is joined to the pieces already embedded by one arc. If J ⊆ R, the arc comes from some d ∈ D, φ(d) ∈ Q0, and we embed J in the unused part of S_X ∩ N^+(φ(d));
+if J ⊆ D, the arc goes to some r ∈ R, φ(r) ∈ X, and we embed J in the unused part of S_Q ∩ N^−(φ(r)). By (H3) this set has at least |J| + 10^4εk − εk vertices, and by (B2) |J| + 500(exc(J) + 2) ≤ |J| + 500(2εk + 2) suffices. ∎
+
+## 4. Placing x at u
+
+**Lemma 4.** Let d^+(u) ≥ a + c^+ and i := i(u) ≥ τk. Put q^+ = |N^+(u) ∩ Q0|, q^− = |N^−(u) ∩ Q0|, o = o(u) (o = 0 if one-sided). Then T ⊆ G, or
+* (two-sided) i − q^+ ≥ A + B − 2σk and o ≥ B − 10εk;
+* (one-sided) i ≥ |X| − τk − 1.
+
+*Proof.* Let F = N^+(u), F^− = N^−(u). Let r = min{⌊i − σk⌋, m1}, which is ≥ 5εk, and take D, R from Lemma 2; D = ∅ if r = m1. Let O be a set of at most 3εk vertices, to be avoided
+(images of the out-components at x if these are embedded first). Put S_X = (X ∩ F^−) \ O; |S_X| ≥ i − 3εk ≥ r + 10^4εk.
+If D ≠ ∅, then d := |D| ≤ m1 − i + σk + 1 ≤ m − (τ − 2σ)k, and |Q0| ≥ m − 4εk, so we can choose S_Q ⊆ Q0 \ (O ∪ {u}) with |S_Q| = ⌈d + 10^4εk⌉, containing as few vertices of F as possible. Then
+|S_Q ∩ F| ≤ max{0, d + 10^4εk + 1 − (q^− − 3εk)}, and q^− ≥ m − 4εk − 1 − q^+, so
+
+(4.1) |S_Q ∩ F| ≤ U, where U := max{0, q^+ − i + 2σk} if D ≠ ∅ and U := 0 if D = ∅. (U does not depend on O.)
+
+Lemma 3 gives an embedding of T¹ with x at u, using at most U vertices of F.
+In the two-sided case φ(y) ∈ Q0 ∪ X, as y ≠ x; so at least |Y| − εk vertices of Y are in-neighbours of φ(y), and T¹ uses no vertex of Y. If at most 3εk vertices of Y are used by the out-components at x, then ≥ 2B − 6εk ≥ b
+in-neighbours of φ(y) in Y are free, of which ≥ 2B − o − 6εk are not in F. So we can attach the b in-leaves at y using at most
+
+(4.2) U' := max{0, o − B + 10εk}  vertices of F (U' := 0 if one-sided).
+
+**(L) If |F| − U − U' ≥ a + σk then T ⊆ G.** Take O = ∅ and embed T¹. Then ≥ a + σk vertices of F are free; embed the out-components at x (≤ 3εk vertices) one by one inside the free part of F (B3). Attach the in-leaves at y as above.
+At least a + σk − 3εk ≥ a vertices of F remain, for the out-leaves at x.
+
+We use |F| ≥ (|X| − i − 1) + q^+ + o ≥ 2A − 2εk − i + q^+ + o, and U' ≤ o (two-sided B ≥ ζk ≥ 10εk).
+
+*(α) U > 0.* By definition q^+ − U = i − 2σk, so |F| − U − U' ≥ 2A − 2εk − 2σk ≥ a + σk, as A ≥ ζk ≥ 100τk. (L) applies.
+
+*(β) U = 0, U' > 0* (two-sided). Then o > B − 10εk and |F| − U' ≥ 2A − 2εk − i + q^+ + B − 10εk. So (L) applies unless i − q^+ > 2A + B − a − σk − 12εk ≥ A + B − 2σk. This is the first exception.
+
+*(γ) U = U' = 0 and |F| ≥ a + σk.* (L) applies.
+
+*(δ) U = U' = 0 and a + c^+ ≤ |F| < a + σk.* Here we use only c^+ vertices of F for K. Call r ∈ F *useful* if |N^+(r) ∩ F^−| ≥ τk/2 and |N^−(r) ∩ F^−| ≥ τk/2 + 1 (the +1 is for u).
+
+Suppose first that at least c^+ vertices are useful (this is empty if c^+ = 0). Put the c^+ out-neighbours of x in K at distinct useful vertices r_j. The rest of the out-components at x (with T-leaves; < 3εk vertices)
+splits into trees, each joined to some r_j by one arc; embed them one by one in the free part of N^±(r_j) ∩ F^− \ {u}, which always has ≥ τk/2 − 3εk ≥ 9εk vertices (B3). Let O be the set of vertices used so far apart from u. Now embed T¹ by Lemma 3 with x at u, avoiding O.
+By U = 0 and S_X ⊆ F^−, T¹ uses no vertex of F. By U' = 0 the in-leaves at y are attached outside F and outside O. So exactly c^+ vertices of F are used, and |F| − c^+ ≥ a leaves room for the out-leaves at x. All other T-leaves are in T¹ or in the out-components. So T ⊆ G.
+
+It remains to find at least p ≥ c^+ useful vertices. Let F_X, F_Q, F_Y be the intersections of F with X, Q0, Y; |F_X| + |F_Q| + |F_Y| ≥ a − εk ≥ A − 2εk ≥ ζk/2.
+ * |F_X| ≥ τk. By (0.2) ≥ τk/5 − 2 ≥ p vertices r ∈ F_X have both degrees ≥ |F_X|/5 inside F_X, so at most 0.8|F_X| ≤ 0.8(A + σk) neighbours of each sign in F_X. By (H2) they have ≥ A − εk − 0.8(A + σk) ≥ 0.2A − 2σk ≥ τk/2 + 2
+   neighbours of each sign in X \ F, so in F^− after discarding u. They are useful.
+ * Two-sided, |F_Q| ≥ τk. Each r ∈ F_Q has ≥ i − εk ≥ τk/2 + 2 out-neighbours in X ∩ F^−. U' = 0 gives o ≤ B − 10εk, so r has ≥ |Y| − o − 1 − εk ≥ ζk/2 in-neighbours in Y ∩ F^−. All r ∈ F_Q are useful, and |F_Q| ≥ p.
+ * Two-sided, |F_Y| ≥ τk. Each r ∈ F_Y has ≥ i − εk out-neighbours in X ∩ F^−. As above ≥ p of the r ∈ F_Y have ≤ 0.8|F_Y| = 0.8o ≤ 0.8B in-neighbours in F_Y, hence ≥ B − εk − 0.8B − 1 ≥ τk/2 + 1 in-neighbours in Y ∩ F^−. These are useful.
+In the two-sided case one of the three sets has ≥ ζk/6 ≥ τk elements, so T ⊆ G. In the one-sided case T ⊆ G if |F_X| ≥ τk, and otherwise i ≥ |X| − |F_X| − 1 ≥ |X| − τk − 1. ∎
+
+**Lemma 5 (two-sided).** If some u ∈ Q has i(u) ≥ τk or o(u) ≥ τk, then T ⊆ G.
+*Proof.* u ∈ Q means d^+(u) ≥ a + c^+ and d^−(u) ≥ b + c^−. By duality let i(u) ≥ τk. By Lemma 4, T ⊆ G or i − q^+ ≥ A + B − 2σk and o ≥ B − 10εk ≥ τk. In the second case the dual of Lemma 4 (put y at u; the dual of q^+ is q^−) gives
+T ⊆ G or o − q^− ≥ A + B − 2σk. If both exceptions hold, add them: q^+ + q^− ≤ i + o − 2A − 2B + 4σk ≤ 2εk + 4σk, since i ≤ |X| ≤ 2A + εk and o ≤ |Y| ≤ 2B + εk. But q^+ + q^− ≥ |Q0| − 1 ≥ m − 5εk ≥ βk − 5εk ≥ 100τk − 5εk > 4σk + 2εk, a contradiction. ∎
+
+## 5. Conclusion
+
+**Two-sided case.** Suppose T ⊄ G. By Lemma 5 all u ∈ Q have i(u), o(u) < τk. A vertex of X has i ≥ A − εk ≥ τk and a vertex of Y has o ≥ B − εk ≥ τk by (H2), so Q ∩ (X ∪ Y) = ∅. By (2.2) |Q| ≥ u(T°), and Lemma 1 with Q' = Q gives T ⊆ G, a contradiction.
+
+**One-sided case.** Suppose T ⊄ G. By Lemma 4 each u ∈ Q has i(u) < τk, or i(u) ≥ |X| − τk − 1; let Q_b be the set of the latter (*bad*) vertices.
+A vertex v ∈ X has A − εk ≤ i(v) ≤ |X| − 1 − (A − εk) by (H2), and A − εk > τk, so v ∉ Q. Hence X ⊆ X1. Moreover |X1 \ X| ≤ 2(a + c^+) − 1 − (2A − εk) ≤ 2p + εk ≤ 3εk, and |X1| ≥ |X| ≥ 2A − εk ≥ k/2. So each u ∈ Q_b has at least
+|X| − τk − 1 ≥ |X1| − 2τk > |X1|/2 in-neighbours in X1. On the other hand
+|X1|(a + c^+ − 1) ≥ Σ_{v∈X1} d^+(v) = |X1|(|X1| − 1)/2 + e(X1 → V \ X1) and (|X1| − 1)/2 = a + c^+ − 1 − g1/2, so e(X1 → V \ X1) ≤ |X1|g1/2. Hence |Q_b| ≤ g1.
+By (2.2) Q' = Q \ Q_b has at least |Q| − g1 > u(T°) vertices, all with i < τk and none in X (and Y = ∅). Lemma 1 gives T ⊆ G, a contradiction. ∎
+
+## Where the exact constant is used
+
+* (2.2) against (2.1): the two-sided case has room 1 + c + g1 + g2, the one-sided case 1 + c + g1, of which g1 is spent on bad vertices.
+* Lemma 4 (δ): |F| ≥ a + c^+ with exactly c^+ vertices of F used by K.
+* All other estimates have linear slack, from the hierarchy ε ≪ σ ≪ τ ≪ min(ζ, β).
+
+## Dependence
+
+The proof uses (B1)–(B3) as stated in the literature; (B1) is from an unrefereed preprint. It uses m ≥ βk (Lemma 5, (B1)), n ≤ Ck (cleaning) and p ≤ K0√n (only through p ≤ εk). Regime L needs statement D in addition.

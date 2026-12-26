@@ -1,0 +1,32 @@
+id: rank2-vector-borell-maxcut-correlation
+title: "A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [theoretical-computer-science, gaussian-analysis, approximation-algorithms]
+review_status: internally-reviewed
+summary: "A sharp disk-valued Gaussian stability inequality on [-3/4, 0] yields matching rank-two MAX-CUT hardness under Unique Games. Written proofs use Lean-checked arithmetic and finite reductions."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every n >= 2 and measurable map from R^n into the closed unit disk, Gaussian stability at rho in [-3/4,0] is at least F2(rho), attained by normalized planar projection. The ratio (1-F2(u))/(1-u) on [-1,1) has unique minimum about 0.93494222826 at u about -0.61712632441."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+  - id: T2
+    kind: theorem
+    statement: "Under UGC, for each fixed epsilon > 0 with alpha2 + epsilon <= 1, approximating rank-two MAX-CUT within alpha2 + epsilon on finite loopless graphs with nonnegative rational weights is NP-hard, where alpha2 is the minimum in T1."
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+  - id: A1
+    kind: theorem
+    statement: "For the integer arrays of Part B.3, M(0,0) = 29, the weight list has length 11 and each index i from 0 through 10 has positive weight and satisfies 1000 row(i) < 983 (25 times 29 times 4^42) weight(i)."
+    paper_anchor: "#a1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: RankTwoBorell
+        declaration: RankTwoBorell.rowCertificate
+        allowed_axioms: [propext, Classical.choice, Quot.sound]

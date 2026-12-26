@@ -1,0 +1,26 @@
+# Regime L: statements D and E
+
+The assumptions from the reduction below apply to a putative counterexample in D. E uses only the size and leaf-neighbour bounds and (D1)–(D3).
+
+Setting. T has n vertices, k leaves, K = T minus its leaves, m = |K| = n - k, n <= Ck, m >= beta k, and the number p of
+vertices of K carrying a leaf is at most K0 sqrt n. K has at most p leaves. By item 3 of Theorem R in reduction.txt, for every eps, all but eps k leaves are at O_eps(1)
+vertices. By Lemma 2 of reduction.txt, all but O(sqrt n) vertices of K lie on O(sqrt n) disjoint directed bare paths. G is a tournament of order N = n + k - 1 = m + 2k - 1.
+A, B = total numbers of out-leaves and in-leaves, A + B = k; a_v, b_v = out-leaves and in-leaves at v.
+
+## D (dichotomy, linear scale)
+
+For all C, K0, beta and theta > 0 there is n0 such that for n >= n0: if T is not contained in G then
+
+(D1) if A >= theta k there is x in K with a_x >= A - theta k; if B >= theta k there is y in K with b_y >= B - theta k;
+(D2) all but theta k vertices of K are ancestors of x (or x) if A >= theta k, and all but theta k are descendants of y (or y) if B >= theta k;
+(D3) V(G) has disjoint subsets X, Q0, Y missing at most theta k vertices, with | |X| - 2A | <= theta k, | |Y| - 2B | <= theta k
+     (if A < theta k then X is empty and exempt from its size condition; the same for Y if B < theta k), such that
+     v in X has d^+_X(v), d^-_X(v) >= A - theta k and d^+(v) <= A + theta k;
+     v in Y has d^+_Y(v), d^-_Y(v) >= B - theta k and d^-(v) <= B + theta k;
+     v in Q0 has |N^+(v) cap X| >= |X| - theta k and |N^-(v) cap Y| >= |Y| - theta k;  and v in Y has |N^+(v) cap X| >= |X| - theta k.
+
+## E (exact endgame)
+
+For all C, K0, beta there are theta > 0 and n0 such that for n >= n0: if T and G satisfy (D1)-(D3), then T is contained in G.
+
+D and E together close regime L.

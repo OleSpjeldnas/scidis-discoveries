@@ -4,6 +4,11 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-26
 
+- Published `stembridge-monomial-character-interval-products`, a written proof of monomial character nonnegativity on all interval products and coefficientwise positivity of factorized monomial immanants.
+- Published `havet-thomasse-tournament-tree-embedding-large-n`, a written proof of the Havet–Thomassé bound for all sufficiently large orders, conditional on Liu–Gao’s results.
+- Published `matrix-algebra-length-leading-constant-one`, a leading-coefficient-one upper bound for matrix algebra length over every field.
+- Published `rank2-vector-borell-maxcut-correlation`, a disk-valued Gaussian stability inequality yielding sharp rank-two MAX-CUT hardness under Unique Games.
+
 - Published `magnetic-dirichlet-square-optimal-rectangle`, a computer-assisted proof of square optimality among equal-area rectangles for every constant magnetic field.
 - Published `bolza-surface-maximizes-lambda1-genus-two-orbifolds`, a computer-assisted proof of the unique genus-two spectral gap maximum.
 

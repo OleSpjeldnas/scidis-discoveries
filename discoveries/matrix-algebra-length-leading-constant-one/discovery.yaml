@@ -1,0 +1,48 @@
+id: matrix-algebra-length-leading-constant-one
+title: "A Leading Constant of One for Matrix Algebra Length"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields:
+  - linear-algebra
+review_status: internally-reviewed
+summary: "A Sylvester rank estimate halves the leading coefficient in cited word-length bounds over every field. Written proofs are accompanied by selected symbolic and numerical checks."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "Over every field and for every subset of n by n matrices with n >= 2, length is at most n log2 n - 2n log2 log2 n + 41n/8."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/check.py"]
+  - id: C1
+    kind: theorem
+    statement: "For n >= 2, Specht–Pearcy terseness is at most 2n log2 n - 4n log2 log2 n + 41n/4 + 1."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof
+  - id: T2
+    kind: theorem
+    statement: "Over any field, a pair generating the full matrix algebra whose entire pencil over the algebraic closure has minimal polynomial degrees at most three has size n <= 3, sharply."
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+  - id: T3
+    kind: theorem
+    statement: "Over any field for n >= 4, a full generating set has length at most 2n - 2 if its span over the algebraic closure contains a matrix with unique largest invariant factor of degree five and all others of degree at most two."
+    paper_anchor: "#t3"
+    evidence:
+      - method: analytical-proof
+  - id: T4
+    kind: theorem
+    statement: "For full generating sets in size seven over any field with maximum minimal polynomial degree three in the span over the algebraic closure, words through length four span a rank-one matrix there and length is at most twelve."
+    paper_anchor: "#t4"
+    evidence:
+      - method: analytical-proof
+  - id: T5
+    kind: theorem
+    statement: "Over any field the maximum length of a generating set of the full matrix algebra of size seven is twelve (alternative proof)."
+    paper_anchor: "#t5"
+    evidence:
+      - method: analytical-proof

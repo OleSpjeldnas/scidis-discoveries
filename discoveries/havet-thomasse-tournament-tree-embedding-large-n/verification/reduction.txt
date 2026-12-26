@@ -1,0 +1,112 @@
+# Reduction theorem
+
+Notation. T is an oriented tree of order n with k leaves, p(T) is the number of distinct neighbours of leaves, u(F) is
+the least order N such that every N-vertex tournament contains F, and exc(F) = sum over v of max(d_F(v) - 2, 0), so
+exc(T) = k - 2. [LG] is Liu and Gao, arXiv:2612.28847v1. [BM] is Benford and Montgomery, arXiv:2103.06229.
+All logarithms without subscript are natural.
+
+## Statement
+
+**Theorem R.** There are absolute constants C, K* and n0 such that the following holds. Let T be an oriented tree with
+n >= n0 vertices and k >= 2 leaves that is not a star. If u(T) > n + k - 2, then
+
+1. n < Ck;
+2. p(T) <= K* sqrt n;
+3. for every fixed 0 < eps < 1 there are delta(eps) > 0 and n1(eps) such that, if also n >= n1(eps), then all but at most
+   eps k leaves of T are attached to at most 2/delta vertices, each of degree greater than delta k.
+
+So, for n >= n0 (and n >= n1(eps) for item 3), the target, which allows one more vertex, n + k - 1, need only be proved for
+trees satisfying 1, 2 and 3. Stars satisfy the
+target: in a tournament on 2n - 2 = 2k vertices, for a + b = k at most 2a - 1 vertices have out-degree below a (when
+a >= 1) and at most 2b - 1 have in-degree below b (when b >= 1), so some vertex is the centre of a star with a out-leaves
+and b in-leaves.
+
+Item 1 is [LG, Theorem 1.1]. For item 3 apply the first bound of [LG, Theorem 1.3], with k >= k0(eps/10),
+with error eps' = eps/10: u(T) <= n + k - 2 - 0.1(k - L_delta) + eps' k, so k - L_delta < 10 eps' k = eps k. Here
+L_delta counts leaves at vertices of degree > delta k, of which there are at most 2/delta. Choose n1 >= C max(k0(eps/10), ceil(4/delta)). Item 1 then ensures both
+requirements on k. Each such vertex contributes more than delta k/2 to exc(T) = k - 2. Item 2 is proved below. Assume from now on n < Ck, with n (hence k) large.
+
+## Step 1: the reserve bound with no condition on n/k
+
+Let K1 and p0 be the absolute constants of [LG, Lemma 6.1 and Corollary 1.5] and put L = log(2n/k) >= log 2,
+
+    w = ceil(1000 K1 sqrt(kL)) + ceil(log2(2n+2)) + 1000 p0,   W = 10^6 w.
+
+As n/C < k < n, W is between two constant multiples of sqrt n; in particular W <= n for large n.
+
+**Lemma 1.** Let U be an oriented tree of order 2 <= n' <= n with k' <= 5k leaves. Then u(U) <= n' + k' - 2 + W, and
+u(U) <= n' + k' - 2 if p(U) > W.
+
+This is [LG, Lemma 6.2], where n >= Ck was used only to keep host orders at most 2n.
+*Proof.* If w >= k/100, then W >= 10^4 k > 5k >= p(U), and u(U) <= n' + 500k' <= n' + 2500k <= n' + W by [BM]. Suppose
+w < k/100. Let 0 <= q <= 5k and t = 2q + 5w, so t <= 11k. Let a host have order N with t <= N <= 7n. Then
+
+    t log(2N/t) <= t log(14n/k) + t log(k/t) <= 11k(L + log 7) + k/e <= 43 kL,
+
+because (11 log 7 + 1/e)/log 2 < 32. So [LG, Lemma 6.1] gives, for either sign, a t-set A in which every vertex outside A has at
+least t/2 - K1 sqrt(43kL) >= q + 2.5w - w >= q neighbours of that sign.
+
+Put p = p(U). Keep one leaf at each leaf-neighbour and delete the other k' - p leaves, q+ out-leaves and q- in-leaves. The
+remaining tree U* has order n' - k' + p. It is a single edge or has exactly p leaves with distinct neighbours, so
+u(U*) <= n' - k' + p + 0.92p + 1000p0 by [LG, Corollary 1.5] if p >= p0 and by [BM] otherwise. In a host of order at least
+
+    u(U*) + 2(k' - p) + 10w <= n' + k' - 2 + (10w + 1000p0 + 2 - 0.08p)
+
+reserve sets of order 2q+ + 5w (for out-leaves) and then 2q- + 5w (for in-leaves), embed U* outside both, and attach the
+deleted leaves greedily. Each parent has at least q+ (q-) usable neighbours in its reserve and fewer than that have been
+used. Since 10w + 1000p0 + 2 < 0.08W, a host of order n' + k' - 2 + W suffices, and n' + k' - 2 suffices when p > W. Both orders
+are at most n + 5k + W <= 7n. []
+
+With U = T this gives p(T) <= W whenever u(T) > n + k - 2, the upper bound in item 2.
+
+## Step 2: a long bare directed path
+
+Let T be a non-star with k >= 4 and p = p(T) <= W, and let G be a tournament of order N = n + k - 2 that misses T.
+
+**Lemma 2.** T has a family Q of at most 8p disjoint directed paths that misses at most 24p + W non-leaves. Every covered vertex has
+in- and out-degree one in T, and both external neighbours of each path are uncovered.
+
+*Proof.* The construction is that of [LG, Lemma 2.1]. It is written out here because no relation between n and k is needed.
+A block of an oriented path is a maximal directed subpath. We use:
+
+**Theorem (Thomason; stated as [BM, Theorem 2.8]).** Let R be a non-directed oriented path of order m whose first and last blocks
+have length 1, not consisting of exactly three blocks of length 1. Let H be a tournament of order m + 2 and X, Y disjoint
+subsets of V(H) of order at least 2. Then H has a copy of R with first vertex in X and last vertex in Y.
+
+*Counts.* Let a be the number of branch vertices (degree at least 3), z of them adjacent to a leaf, and b the number of maximal bare
+paths with nonempty interior. As k >= 4 and T is not a star, a >= 1 and p >= 2. Deleting the leaves of T leaves a tree with at most p
+leaves, in which the a - z branch vertices not adjacent to a leaf are still branch vertices, so a - z <= p - 2 and a <= 2p - 2.
+Suppressing the degree-two vertices of T gives a - 1 edges between branch vertices. A maximal bare path with nonempty
+interior that ends in a leaf has a leaf-neighbour of degree two, and these are distinct, so there are at most p - z of them. Hence
+b <= a - 1 + p - z <= 2p - 3.
+
+*The family.* On each of the b paths keep the first two and the last two blocks (all blocks if there are at most four). The family
+consists of the nonempty interiors of the kept blocks. It has at most 4b <= 8p paths, they are disjoint, their vertices have in- and out-degree one
+in T, and the external neighbours of each are the ends of its block, which are not covered.
+
+*The tree U.* Let u_i be the number of edges of path i that are not in kept blocks, and D = sum (u_i - 1)^+. For each i with u_i >= 2 let R_i
+be the omitted segment extended by one edge at each end. These two edges lie in the second and in the penultimate block
+of path i. So R_i has order m_i = u_i + 3 >= 5, turns at its second and at its penultimate vertex, and its first and last
+blocks have length 1. Let r, r' be the ends of R_i. Outside R_i, r has exactly one neighbour x and r' exactly one neighbour x'. They
+lie on path i or are its ends, they are distinct, and no R_j deletes them, because two blocks were kept at each end. Form U from T as
+follows, for every i with u_i >= 2: delete the m_i - 2 interior vertices of R_i, join r and r' by an edge in either direction, attach
+a new leaf s to x with the orientation (towards or away from x) of the edge xr, and attach a new leaf s' to x' with the orientation of
+x'r'. Then U is an oriented tree. Each step removes m_i - 2 vertices and adds 2, a net loss of m_i - 4 = u_i - 1, so |U| = n - D. The
+leaves of T survive and at most 2b are added, so U has at most k + 2b <= k + 4p <= 5k leaves.
+
+*U in G implies T in G.* Let phi embed U in G. At least N - (n - D) >= 2 + D vertices are unused, since N = n + k - 2 >= n + 2. Restore the
+segments one at a time. Restoring R_j uses m_j - 4 = u_j - 1 further vertices net, so when R_i is treated at least
+2 + (m_i - 4) = m_i - 2 vertices are free. Take m_i - 2 free vertices together with phi(r), phi(s), phi(r'), phi(s'). They span a
+tournament of order m_i + 2. Apply Thomason's theorem with X = {phi(r), phi(s)} and Y = {phi(r'), phi(s')}: R_i is not
+directed, and m_i >= 5 excludes the exception, which has order 4. This gives a copy of R_i with the image of r in X and that of r' in Y.
+Both vertices of X are joined to phi(x) in the direction of the edge between x and r, and both vertices of Y to phi(x') in the direction of the edge between
+x' and r', so the copy fits. The vertices x and x' lie on path i outside
+R_i, or are its ends, so they are not ends of any R_j and restoring other segments does not move them. So all segments can be restored, and G contains T.
+
+*Conclusion.* As G misses T, it misses U, and 2 <= |U| <= n. Lemma 1 gives n + k - 2 < n - D + k + 2b - 2 + W, so D < W + 2b. The non-leaves that are not
+covered are the at most a branch vertices, at most 8 block ends on each path, and at most u_i vertices inside each omitted
+segment. As sum u_i <= D + b, their number is at most a + 8b + D + b <= 2p + 11b + W <= 24p + W. []
+
+A tournament of order n + k - 1 that misses T has a subtournament of order n + k - 2 that misses T, so Lemma 2 also applies in the
+setting of `regime_l_plan.txt`, where the host has order n + k - 1.
+
