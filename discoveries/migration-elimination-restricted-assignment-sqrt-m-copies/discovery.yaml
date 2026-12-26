@@ -1,0 +1,34 @@
+id: migration-elimination-restricted-assignment-sqrt-m-copies
+title: "A Square-Root Lower Bound for Eliminating Migration under Restricted Assignment"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [theoretical-computer-science, scheduling, formal-verification]
+review_status: internally-reviewed
+summary: "For every integer k ≥ 2, a two-choice instance on k² + 1 machines needs exactly k uniform copies without migration. Lean verifies the family and rules out a logarithmic guarantee independent of job count."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every integer k ≥ 2 there is a finite nonempty unit-speed instance on k² + 1 machines with nonnegative integral releases, integral deadlines, positive integral work and exactly two eligible originals per job. One copy each suffices with two migratory pieces per job. Fixed-copy schedules need at least k uniform copies even with measurable preemption, and k suffice with contiguous runs from release."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: MigrationTreeCopies
+        declaration: MigrationTreeCopies.exact_family
+  - id: T2
+    kind: theorem
+    statement: "Even for integral two-choice instances with finite interval migratory schedules on one copy each, no absolute C guarantees fixed-copy feasibility with at most C(1 + log m) uniform copies independently of job count."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: MigrationTreeCopies
+        declaration: MigrationTreeCopies.no_log_bound_two_choice
+  - id: C1
+    kind: theorem
+    statement: "For each integer m ≥ 5, padding gives a two-choice instance requiring at least floor(sqrt(m − 1)) uniform copies, hence a worst-case lower bound of order Ω(√m)."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof

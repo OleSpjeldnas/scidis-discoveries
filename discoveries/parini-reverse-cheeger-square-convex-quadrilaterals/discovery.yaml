@@ -1,0 +1,27 @@
+id: parini-reverse-cheeger-square-convex-quadrilaterals
+title: "The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields:
+  - numerical-analysis
+  - spectral-geometry
+review_status: internally-reviewed
+summary: "An analytic reduction and a computer-assisted interval cover give the sharp reverse Cheeger bound and its equality case for convex quadrilaterals."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "Every convex quadrilateral Q satisfies λ₁(Q)/h(Q)² ≥ 2π²/(2+√π)², with equality exactly for squares."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/check.py"]
+        expected:
+          stdout_exact: "Certificate consistent. Square and 8 subroots certified."
+artifacts:
+  - path: artifacts/certificate.json
+    description: "Counts and hashes of 32 stride outputs with public C++ source hashes."
+    origin: "Study interval replay, with source hashes updated for the public variable rename as described in Section 6."
+    license: MIT
+    sha256: "ead98ea2bbc9330f7f39b4daf11cfbd6f94f2ff60bf97a447fdda39f826aad5a"

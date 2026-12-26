@@ -1,5 +1,5 @@
 {
-  "count": 39,
+  "count": 43,
   "discoveries": [
     {
       "category": "research-result",
@@ -918,6 +918,88 @@
     },
     {
       "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized",
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For each real c \u2265 1, with K = 2^(18c) + 107c, every natural M and 0 < \u03b5 < 1/2 admit a randomized online allocator for every fixed legal sequence of positive integer sizes at most \u03b5\u2074M and live volume at most (1 \u2212 \u03b5)M. Placements are valid for every seed at every prefix. For each update the probability of overhead above K log(1/\u03b5) is at most K \u03b5^c."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "theoretical-computer-science",
+        "algorithms",
+        "formal-verification"
+      ],
+      "id": "memory-reallocation-tiny-objects-whp-log-overhead",
+      "path": "discoveries/memory-reallocation-tiny-objects-whp-log-overhead",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Elastic regions and randomly sized arenas yield a Lean-verified logarithmic tail bound per update for arbitrary integer sizes up to \u03b5\u2074M.",
+      "title": "Logarithmic Overhead with High Probability for Tiny Object Reallocation",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 3,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every integer k \u2265 2 there is a finite nonempty unit-speed instance on k\u00b2 + 1 machines with nonnegative integral releases, integral deadlines, positive integral work and exactly two eligible originals per job. One copy each suffices with two migratory pieces per job. Fixed-copy schedules need at least k uniform copies even with measurable preemption, and k suffice with contiguous runs from release."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Even for integral two-choice instances with finite interval migratory schedules on one copy each, no absolute C guarantees fixed-copy feasibility with at most C(1 + log m) uniform copies independently of job count."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "For each integer m \u2265 5, padding gives a two-choice instance requiring at least floor(sqrt(m \u2212 1)) uniform copies, hence a worst-case lower bound of order \u03a9(\u221am)."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "theoretical-computer-science",
+        "scheduling",
+        "formal-verification"
+      ],
+      "id": "migration-elimination-restricted-assignment-sqrt-m-copies",
+      "path": "discoveries/migration-elimination-restricted-assignment-sqrt-m-copies",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every integer k \u2265 2, a two-choice instance on k\u00b2 + 1 machines needs exactly k uniform copies without migration. Lean verifies the family and rules out a logarithmic guarantee independent of job count.",
+      "title": "A Square-Root Lower Bound for Eliminating Migration under Restricted Assignment",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 6,
       "claims": [
         {
@@ -1055,6 +1137,74 @@
     },
     {
       "category": "research-result",
+      "claim_count": 5,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For positive real costs on two unrelated machines, the infima U and V of uniform expected makespan ratios against integral OPT for universal and scale-free universal truthfulness satisfy U = V and U \u2265 197/125."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "If a universally truthful ratio R is achievable for every job count on positive reports, then for every \u03b5 > 0 and each job count a scale-free universally truthful law achieves R + \u03b5."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "Under the nonnegative-report assumptions of Section 2, every universal guarantee R for m \u2265 2 satisfies R \u2265 (95m\u2212130)/(63(m\u22121))."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "Under the nonnegative-report assumptions of Section 2, every universal guarantee R for m \u2265 2 satisfies R \u2265 (15501m\u221230000)/(10000(m\u22121))."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "The uniform universal bound exceeds Lu\u2019s many-job threshold of 25/16 and, using Li\u2019s two-machine optimum, strictly separates universal truthfulness from truthfulness in expectation."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "economics-and-computation",
+        "mechanism-design",
+        "formal-verification"
+      ],
+      "id": "nisan-ronen-two-machine-universal-vs-tie-separation",
+      "path": "discoveries/nisan-ronen-two-machine-universal-vs-tie-separation",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For guarantees across all job counts, restricting universally truthful two-machine scheduling to scale-free rules preserves the optimal ratio. Lean proves the equality and a lower bound of 197/125.",
+      "title": "Scale-Free Optimality and a 1.576 Lower Bound for Universally Truthful Two-Machine Scheduling",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 4,
       "claims": [
         {
@@ -1183,6 +1333,36 @@
       "summary": "A prover-supplied quantile grid and tests of marginal boundary mass and dyadic box discrepancies yield a distribution-free planar verification bound.",
       "title": "Square-root sample verification for unions of planar rectangles",
       "version": "1.0.2"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "Every convex quadrilateral Q satisfies \u03bb\u2081(Q)/h(Q)\u00b2 \u2265 2\u03c0\u00b2/(2+\u221a\u03c0)\u00b2, with equality exactly for squares."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "numerical-analysis",
+        "spectral-geometry"
+      ],
+      "id": "parini-reverse-cheeger-square-convex-quadrilaterals",
+      "path": "discoveries/parini-reverse-cheeger-square-convex-quadrilaterals",
+      "published": "2026-12-26",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "An analytic reduction and a computer-assisted interval cover give the sharp reverse Cheeger bound and its equality case for convex quadrilaterals.",
+      "title": "The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals",
+      "version": "1.0.0"
     },
     {
       "category": "research-result",

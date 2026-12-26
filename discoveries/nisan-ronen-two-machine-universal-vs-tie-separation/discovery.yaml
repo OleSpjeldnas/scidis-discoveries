@@ -1,0 +1,52 @@
+id: nisan-ronen-two-machine-universal-vs-tie-separation
+title: "Scale-Free Optimality and a 1.576 Lower Bound for Universally Truthful Two-Machine Scheduling"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields: [economics-and-computation, mechanism-design, formal-verification]
+review_status: internally-reviewed
+summary: "For guarantees across all job counts, restricting universally truthful two-machine scheduling to scale-free rules preserves the optimal ratio. Lean proves the equality and a lower bound of 197/125."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For positive real costs on two unrelated machines, the infima U and V of uniform expected makespan ratios against integral OPT for universal and scale-free universal truthfulness satisfy U = V and U ≥ 197/125."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: ScaleFree
+        declaration: ScaleFree.main
+  - id: T2
+    kind: theorem
+    statement: "If a universally truthful ratio R is achievable for every job count on positive reports, then for every ε > 0 and each job count a scale-free universally truthful law achieves R + ε."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: ScaleFree
+        declaration: ScaleFree.scaleFree_of_achieves
+  - id: T3
+    kind: theorem
+    statement: "Under the nonnegative-report assumptions of Section 2, every universal guarantee R for m ≥ 2 satisfies R ≥ (95m−130)/(63(m−1))."
+    paper_anchor: "#t3"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: MenuSquare
+        declaration: MenuSquare.jobBound
+  - id: T4
+    kind: theorem
+    statement: "Under the nonnegative-report assumptions of Section 2, every universal guarantee R for m ≥ 2 satisfies R ≥ (15501m−30000)/(10000(m−1))."
+    paper_anchor: "#t4"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: MenuPotential
+        declaration: MenuPotential.jobBound
+  - id: C1
+    kind: theorem
+    statement: "The uniform universal bound exceeds Lu’s many-job threshold of 25/16 and, using Li’s two-machine optimum, strictly separates universal truthfulness from truthfulness in expectation."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof

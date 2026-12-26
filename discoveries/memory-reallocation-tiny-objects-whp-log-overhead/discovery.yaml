@@ -1,0 +1,26 @@
+id: memory-reallocation-tiny-objects-whp-log-overhead
+title: "Logarithmic Overhead with High Probability for Tiny Object Reallocation"
+version: "1.0.0"
+published: 2026-12-26
+status: active
+category: research-result
+fields:
+  - theoretical-computer-science
+  - algorithms
+  - formal-verification
+review_status: internally-reviewed
+summary: "Elastic regions and randomly sized arenas yield a Lean-verified logarithmic tail bound per update for arbitrary integer sizes up to ε⁴M."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For each real c ≥ 1, with K = 2^(18c) + 107c, every natural M and 0 < ε < 1/2 admit a randomized online allocator for every fixed legal sequence of positive integer sizes at most ε⁴M and live volume at most (1 − ε)M. Placements are valid for every seed at every prefix. For each update the probability of overhead above K log(1/ε) is at most K ε^c."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: TinyRealloc
+        declaration: TinyRealloc.tiny_objects_whp_log
+      - method: lean-formalized
+        workspace: local
+        target: TinyRealloc
+        declaration: TinyRealloc.exists_allocator

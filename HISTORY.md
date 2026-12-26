@@ -4,6 +4,11 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-26
 
+- Published `parini-reverse-cheeger-square-convex-quadrilaterals`, a computer-assisted proof that the square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals.
+- Published `migration-elimination-restricted-assignment-sqrt-m-copies`, proving that eliminating migration under restricted assignment can require Ω(√m) uniform copies.
+- Published `memory-reallocation-tiny-objects-whp-log-overhead`, a Lean-verified logarithmic high-probability overhead bound for tiny-object memory reallocation.
+- Published `nisan-ronen-two-machine-universal-vs-tie-separation`, proving scale-free optimality and a 1.576 universal lower bound for two-machine scheduling.
+
 - Published `stembridge-monomial-character-interval-products`, a written proof of monomial character nonnegativity on all interval products and coefficientwise positivity of factorized monomial immanants.
 - Published `havet-thomasse-tournament-tree-embedding-large-n`, a written proof of the Havet–Thomassé bound for all sufficiently large orders, conditional on Liu–Gao’s results.
 - Published `matrix-algebra-length-leading-constant-one`, a leading-coefficient-one upper bound for matrix algebra length over every field.
