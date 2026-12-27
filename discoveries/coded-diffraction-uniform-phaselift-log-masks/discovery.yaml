@@ -1,0 +1,28 @@
+id: coded-diffraction-uniform-phaselift-log-masks
+title: "Uniform calibrated PhaseLift from logarithmically many coded diffraction masks"
+version: "1.0.0"
+published: 2026-12-27
+status: active
+category: research-result
+fields: [mathematical-imaging, inverse-problems, formal-verification]
+review_status: internally-reviewed
+summary: "One random mask collection gives exact calibrated PhaseLift uniqueness for every unit complex signal simultaneously. Lean verifies the logarithmic mask bound and a law satisfying the hypotheses in every dimension."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every M >= sqrt(2) there exists C(M) > 0 such that for every integer n >= 2, real omega >= 1, integer L >= C(M) omega ln n and symmetric law with E d = 0, E|d|^2 = 1, E|d|^4 = 2, |d| <= M almost surely and E d^2 = 0 if n is even, the iid entries of L masks lie with probability at least 1 - n^(-omega) in a measurable set where, simultaneously for every unit x in C^n, xx* is the unique trace-one PSD matrix matching its coded Fourier intensities."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: UniformPhaseLift
+        declaration: UniformPhaseLift.uniform_phaselift
+  - id: C1
+    kind: construction
+    statement: "The law with mass 1/2 at zero and 1/8 at each of sqrt(2) times 1, -1, i and -i is admissible for every natural n and every M >= sqrt(2)."
+    paper_anchor: "#c1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: UniformPhaseLift
+        declaration: UniformPhaseLift.quat_admissible

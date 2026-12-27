@@ -1,5 +1,5 @@
 {
-  "count": 52,
+  "count": 53,
   "discoveries": [
     {
       "category": "research-result",
@@ -417,6 +417,46 @@
       "status": "active",
       "summary": "A random-Pauli Choi-state tester distinguishes third-level qubit Clifford-hierarchy unitaries from far instances using a dimension-independent number of forward queries. Lean checks the algebraic and moment bounds with explicit hypotheses, and the manuscript derives the circuit and connects the hypotheses to the cited results.",
       "title": "Forward-only testing for the third qubit Clifford-hierarchy level",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every M >= sqrt(2) there exists C(M) > 0 such that for every integer n >= 2, real omega >= 1, integer L >= C(M) omega ln n and symmetric law with E d = 0, E|d|^2 = 1, E|d|^4 = 2, |d| <= M almost surely and E d^2 = 0 if n is even, the iid entries of L masks lie with probability at least 1 - n^(-omega) in a measurable set where, simultaneously for every unit x in C^n, xx* is the unique trace-one PSD matrix matching its coded Fourier intensities."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "The law with mass 1/2 at zero and 1/8 at each of sqrt(2) times 1, -1, i and -i is admissible for every natural n and every M >= sqrt(2)."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "mathematical-imaging",
+        "inverse-problems",
+        "formal-verification"
+      ],
+      "id": "coded-diffraction-uniform-phaselift-log-masks",
+      "path": "discoveries/coded-diffraction-uniform-phaselift-log-masks",
+      "published": "2026-12-27",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "One random mask collection gives exact calibrated PhaseLift uniqueness for every unit complex signal simultaneously. Lean verifies the logarithmic mask bound and a law satisfying the hypotheses in every dimension.",
+      "title": "Uniform calibrated PhaseLift from logarithmically many coded diffraction masks",
       "version": "1.0.0"
     },
     {

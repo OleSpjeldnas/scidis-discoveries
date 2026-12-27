@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 52
-- **Total claims:** 151
-- **By category:** `research-result`: 52
-- **By status:** `active`: 52
+- **Discoveries:** 53
+- **Total claims:** 153
+- **By category:** `research-result`: 53
+- **By status:** `active`: 53
 
 ## By Field
 
@@ -56,6 +56,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `formal-verification` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `formal-verification` | [A square-root quantum query lower bound above n/2 for total Boolean functions](discoveries/boolean-quantum-query-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 1 |
 | `formal-verification` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `research-result` | 2026-12-17 | `active` | 9 |
+| `formal-verification` | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `research-result` | 2026-12-27 | `active` | 2 |
 | `formal-verification` | [Linear effective distance for hypergraph Union-Find across transversal CNOT layers](discoveries/hypergraph-uf-transversal-cnot-linear-effective-distance/README.md) | `research-result` | 2026-12-26 | `active` | 5 |
 | `formal-verification` | [Near-linear queue scaling for input-queued switches at arbitrary admissible rates](discoveries/input-queued-switch-near-linear-queue-scaling-all-rates/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `formal-verification` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
@@ -86,6 +87,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `invariant-theory` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `research-result` | 2026-12-20 | `active` | 2 |
 | `invariant-theory` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `research-result` | 2026-12-25 | `active` | 9 |
 | `invariant-theory` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `research-result` | 2026-12-25 | `active` | 7 |
+| `inverse-problems` | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `research-result` | 2026-12-27 | `active` | 2 |
 | `inverse-problems` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `research-result` | 2026-12-20 | `active` | 2 |
 | `inverse-problems` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `research-result` | 2026-12-25 | `active` | 9 |
 | `inverse-problems` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `research-result` | 2026-12-25 | `active` | 7 |
@@ -96,6 +98,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `machine-learning` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `machine-learning-theory` | [Multi-output two-layer ReLU surjectivity is Π₂ᵖ-complete, and bias removal fails for m = 2](discoveries/relu-2layer-multioutput-surjectivity-pi2p-complete/README.md) | `research-result` | 2026-12-20 | `active` | 5 |
 | `machine-unlearning` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
+| `mathematical-imaging` | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `research-result` | 2026-12-27 | `active` | 2 |
 | `mathematical-imaging` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `research-result` | 2026-12-25 | `active` | 9 |
 | `mechanism-design` | [Scale-Free Optimality and a 1.576 Lower Bound for Universally Truthful Two-Machine Scheduling](discoveries/nisan-ronen-two-machine-universal-vs-tie-separation/README.md) | `research-result` | 2026-12-26 | `active` | 5 |
 | `motion-planning` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
@@ -159,6 +162,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `lean-formalized` | [A deterministic two-sided matrix-vector query lower bound for box-simplex games](discoveries/box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound/README.md) | `T1` | 2026-12-19 |
 | `lean-formalized` | [How much can one edit increase the number of cyclic BWT runs?](discoveries/bwt-runs-single-edit-polynomial-r-constant-sensitivity/README.md) | `T1`, `T2` | 2026-12-26 |
 | `lean-formalized` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `T1`, `T2`, `T3`, `T4`, `T5`, `T6`, `T7` | 2026-12-17 |
+| `lean-formalized` | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `T1`, `C1` | 2026-12-27 |
 | `lean-formalized` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `T1` | 2026-12-19 |
 | `lean-formalized` | [A one-out-of-six maximin share for five agents](discoveries/five-agent-one-out-of-six-ordinal-mms-existence/README.md) | `T1` | 2026-12-19 |
 | `lean-formalized` | [Linear effective distance for hypergraph Union-Find across transversal CNOT layers](discoveries/hypergraph-uf-transversal-cnot-linear-effective-distance/README.md) | `T1`, `T2`, `T3`, `T4` | 2026-12-26 |
@@ -243,6 +247,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-27 | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `mathematical-imaging`, `inverse-problems`, `formal-verification` | `lean-formalized` | `1.0.0` |
 | 2026-12-26 | [Near-Total Projection Fan-In for Full Joins Under Local Degree Caps](discoveries/wcoj-near-total-projection-fan-in-lower-bound/README.md) | `data-management`, `database-theory` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-26 | [Linear Effective Distance for Union-Find on a Rotated Surface Code Memory Circuit](discoveries/union-find-surface-code-linear-effective-distance/README.md) | `quantum-information-science`, `quantum-error-correction`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
 | 2026-12-26 | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `distributed-computing`, `graph-theory`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |

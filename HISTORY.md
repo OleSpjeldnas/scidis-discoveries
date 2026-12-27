@@ -2,6 +2,10 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2026-12-27
+
+- Published `coded-diffraction-uniform-phaselift-log-masks`, a Lean-verified uniform calibrated PhaseLift recovery theorem using logarithmically many coded diffraction masks.
+
 ## 2026-12-26
 
 - Published `normwrank-polynomial-radius-linear-sos-degree`, a tight radius–degree tradeoff for norm-constrained weak rank at half rank.
