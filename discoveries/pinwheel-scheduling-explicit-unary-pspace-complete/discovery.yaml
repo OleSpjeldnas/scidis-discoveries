@@ -1,0 +1,25 @@
+id: pinwheel-scheduling-explicit-unary-pspace-complete
+title: "Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete"
+version: "1.0.0"
+published: 2026-12-28
+status: active
+category: research-result
+fields: [theoretical-computer-science, scheduling, computational-complexity]
+review_status: internally-reviewed
+summary: "Unrestricted single-processor pinwheel feasibility is PSPACE-complete even when each agent has a separate unary deadline. Lean verifies the stack decider and bounded reduction, with two simulations in prose connecting them to Turing machines."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "PW belongs to Machine.PSPACE. For every language in Machine.PSPACE one fixed Loop transducer with polynomial charged work and output length on all words emits a nonempty explicit list of positive unary deadlines admitting a bilateral schedule exactly on members."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: UnaryPinwheelScheduling
+        declaration: UnaryPinwheelScheduling.explicitUnaryPinwheel
+  - id: C1
+    kind: theorem
+    statement: "Explicit unary pinwheel feasibility is PSPACE-complete under deterministic polynomial-time many-one reductions in the ordinary Turing-machine model."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof

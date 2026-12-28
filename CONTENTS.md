@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 54
-- **Total claims:** 157
-- **By category:** `research-result`: 54
-- **By status:** `active`: 54
+- **Discoveries:** 56
+- **Total claims:** 161
+- **By category:** `research-result`: 56
+- **By status:** `active`: 56
 
 ## By Field
 
@@ -34,12 +34,15 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `combinatorics` | [Full-degree and orientation dimensions can separate in robust learning](discoveries/robust-pac-full-degree-dimension-separation/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `combinatorics` | [Stembridge's Monomial Characters on Products of Interval Sums](discoveries/stembridge-monomial-character-interval-products/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `combinatorics-on-words` | [How much can one edit increase the number of cyclic BWT runs?](discoveries/bwt-runs-single-edit-polynomial-r-constant-sensitivity/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
+| `computability` | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `computational-complexity` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
 | `computational-complexity` | [Sharp Error Dependence for One-Bit-Probe Set Membership](discoveries/one-bit-probe-membership-sharp-error-lower-bound/README.md) | `research-result` | 2026-12-24 | `active` | 2 |
+| `computational-complexity` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `computational-complexity` | [Bit-Vector Reachability for Floating-Point Neural Networks Is NEXPTIME-Complete for Effective Arithmetic](discoveries/quantized-fnn-floating-point-bv-reach-nexptime-complete/README.md) | `research-result` | 2026-12-25 | `active` | 8 |
 | `computational-complexity` | [Multi-output two-layer ReLU surjectivity is Π₂ᵖ-complete, and bias removal fails for m = 2](discoveries/relu-2layer-multioutput-surjectivity-pi2p-complete/README.md) | `research-result` | 2026-12-20 | `active` | 5 |
 | `computational-complexity` | [Vertex-cover reductions for nonbipartite chain-query resilience](discoveries/rpq-resilience-nonbipartite-chain-language-np-hard/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `computational-geometry` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
+| `control-theory` | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `control-theory` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `cryo-em` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `research-result` | 2026-12-20 | `active` | 2 |
 | `data-management` | [Near-Total Projection Fan-In for Full Joins Under Local Degree Caps](discoveries/wcoj-near-total-projection-fan-in-lower-bound/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
@@ -71,6 +74,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `formal-verification` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
 | `formal-verification` | [Bit-Vector Reachability for Floating-Point Neural Networks Is NEXPTIME-Complete for Effective Arithmetic](discoveries/quantized-fnn-floating-point-bv-reach-nexptime-complete/README.md) | `research-result` | 2026-12-25 | `active` | 8 |
 | `formal-verification` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
+| `formal-verification` | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `formal-verification` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `formal-verification` | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `research-result` | 2026-12-28 | `active` | 4 |
 | `formal-verification` | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
@@ -135,6 +139,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `robotics` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `scheduling` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `scheduling` | [A Square-Root Lower Bound for Eliminating Migration under Restricted Assignment](discoveries/migration-elimination-restricted-assignment-sqrt-m-copies/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
+| `scheduling` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `scheduling` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `scheduling` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `shape-optimization` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
@@ -152,6 +157,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `theoretical-computer-science` | [Logarithmic Overhead with High Probability for Tiny Object Reallocation](discoveries/memory-reallocation-tiny-objects-whp-log-overhead/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `theoretical-computer-science` | [A Square-Root Lower Bound for Eliminating Migration under Restricted Assignment](discoveries/migration-elimination-restricted-assignment-sqrt-m-copies/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `theoretical-computer-science` | [How the norm budget determines sum-of-squares degree for weak rank](discoveries/normwrank-polynomial-radius-linear-sos-degree/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
+| `theoretical-computer-science` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `theoretical-computer-science` | [A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization](discoveries/randomized-k-component-dynamization-k-over-log-k/README.md) | `research-result` | 2026-12-25 | `active` | 1 |
 | `theoretical-computer-science` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `theoretical-computer-science` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
@@ -179,12 +185,14 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `lean-formalized` | [Scale-Free Optimality and a 1.576 Lower Bound for Universally Truthful Two-Machine Scheduling](discoveries/nisan-ronen-two-machine-universal-vs-tie-separation/README.md) | `T1`, `T2`, `T3`, `T4` | 2026-12-26 |
 | `lean-formalized` | [Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques](discoveries/noisy-network-gme-clique-chain-polylog-degree-agme/README.md) | `T1`, `T2` | 2026-12-20 |
 | `lean-formalized` | [Sharp Error Dependence for One-Bit-Probe Set Membership](discoveries/one-bit-probe-membership-sharp-error-lower-bound/README.md) | `T1` | 2026-12-24 |
+| `lean-formalized` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `T1` | 2026-12-28 |
 | `lean-formalized` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `T1` | 2026-12-17 |
 | `lean-formalized` | [Bit-Vector Reachability for Floating-Point Neural Networks Is NEXPTIME-Complete for Effective Arithmetic](discoveries/quantized-fnn-floating-point-bv-reach-nexptime-complete/README.md) | `T1`, `T2`, `T3`, `T4`, `T5` | 2026-12-25 |
 | `lean-formalized` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `T1`, `T2`, `T3`, `T4`, `T5` | 2026-12-24 |
 | `lean-formalized` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `A1` | 2026-12-26 |
 | `lean-formalized` | [Full-degree and orientation dimensions can separate in robust learning](discoveries/robust-pac-full-degree-dimension-separation/README.md) | `T1` | 2026-12-19 |
 | `lean-formalized` | [Vertex-cover reductions for nonbipartite chain-query resilience](discoveries/rpq-resilience-nonbipartite-chain-language-np-hard/README.md) | `T1` | 2026-12-19 |
+| `lean-formalized` | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `T1`, `T2` | 2026-12-28 |
 | `lean-formalized` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `T1`, `T2`, `T3` | 2026-12-17 |
 | `lean-formalized` | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `T1`, `T2` | 2026-12-28 |
 | `lean-formalized` | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `T1` | 2026-12-26 |
@@ -216,6 +224,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Sharp Error Dependence for One-Bit-Probe Set Membership](discoveries/one-bit-probe-membership-sharp-error-lower-bound/README.md) | `T2` | 2026-12-24 |
 | `analytical-proof` | [Square-root sample verification for unions of planar rectangles](discoveries/pac-verification-2d-rectangles-sqrtk-verifier/README.md) | `T1` | 2026-12-22 |
 | `analytical-proof` | [The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals](discoveries/parini-reverse-cheeger-square-convex-quadrilaterals/README.md) | `T1` | 2026-12-26 |
+| `analytical-proof` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `C1` | 2026-12-28 |
 | `analytical-proof` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `T1`, `T2` | 2026-12-20 |
 | `analytical-proof` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `T2` | 2026-12-17 |
 | `analytical-proof` | [Bit-Vector Reachability for Floating-Point Neural Networks Is NEXPTIME-Complete for Effective Arithmetic](discoveries/quantized-fnn-floating-point-bv-reach-nexptime-complete/README.md) | `T6`, `T7`, `N1` | 2026-12-25 |
@@ -253,6 +262,8 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-28 | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `invariant-theory`, `machine-learning`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
+| 2026-12-28 | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `control-theory`, `computability`, `formal-verification` | `lean-formalized` | `1.0.0` |
+| 2026-12-28 | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `theoretical-computer-science`, `scheduling`, `computational-complexity` | `analytical-proof`, `lean-formalized` | `1.0.0` |
 | 2026-12-27 | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `mathematical-imaging`, `inverse-problems`, `formal-verification` | `lean-formalized` | `1.0.0` |
 | 2026-12-26 | [Near-Total Projection Fan-In for Full Joins Under Local Degree Caps](discoveries/wcoj-near-total-projection-fan-in-lower-bound/README.md) | `data-management`, `database-theory` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-26 | [Linear Effective Distance for Union-Find on a Rotated Surface Code Memory Circuit](discoveries/union-find-surface-code-linear-effective-distance/README.md) | `quantum-information-science`, `quantum-error-correction`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |

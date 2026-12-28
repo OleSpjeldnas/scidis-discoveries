@@ -4,6 +4,9 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-28
 
+- Published `scalar-input-three-state-linear-mpc-gas-undecidable`, a Lean-verified undecidability theorem for three-state scalar-input horizon-one linear MPC with a fixed constraint count.
+- Published `pinwheel-scheduling-explicit-unary-pspace-complete`, establishing PSPACE-completeness for explicit unary pinwheel scheduling.
+
 - Published `symmetric-matrix-polynomial-separation-degree-n52`, proving quadratic separating degree for real symmetric matrices under simultaneous row and column permutations.
 
 ## 2026-12-27

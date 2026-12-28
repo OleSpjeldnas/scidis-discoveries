@@ -1,0 +1,28 @@
+id: scalar-input-three-state-linear-mpc-gas-undecidable
+title: "Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC"
+version: "1.0.0"
+published: 2026-12-28
+status: active
+category: research-result
+fields: [control-theory, computability, formal-verification]
+review_status: internally-reviewed
+summary: "A Lean-checked reduction encodes halting in global asymptotic stability of globally feasible rational horizon-one linear MPC with three states, one scalar control, identity weights and a fixed number of mixed inequalities."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For some positive fixed row count every deterministic binary-input Turing machine fails to return a correct GAS answer on some promised three-state scalar-input rational horizon-one identity-weight instance with b=(0,0,1), all d_i=-1 and h_i=0."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: ScalarMpc
+        declaration: ScalarMpc.Register.scalar_mpc
+  - id: T2
+    kind: theorem
+    statement: "A primitive recursive map sends each program to canonical bits of a promised instance under the same restrictions with a common row count, with GAS equivalent to halting on zero."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: ScalarMpc
+        declaration: ScalarMpc.Register.halting_to_bits

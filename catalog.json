@@ -1,5 +1,5 @@
 {
-  "count": 54,
+  "count": 56,
   "discoveries": [
     {
       "category": "research-result",
@@ -1612,6 +1612,47 @@
     },
     {
       "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "PW belongs to Machine.PSPACE. For every language in Machine.PSPACE one fixed Loop transducer with polynomial charged work and output length on all words emits a nonempty explicit list of positive unary deadlines admitting a bilateral schedule exactly on members."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "Explicit unary pinwheel feasibility is PSPACE-complete under deterministic polynomial-time many-one reductions in the ordinary Turing-machine model."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "lean-formalized"
+      ],
+      "fields": [
+        "theoretical-computer-science",
+        "scheduling",
+        "computational-complexity"
+      ],
+      "id": "pinwheel-scheduling-explicit-unary-pspace-complete",
+      "path": "discoveries/pinwheel-scheduling-explicit-unary-pspace-complete",
+      "published": "2026-12-28",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Unrestricted single-processor pinwheel feasibility is PSPACE-complete even when each agent has a separate unary deadline. Lean verifies the stack decider and bounded reduction, with two simulations in prose connecting them to Turing machines.",
+      "title": "Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 3,
       "claims": [
         {
@@ -2090,6 +2131,46 @@
       "status": "active",
       "summary": "For a class of regular path queries, a nonbipartite endpoint graph gives a uniform reduction from Vertex Cover to the problem of deleting as few facts as possible to make the query false.",
       "title": "Vertex-cover reductions for nonbipartite chain-query resilience",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For some positive fixed row count every deterministic binary-input Turing machine fails to return a correct GAS answer on some promised three-state scalar-input rational horizon-one identity-weight instance with b=(0,0,1), all d_i=-1 and h_i=0."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "A primitive recursive map sends each program to canonical bits of a promised instance under the same restrictions with a common row count, with GAS equivalent to halting on zero."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "control-theory",
+        "computability",
+        "formal-verification"
+      ],
+      "id": "scalar-input-three-state-linear-mpc-gas-undecidable",
+      "path": "discoveries/scalar-input-three-state-linear-mpc-gas-undecidable",
+      "published": "2026-12-28",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "A Lean-checked reduction encodes halting in global asymptotic stability of globally feasible rational horizon-one linear MPC with three states, one scalar control, identity weights and a fixed number of mixed inequalities.",
+      "title": "Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC",
       "version": "1.0.0"
     },
     {
