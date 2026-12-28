@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 53
-- **Total claims:** 153
-- **By category:** `research-result`: 53
-- **By status:** `active`: 53
+- **Discoveries:** 54
+- **Total claims:** 157
+- **By category:** `research-result`: 54
+- **By status:** `active`: 54
 
 ## By Field
 
@@ -72,6 +72,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `formal-verification` | [Bit-Vector Reachability for Floating-Point Neural Networks Is NEXPTIME-Complete for Effective Arithmetic](discoveries/quantized-fnn-floating-point-bv-reach-nexptime-complete/README.md) | `research-result` | 2026-12-25 | `active` | 8 |
 | `formal-verification` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `formal-verification` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `formal-verification` | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `research-result` | 2026-12-28 | `active` | 4 |
 | `formal-verification` | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `formal-verification` | [Linear Effective Distance for Union-Find on a Rotated Surface Code Memory Circuit](discoveries/union-find-surface-code-linear-effective-distance/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `formal-verification` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
@@ -87,6 +88,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `invariant-theory` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `research-result` | 2026-12-20 | `active` | 2 |
 | `invariant-theory` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `research-result` | 2026-12-25 | `active` | 9 |
 | `invariant-theory` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `research-result` | 2026-12-25 | `active` | 7 |
+| `invariant-theory` | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `research-result` | 2026-12-28 | `active` | 4 |
 | `inverse-problems` | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `research-result` | 2026-12-27 | `active` | 2 |
 | `inverse-problems` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `research-result` | 2026-12-20 | `active` | 2 |
 | `inverse-problems` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `research-result` | 2026-12-25 | `active` | 9 |
@@ -96,6 +98,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `linear-matrix-inequalities` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `machine-learning` | [Square-root sample verification for unions of planar rectangles](discoveries/pac-verification-2d-rectangles-sqrtk-verifier/README.md) | `research-result` | 2026-12-22 | `active` | 1 |
 | `machine-learning` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
+| `machine-learning` | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `research-result` | 2026-12-28 | `active` | 4 |
 | `machine-learning-theory` | [Multi-output two-layer ReLU surjectivity is Π₂ᵖ-complete, and bias removal fails for m = 2](discoveries/relu-2layer-multioutput-surjectivity-pi2p-complete/README.md) | `research-result` | 2026-12-20 | `active` | 5 |
 | `machine-unlearning` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `mathematical-imaging` | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `research-result` | 2026-12-27 | `active` | 2 |
@@ -183,6 +186,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `lean-formalized` | [Full-degree and orientation dimensions can separate in robust learning](discoveries/robust-pac-full-degree-dimension-separation/README.md) | `T1` | 2026-12-19 |
 | `lean-formalized` | [Vertex-cover reductions for nonbipartite chain-query resilience](discoveries/rpq-resilience-nonbipartite-chain-language-np-hard/README.md) | `T1` | 2026-12-19 |
 | `lean-formalized` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `T1`, `T2`, `T3` | 2026-12-17 |
+| `lean-formalized` | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `T1`, `T2` | 2026-12-28 |
 | `lean-formalized` | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `T1` | 2026-12-26 |
 | `lean-formalized` | [Linear Effective Distance for Union-Find on a Rotated Surface Code Memory Circuit](discoveries/union-find-surface-code-linear-effective-distance/README.md) | `T1` | 2026-12-26 |
 | `lean-formalized` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `T1`, `T2`, `T3`, `T4`, `T5`, `T6` | 2026-12-24 |
@@ -223,6 +227,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Viscosity-scale stability of perpendicularly stratified Couette flow](discoveries/stratified-couette-boussinesq-viscosity-scale-stability-threshold/README.md) | `T1` | 2026-12-26 |
 | `analytical-proof` | [Polynomial-Time Recovery at the Information Threshold for Sublinear Quantitative Group Testing](discoveries/sublinear-qgt-polynomial-time-information-threshold/README.md) | `T1` | 2026-12-26 |
 | `analytical-proof` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `T1`, `T2` | 2026-12-17 |
+| `analytical-proof` | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `C1`, `C2` | 2026-12-28 |
 | `analytical-proof` | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `C1` | 2026-12-26 |
 | `analytical-proof` | [Cost, time and length slack for undirected spanning trees](discoveries/undirected-length-constrained-spanning-tree-sh-cost-stretch-hardness/README.md) | `T1` | 2026-12-19 |
 | `analytical-proof` | [Linear Effective Distance for Union-Find on a Rotated Surface Code Memory Circuit](discoveries/union-find-surface-code-linear-effective-distance/README.md) | `C1` | 2026-12-26 |
@@ -247,6 +252,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-28 | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `invariant-theory`, `machine-learning`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
 | 2026-12-27 | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `mathematical-imaging`, `inverse-problems`, `formal-verification` | `lean-formalized` | `1.0.0` |
 | 2026-12-26 | [Near-Total Projection Fan-In for Full Joins Under Local Degree Caps](discoveries/wcoj-near-total-projection-fan-in-lower-bound/README.md) | `data-management`, `database-theory` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-26 | [Linear Effective Distance for Union-Find on a Rotated Surface Code Memory Circuit](discoveries/union-find-surface-code-linear-effective-distance/README.md) | `quantum-information-science`, `quantum-error-correction`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |

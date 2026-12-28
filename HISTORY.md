@@ -2,6 +2,10 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2026-12-28
+
+- Published `symmetric-matrix-polynomial-separation-degree-n52`, proving quadratic separating degree for real symmetric matrices under simultaneous row and column permutations.
+
 ## 2026-12-27
 
 - Published `coded-diffraction-uniform-phaselift-log-masks`, a Lean-verified uniform calibrated PhaseLift recovery theorem using logarithmically many coded diffraction masks.
