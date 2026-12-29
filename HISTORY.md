@@ -2,6 +2,10 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2026-12-29
+
+- Published `hornich-hlawka-lp-sharp-exponent-classification`, a computer-assisted proof of the sharp Hornich-Hlawka endpoint in real finite-dimensional sequence spaces.
+
 ## 2026-12-28
 
 - Published `scalar-input-three-state-linear-mpc-gas-undecidable`, a Lean-verified undecidability theorem for three-state scalar-input horizon-one linear MPC with a fixed constraint count.

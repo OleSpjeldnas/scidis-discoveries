@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 56
-- **Total claims:** 161
-- **By category:** `research-result`: 56
-- **By status:** `active`: 56
+- **Discoveries:** 57
+- **Total claims:** 163
+- **By category:** `research-result`: 57
+- **By status:** `active`: 57
 
 ## By Field
 
@@ -80,6 +80,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `formal-verification` | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `formal-verification` | [Linear Effective Distance for Union-Find on a Rotated Surface Code Memory Circuit](discoveries/union-find-surface-code-linear-effective-distance/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `formal-verification` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
+| `functional-analysis` | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `gaussian-analysis` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `graph-theory` | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `graph-theory` | [The Havet–Thomassé Tree Embedding Bound for All Sufficiently Large Orders](discoveries/havet-thomasse-tournament-tree-embedding-large-n/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
@@ -89,6 +90,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `group-testing` | [Polynomial-Time Recovery at the Information Threshold for Sublinear Quantitative Group Testing](discoveries/sublinear-qgt-polynomial-time-information-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `information-theory` | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `information-theory` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `research-result` | 2026-12-19 | `active` | 2 |
+| `interval-arithmetic` | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `invariant-theory` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `research-result` | 2026-12-20 | `active` | 2 |
 | `invariant-theory` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `research-result` | 2026-12-25 | `active` | 9 |
 | `invariant-theory` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `research-result` | 2026-12-25 | `active` | 7 |
@@ -210,6 +212,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `T1` | 2026-12-19 |
 | `analytical-proof` | [The Havet–Thomassé Tree Embedding Bound for All Sufficiently Large Orders](discoveries/havet-thomasse-tournament-tree-embedding-large-n/README.md) | `T1` | 2026-12-26 |
 | `analytical-proof` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `T1`, `T2`, `N1`, `T3`, `T4`, `T5` | 2026-12-25 |
+| `analytical-proof` | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `T1`, `C1` | 2026-12-29 |
 | `analytical-proof` | [Linear effective distance for hypergraph Union-Find across transversal CNOT layers](discoveries/hypergraph-uf-transversal-cnot-linear-effective-distance/README.md) | `C1` | 2026-12-26 |
 | `analytical-proof` | [Near-linear queue scaling for input-queued switches at arbitrary admissible rates](discoveries/input-queued-switch-near-linear-queue-scaling-all-rates/README.md) | `C1` | 2026-12-26 |
 | `analytical-proof` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `T2` | 2026-12-17 |
@@ -261,6 +264,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `functional-analysis`, `interval-arithmetic` | `analytical-proof` | `1.0.0` |
 | 2026-12-28 | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `invariant-theory`, `machine-learning`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
 | 2026-12-28 | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `control-theory`, `computability`, `formal-verification` | `lean-formalized` | `1.0.0` |
 | 2026-12-28 | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `theoretical-computer-science`, `scheduling`, `computational-complexity` | `analytical-proof`, `lean-formalized` | `1.0.0` |

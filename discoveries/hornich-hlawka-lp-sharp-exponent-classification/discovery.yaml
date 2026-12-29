@@ -1,0 +1,25 @@
+id: hornich-hlawka-lp-sharp-exponent-classification
+title: "The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces"
+version: "1.0.0"
+published: 2026-12-29
+status: active
+category: research-result
+fields: [functional-analysis, interval-arithmetic]
+review_status: internally-reviewed
+summary: "A computer-assisted proof establishes the Hornich-Hlawka inequality at p₀ = log(3)/log(3/2) in every finite real dimension. Lee's reduction gives the full range in dimensions at least three."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For p₀ = log(3)/log(3/2), all N ≥ 1 and all x,y,z in real ℓ_p₀^N, the sum of their norms and the norm of their sum dominates the sum of the three pair-sum norms."
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/check.py", "--control"]
+        expected:
+          stdout_exact: "Negative control passed"
+  - id: C1
+    kind: theorem
+    statement: "For each N ≥ 3, real ℓ_p^N is Hornich-Hlawka exactly for 1 ≤ p ≤ p₀, using Lee's Theorem 1.1 for the intermediate range."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof

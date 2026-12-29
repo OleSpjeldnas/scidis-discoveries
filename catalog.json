@@ -1,5 +1,5 @@
 {
-  "count": 56,
+  "count": 57,
   "discoveries": [
     {
       "category": "research-result",
@@ -818,6 +818,45 @@
       "status": "active",
       "summary": "For K generic real signals of length p under random cyclic shifts (b = 1) or shifts and reflections (b = 2), the second and third moments determine the weights and signals up to symmetry when K \u2264 p/(6b) \u2212 64\u221ap or p \u2265 60\u2308bK/2\u2309 + 240, while finite-list recovery fails for K > p/(6b) + 4, so the capacity is p/(6b) + O(\u221ap). The proof is hand-written with six exact determinant certificates; the exact finite threshold of Conjecture 4.9 of Bandeira et al. remains open.",
       "title": "Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For p\u2080 = log(3)/log(3/2), all N \u2265 1 and all x,y,z in real \u2113_p\u2080^N, the sum of their norms and the norm of their sum dominates the sum of the three pair-sum norms."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "For each N \u2265 3, real \u2113_p^N is Hornich-Hlawka exactly for 1 \u2264 p \u2264 p\u2080, using Lee's Theorem 1.1 for the intermediate range."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "functional-analysis",
+        "interval-arithmetic"
+      ],
+      "id": "hornich-hlawka-lp-sharp-exponent-classification",
+      "path": "discoveries/hornich-hlawka-lp-sharp-exponent-classification",
+      "published": "2026-12-29",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "A computer-assisted proof establishes the Hornich-Hlawka inequality at p\u2080 = log(3)/log(3/2) in every finite real dimension. Lee's reduction gives the full range in dimensions at least three.",
+      "title": "The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces",
       "version": "1.0.0"
     },
     {
