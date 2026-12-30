@@ -4,15 +4,16 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 61
-- **Total claims:** 176
-- **By category:** `research-result`: 61
-- **By status:** `active`: 61
+- **Discoveries:** 62
+- **Total claims:** 177
+- **By category:** `research-result`: 62
+- **By status:** `active`: 62
 
 ## By Field
 
 | Field | Discovery | Category | Published | Status | Claims |
 | :--- | :--- | :--- | :--- | :--- | ---: |
+| `algebra` | [Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils](discoveries/paz-sharp-length-regular-doubled-pencils/README.md) | `research-result` | 2026-12-30 | `active` | 1 |
 | `algorithms` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `algorithms` | [Logarithmic Overhead with High Probability for Tiny Object Reallocation](discoveries/memory-reallocation-tiny-objects-whp-log-overhead/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `applied-probability` | [Near-linear queue scaling for input-queued switches at arbitrary admissible rates](discoveries/input-queued-switch-near-linear-queue-scaling-all-rates/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
@@ -112,6 +113,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `inverse-problems` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `research-result` | 2026-12-25 | `active` | 7 |
 | `learning-theory` | [Full-degree and orientation dimensions can separate in robust learning](discoveries/robust-pac-full-degree-dimension-separation/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `linear-algebra` | [A Leading Constant of One for Matrix Algebra Length](discoveries/matrix-algebra-length-leading-constant-one/README.md) | `research-result` | 2026-12-26 | `active` | 6 |
+| `linear-algebra` | [Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils](discoveries/paz-sharp-length-regular-doubled-pencils/README.md) | `research-result` | 2026-12-30 | `active` | 1 |
 | `linear-matrix-inequalities` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `machine-learning` | [Square-root sample verification for unions of planar rectangles](discoveries/pac-verification-2d-rectangles-sqrtk-verifier/README.md) | `research-result` | 2026-12-22 | `active` | 1 |
 | `machine-learning` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
@@ -120,6 +122,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `machine-unlearning` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `mathematical-imaging` | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `research-result` | 2026-12-27 | `active` | 2 |
 | `mathematical-imaging` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `research-result` | 2026-12-25 | `active` | 9 |
+| `mathematical-physics` | [Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils](discoveries/paz-sharp-length-regular-doubled-pencils/README.md) | `research-result` | 2026-12-30 | `active` | 1 |
 | `mechanism-design` | [Scale-Free Optimality and a 1.576 Lower Bound for Universally Truthful Two-Machine Scheduling](discoveries/nisan-ronen-two-machine-universal-vs-tie-separation/README.md) | `research-result` | 2026-12-26 | `active` | 5 |
 | `motion-planning` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `network-entanglement` | [Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques](discoveries/noisy-network-gme-clique-chain-polylog-degree-agme/README.md) | `research-result` | 2026-12-20 | `active` | 4 |
@@ -246,6 +249,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `T1` | 2026-12-29 |
 | `analytical-proof` | [Square-root sample verification for unions of planar rectangles](discoveries/pac-verification-2d-rectangles-sqrtk-verifier/README.md) | `T1` | 2026-12-22 |
 | `analytical-proof` | [The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals](discoveries/parini-reverse-cheeger-square-convex-quadrilaterals/README.md) | `T1` | 2026-12-26 |
+| `analytical-proof` | [Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils](discoveries/paz-sharp-length-regular-doubled-pencils/README.md) | `T1` | 2026-12-30 |
 | `analytical-proof` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `C1` | 2026-12-28 |
 | `analytical-proof` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `T1`, `T2` | 2026-12-20 |
 | `analytical-proof` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `T2` | 2026-12-17 |
@@ -287,6 +291,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-30 | [Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils](discoveries/paz-sharp-length-regular-doubled-pencils/README.md) | `linear-algebra`, `algebra`, `mathematical-physics` | `analytical-proof` | `1.0.0` |
 | 2026-12-30 | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `approximation-algorithms`, `computational-complexity`, `combinatorial-optimization`, `computational-biology` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-29 | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `combinatorics`, `online-algorithms`, `graph-coloring` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-29 | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `functional-analysis`, `interval-arithmetic` | `analytical-proof` | `1.0.0` |

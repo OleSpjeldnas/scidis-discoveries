@@ -1,5 +1,5 @@
 {
-  "count": 61,
+  "count": 62,
   "discoveries": [
     {
       "category": "research-result",
@@ -1876,6 +1876,37 @@
       "status": "active",
       "summary": "An analytic reduction and a computer-assisted interval cover give the sharp reverse Cheeger bound and its equality case for convex quadrilaterals.",
       "title": "The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 1,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every integer $d\\ge1$, every field $F$, and every subset $S\\subseteq\\mathrm{Mat}_{2d}(F)$ generating that matrix algebra as a unital $F$-algebra, put $n=2d$ and $V=F I+\\mathrm{span}_F(S)$. If over an algebraic closure of $F$ a generic projective line in $V$ has every eigenspace of dimension at most two at every parameter, including infinity, then $\\ell(S)\\le4d-2=2n-2$."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "linear-algebra",
+        "algebra",
+        "mathematical-physics"
+      ],
+      "id": "paz-sharp-length-regular-doubled-pencils",
+      "path": "discoveries/paz-sharp-length-regular-doubled-pencils",
+      "published": "2026-12-30",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every integer $d\\ge1$, every field $F$, and every subset $S\\subseteq\\mathrm{Mat}_{2d}(F)$ generating that matrix algebra as a unital $F$-algebra, put $n=2d$ and $V=F I+\\mathrm{span}_F(S)$. If over an algebraic closure of $F$ a generic projective line in $V$ has every eigenspace of dimension at most two at every parameter, including infinity, then $\\ell(S)\\le4d-2=2n-2$.",
+      "title": "Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils",
       "version": "1.0.0"
     },
     {

@@ -1,0 +1,17 @@
+id: paz-sharp-length-regular-doubled-pencils
+title: "Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils"
+version: "1.0.0"
+published: 2026-12-30
+status: active
+category: research-result
+fields: [linear-algebra, algebra, mathematical-physics]
+review_status: internally-reviewed
+summary: >-
+  For every integer $d\ge1$, every field $F$, and every subset $S\subseteq\mathrm{Mat}_{2d}(F)$ generating that matrix algebra as a unital $F$-algebra, put $n=2d$ and $V=F I+\mathrm{span}_F(S)$. If over an algebraic closure of $F$ a generic projective line in $V$ has every eigenspace of dimension at most two at every parameter, including infinity, then $\ell(S)\le4d-2=2n-2$.
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every integer $d\ge1$, every field $F$, and every subset $S\subseteq\mathrm{Mat}_{2d}(F)$ generating that matrix algebra as a unital $F$-algebra, put $n=2d$ and $V=F I+\mathrm{span}_F(S)$. If over an algebraic closure of $F$ a generic projective line in $V$ has every eigenspace of dimension at most two at every parameter, including infinity, then $\ell(S)\le4d-2=2n-2$.
+    paper_anchor: "#t1"
+    evidence: [{method: analytical-proof}]
