@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 60
-- **Total claims:** 173
-- **By category:** `research-result`: 60
-- **By status:** `active`: 60
+- **Discoveries:** 61
+- **Total claims:** 176
+- **By category:** `research-result`: 61
+- **By status:** `active`: 61
 
 ## By Field
 
@@ -16,6 +16,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `algorithms` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `algorithms` | [Logarithmic Overhead with High Probability for Tiny Object Reallocation](discoveries/memory-reallocation-tiny-objects-whp-log-overhead/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `applied-probability` | [Near-linear queue scaling for input-queued switches at arbitrary admissible rates](discoveries/input-queued-switch-near-linear-queue-scaling-all-rates/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
+| `approximation-algorithms` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `research-result` | 2026-12-30 | `active` | 3 |
 | `approximation-algorithms` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `approximation-algorithms` | [Cost, time and length slack for undirected spanning trees](discoveries/undirected-length-constrained-spanning-tree-sh-cost-stretch-hardness/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `approximation-algorithms` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
@@ -28,6 +29,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `coding-theory` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `research-result` | 2026-12-17 | `active` | 4 |
 | `coding-theory` | [Polynomial-Time Recovery at the Information Threshold for Sublinear Quantitative Group Testing](discoveries/sublinear-qgt-polynomial-time-information-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `combinatorial-optimization` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
+| `combinatorial-optimization` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `research-result` | 2026-12-30 | `active` | 3 |
 | `combinatorics` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `combinatorics` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `combinatorics` | [A one-out-of-six maximin share for five agents](discoveries/five-agent-one-out-of-six-ordinal-mms-existence/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
@@ -39,7 +41,9 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `combinatorics` | [Stembridge's Monomial Characters on Products of Interval Sums](discoveries/stembridge-monomial-character-interval-products/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `combinatorics-on-words` | [How much can one edit increase the number of cyclic BWT runs?](discoveries/bwt-runs-single-edit-polynomial-r-constant-sensitivity/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `computability` | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
+| `computational-biology` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `research-result` | 2026-12-30 | `active` | 3 |
 | `computational-complexity` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `computational-complexity` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `research-result` | 2026-12-30 | `active` | 3 |
 | `computational-complexity` | [Sharp Error Dependence for One-Bit-Probe Set Membership](discoveries/one-bit-probe-membership-sharp-error-lower-bound/README.md) | `research-result` | 2026-12-24 | `active` | 2 |
 | `computational-complexity` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `computational-complexity` | [Bit-Vector Reachability for Floating-Point Neural Networks Is NEXPTIME-Complete for Effective Arithmetic](discoveries/quantized-fnn-floating-point-bv-reach-nexptime-complete/README.md) | `research-result` | 2026-12-25 | `active` | 8 |
@@ -231,6 +235,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `T2` | 2026-12-17 |
 | `analytical-proof` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `T1`, `C1` | 2026-12-26 |
 | `analytical-proof` | [A Leading Constant of One for Matrix Algebra Length](discoveries/matrix-algebra-length-leading-constant-one/README.md) | `T1`, `C1`, `T2`, `T3`, `T4`, `T5` | 2026-12-26 |
+| `analytical-proof` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `T1`, `T2`, `T3` | 2026-12-30 |
 | `analytical-proof` | [A Square-Root Lower Bound for Eliminating Migration under Restricted Assignment](discoveries/migration-elimination-restricted-assignment-sqrt-m-copies/README.md) | `C1` | 2026-12-26 |
 | `analytical-proof` | [Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity](discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2/README.md) | `T1` | 2026-12-24 |
 | `analytical-proof` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `T3` | 2026-12-17 |
@@ -268,6 +273,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `exact-computation` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `C1` | 2026-12-19 |
 | `exact-computation` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `C1` | 2026-12-25 |
 | `exact-computation` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `T1`, `T2` | 2026-12-29 |
+| `exact-computation` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `T1`, `T2`, `T3` | 2026-12-30 |
 | `exact-computation` | [Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity](discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2/README.md) | `C1` | 2026-12-24 |
 | `exact-computation` | [Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques](discoveries/noisy-network-gme-clique-chain-polylog-degree-agme/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `T1`, `C1` | 2026-12-29 |
@@ -281,6 +287,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-30 | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `approximation-algorithms`, `computational-complexity`, `combinatorial-optimization`, `computational-biology` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-29 | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `combinatorics`, `online-algorithms`, `graph-coloring` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-29 | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `functional-analysis`, `interval-arithmetic` | `analytical-proof` | `1.0.0` |
 | 2026-12-29 | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `online-algorithms`, `scheduling`, `combinatorial-optimization`, `formal-verification` | `exact-computation`, `lean-formalized` | `1.0.0` |
