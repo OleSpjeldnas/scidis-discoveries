@@ -1,5 +1,5 @@
 {
-  "count": 60,
+  "count": 61,
   "discoveries": [
     {
       "category": "research-result",
@@ -1325,6 +1325,60 @@
       "status": "active",
       "summary": "Elastic regions and randomly sized arenas yield a Lean-verified logarithmic tail bound per update for arbitrary integer sizes up to \u03b5\u2074M.",
       "title": "Logarithmic Overhead with High Probability for Tiny Object Reallocation",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 3,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof",
+            "exact-computation"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every fixed h \u2265 2 and 0 < \u03b4 < 1, deterministic ETH excludes deterministic polynomial-time (2\u2212\u03b4)-approximation of unweighted metric SP-MSA. Randomized ETH excludes bounded-error randomized polynomial-time approximation at the same ratio. Even with a growing polynomial-size alphabet, unique letters, equal lengths L, unit gaps, distances in {0,1,2}, D\u1d62\u2c7c = L+2M for every distinct pair (M the maximum offset), and explicit polynomial-size mutually consistent laws on simultaneously pairwise-optimal alignments of all subsets of at most h rows, distinguishing OPT = D from OPT > (2\u2212\u03b4)D is hard under the respective hypotheses. Here D is the sum of pair optima."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof",
+            "exact-computation"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Unconditionally, for each fixed k \u2265 3 the supremum of OPT/D for k rows with D > 0 is 2\u22122/k, even restricted to exact pair regularity and {0,1,2} metrics. Over all k it is 2. Exact projected-path consistency through any fixed arity h \u2265 2, and even 2 \u2264 h = o(log k), has integrality gap tending to 2 on polynomial-size {0,1,2}-metric instances."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof",
+            "exact-computation"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "Deterministic polynomial algorithms for rational metrics give the following bounds, with G the singleton cost and b, C, T positive fixed integers, 0 < \u03c1 \u2264 1 fixed rational. (a) Squared Euclidean letter metrics (including weighted Hamming, weighted tree and finite \u2113\u2081 metrics, hence star indel costs) give cost \u2264 2D \u2212 M\u00b2/(kR), with M the diagonal cost in chosen optimal pair paths and R the sum of squared occurrence norms. With the gap represented at the origin one also gets 2D \u2212 D\u00b2/(kR) and ratio 2\u2212\u03c1/4 for OPT \u2265 \u03c1G. Letter geometry alone gives ratio 1.96 for equal lengths, unit gaps and cross costs in [c,2c], 0 < c \u2264 1. A zero denominator means zero improvement. Each of (b) at most b symbols per row and OPT \u2265 \u03c1G, (c) the polynomial T-path event test \u2211U\u2090\u1d62 \u2264 10\u207b\u2076 TD including its exact-interchangeability variant, and (d) disjoint row alphabets, unit gaps, cross costs in {1,2} constant on at most b classes per row by class rectangles except for \u2264 CG arbitrary entries across unordered pairs, gives ratio 2\u2212\u03b5 for a positive constant depending only on the fixed parameters."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "approximation-algorithms",
+        "computational-complexity",
+        "combinatorial-optimization",
+        "computational-biology"
+      ],
+      "id": "metric-sp-msa-factor-2-eth-hardness-and-barriers",
+      "path": "discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers",
+      "published": "2026-12-30",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Even when every small group can agree on optimal pair alignments, a global alignment can cost nearly twice the pairwise lower bound. Under ETH, no fixed improvement over two is possible in polynomial time. We give the sharp fixed-row ceiling and four structured regimes with improvements. Gusfield (1993) gave 2\u22122/k and Bafna\u2013Lawler\u2013Pevzner (1997) gave 2\u2212\u2113/k for fixed \u2113. Bonizzoni\u2013Della Vedova (2001) and Elias (2006) established NP-hardness results. Manthey (2003) proved MAX-SNP hardness for weighted MSA. As of 30 December 2026, to our knowledge based on targeted literature searches, the combined guarantees stated here are new. Priority remains provisional. The hardness uses ETH or randomized ETH and a growing polynomial alphabet. Hardness near two under P \u2260 NP alone or the Unique Games Conjecture (UGC) remains open here. The proofs are analytical, with finite Python sanity checks, and have not been formalized in a proof assistant.",
+      "title": "Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations",
       "version": "1.0.0"
     },
     {
