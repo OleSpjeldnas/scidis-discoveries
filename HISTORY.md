@@ -4,6 +4,9 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-29
 
+- Published `online-unit-interval-coloring-omega4`, establishing that 7 colors are necessary and sufficient for deterministic online coloring of exact unit intervals with clique number at most 4 (27-arrival computer-assisted forcing tree).
+- Published `discrete-reduce-max-bamboo-trimming-thresholds`, establishing the exact minimum garden size 8 for exceeding backlog 2S under discrete Reduce-Max and a fixed 11-bamboo garden forcing periodic violations under every tie rule.
+- Published `heterogeneous-online-bin-stretching-frontier`, a Lean 4 formalization establishing the uniform heterogeneous online bin stretching bounds 1.415918 <= R_m <= 77/40 = 1.925 for m >= 3 and (a, 1, 1) <= sqrt(2) for all positive a.
 - Published `hornich-hlawka-lp-sharp-exponent-classification`, a computer-assisted proof of the sharp Hornich-Hlawka endpoint in real finite-dimensional sequence spaces.
 
 ## 2026-12-28

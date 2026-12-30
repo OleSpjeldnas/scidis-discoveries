@@ -1,0 +1,86 @@
+id: discrete-reduce-max-bamboo-trimming-thresholds
+title: "Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming"
+version: "1.0.0"
+published: 2026-12-29
+status: active
+category: research-result
+fields:
+  - algorithms
+  - combinatorics
+  - scheduling
+  - formal-verification
+review_status: internally-reviewed
+summary: "Under discrete Reduce-Max bamboo garden trimming, n=7 or fewer bamboos remain strictly below twice total growth for all positive real rates, tie rules, and days, while n=8 attains a tie-free transient violation (46740/23369) extending to all n>=8. A fixed n=11 garden forces unique-winner violations (42268/21133) on precisely days 1602+967k, leaving the minimum forced-recurrence size open in [8, 11]; a different n=8 garden recurs at 7280/3639 under a chosen stationary tie rule."
+claims:
+  - id: C1
+    kind: theorem
+    statement: "For every integer 1 <= n <= 7, every positive real rate vector h = (h_1, ..., h_n) with sum S = sum(h_i), every legal discrete Reduce-Max cut sequence (under arbitrary tie breaking), and every day t >= 1, every pre-cut height is strictly less than 2S (worst-case supremum 2 for 2 <= n <= 7 and 1 for n = 1). The Lean soundness theorem Small.safe uses only standard axioms; the universal Lean theorem Small.at_most_seven additionally invokes 7 native_decide axioms (one per n in {1, ..., 7}). Independently, exact arbitrary-precision integer Python certificate verification checks all 26,621 preorder nodes of the minimal certificates (and 20,541 preorder nodes of the extended volume-and-age certificates)."
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        cwd: verification
+        command: ["python3", "verify.py"]
+        expected:
+          stdout_exact: |
+            verified n 2 with volume and age {'nodes': 1}
+            verified n 3 with volume and age {'nodes': 12, 'deepest': 4, 'internal': 4}
+            verified n 4 with volume and age {'nodes': 54, 'deepest': 8, 'internal': 14}
+            verified n 5 with volume and age {'nodes': 239, 'deepest': 12, 'internal': 49}
+            verified n 6 with volume and age {'nodes': 1793, 'deepest': 16, 'internal': 302}
+            verified n 7 with volume and age {'nodes': 18442, 'deepest': 32, 'internal': 2646}
+            verified n 1 minimal {'nodes': 2, 'deepest': 1, 'internal': 1}
+            verified n 2 minimal {'nodes': 5, 'deepest': 2, 'internal': 2}
+            verified n 3 minimal {'nodes': 12, 'deepest': 4, 'internal': 4}
+            verified n 4 minimal {'nodes': 54, 'deepest': 8, 'internal': 14}
+            verified n 5 minimal {'nodes': 299, 'deepest': 12, 'internal': 61}
+            verified n 6 minimal {'nodes': 2333, 'deepest': 16, 'internal': 392}
+            verified n 7 minimal {'nodes': 23916, 'deepest': 32, 'internal': 3428}
+  - id: C2
+    kind: construction
+    statement: "For every integer n >= 8, there exists a fixed positive-rate bamboo garden whose discrete Reduce-Max trajectory exceeds 2S regardless of tie choices. At n = 8, the integer rates (11685, 3187, 2656, 2274, 1925, 797, 423, 422) with S = 23,369 have a unique maximum on every day (minimum winning margin 1 through the first state repeat p(260) = p(388), period 128) and exceed 2S = 46,738 uniquely on day 59 at 46,740/23,369 (transient); appending n - 8 positive rates summing to 1/2 extends the violation to every n > 8. Together with C1, the exact minimum size for a violation is n = 8."
+    paper_anchor: "#c2"
+    evidence:
+      - method: exact-computation
+        cwd: verification
+        command: ["python3", "forced.py"]
+        expected:
+          stdout_lines:
+            - "day 55 winner 0 height 35055 margin 7767 ages (3, 8, 10, 12, 1, 2, 6, 4)"
+            - "day 56 winner 3 height 29562 margin 346 ages (1, 9, 11, 13, 2, 3, 7, 5)"
+            - "day 57 winner 2 height 31872 margin 2 ages (2, 10, 12, 1, 3, 4, 8, 6)"
+            - "day 58 winner 1 height 35057 margin 2 ages (3, 11, 1, 2, 4, 5, 9, 7)"
+            - "day 59 winner 0 height 46740 margin 37115 ages (4, 1, 2, 3, 5, 6, 10, 8)"
+            - "verified 8 rates, S 23369 minimum winning margin 1 returned after 388 cuts to 260 period 128 pre-cut ages (2, 3, 5, 6, 8, 10, 1, 24)"
+            - "peaks [(59, 46740)] recurrent False"
+      - method: analytical-proof
+  - id: C3
+    kind: construction
+    statement: "At n = 11, the fixed integer-rate garden (10567, 2882, 2402, 2202, 1001, 725, 333, 318, 262, 232, 209) with S = 21,133 has a unique maximum on every day (minimum winning margin 1 across days 1-1902), repeats post-cut state p(935) = p(1902) (period 967), and exceeds 2S = 42,266 on precisely the days 1602 + 967k (k >= 0) with normalized peak 42,268/21,133 and asymptotic frequency 1/967, persisting under unnormalized coordinatewise perturbations strictly smaller than 1/4000. Thus n = 11 is sufficient for forced recurrence under all tie rules; the exact minimum forced-recurrence size remains open in [8, 11]."
+    paper_anchor: "#c3"
+    evidence:
+      - method: exact-computation
+        cwd: verification
+        command: ["python3", "forced.py"]
+        expected:
+          stdout_lines:
+            - "day 1598 winner 0 height 31701 margin 7479 ages (3, 8, 10, 11, 1, 2, 4, 6, 15, 13, 47)"
+            - "day 1599 winner 3 height 26424 margin 2 ages (1, 9, 11, 12, 2, 3, 5, 7, 16, 14, 48)"
+            - "day 1600 winner 2 height 28824 margin 4 ages (2, 10, 12, 1, 3, 4, 6, 8, 17, 15, 49)"
+            - "day 1601 winner 1 height 31702 margin 1 ages (3, 11, 1, 2, 4, 5, 7, 9, 18, 16, 50)"
+            - "day 1602 winner 0 height 42268 margin 31609 ages (4, 1, 2, 3, 5, 6, 8, 10, 19, 17, 51)"
+            - "verified 11 rates, S 21133 minimum winning margin 1 returned after 1902 cuts to 935 period 967 pre-cut ages (2, 6, 3, 5, 8, 10, 42, 18, 51, 25, 1)"
+            - "peaks [(1602, 42268)] recurrent True"
+      - method: analytical-proof
+  - id: C4
+    kind: construction
+    statement: "At n = 8, the fixed integer-rate garden (1820, 780, 520, 208, 144, 88, 61, 18) with S = 3,639, paired with a deterministic stationary tie-breaking policy specified by 21 exceptional age vectors deviating from lowest-index tie breaking, enters a cycle of period 283 after a 189-cut prefix and attains normalized peak 7,280/3,639 on precisely the days 190 + 283k (k >= 0). This example depends on the chosen tie rule (it does not force violations under all tie rules) and does not narrow the [8, 11] forced-recurrence interval."
+    paper_anchor: "#c4"
+    evidence:
+      - method: exact-computation
+        cwd: verification
+        command: ["python3", "cycle.py"]
+        expected:
+          stdout_lines:
+            - "length 189 ties 35 peaks [] end (4, 1, 2, 3, 5, 6, 9, 15)"
+            - "length 283 ties 44 peaks [(0, 7280)] end (4, 1, 2, 3, 5, 6, 9, 15)"
+            - "states 458 total 3639"

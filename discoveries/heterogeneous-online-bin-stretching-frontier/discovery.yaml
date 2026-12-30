@@ -1,0 +1,90 @@
+id: heterogeneous-online-bin-stretching-frontier
+title: "Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2"
+version: "1.0.0"
+published: 2026-12-29
+status: active
+category: research-result
+fields: [online-algorithms, scheduling, combinatorial-optimization, formal-verification]
+review_status: internally-reviewed
+summary: "Establishes a uniform deterministic upper bound of 77/40 = 1.925 for heterogeneous online bin stretching with arbitrary positive capacities and unrestricted bin count (improving the published Aspnes et al. 1993 factor 2 by 3/40), a lower bound ρ ≈ 1.41591846 > √2 for every m ≥ 3 (even when job count, total work, and OPT = 1 are announced), and a √2 upper bound for all equal-pair capacity triples (a, 1, 1) with a > 0. All headline results are formalized in pure-Std Lean 4.37.1."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every finite list of known positive capacities (s_0, ..., s_{m-1}) over a linearly ordered field with decidable comparisons (including Q via Std Rat and R mathematically) and every finite stream of positive jobs admitting an integral offline packing—or satisfying either the stated fractional relaxation (per-bin fractional count of jobs strictly exceeding 4s/5 at most 1) or the at most 2m+1 finite price tests at {0} union {s_i, 4s_i/5}—one explicit deterministic irrevocable online one-bit priority rule assigns every arrival to an original label i without future knowledge, total work, job count, or packing oracle, achieving 40 L_i <= 77 s_i (ratio 77/40 = 1.925) for every label i at every prefix. This improves the published Aspnes et al. (1993) fixed-target factor 2 by 3/40. The nine generic polymorphic online functions have empty axiom dependencies; closed Rat wrappers depend on standard axioms via Rat's field instance."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: Streaming
+        declaration: Window.streaming
+      - method: lean-formalized
+        workspace: local
+        target: Online
+        declaration: Window.fractional
+      - method: lean-formalized
+        workspace: local
+        target: Online
+        declaration: Window.finite_tests
+      - method: exact-computation
+        command: ["python3", "verification/scripts/check.py"]
+        expected:
+          stdout_regex: "DIFFERENTIAL PASS .* every label and refusal matched"
+  - id: T2
+    kind: theorem
+    statement: "Let rho be the unique root of F(x) = 6x^3 + 8x^2 - 17x - 9 = 0 on [1, 2], satisfying 1.4159184612549 < rho < 1.4159184612550 (strictly above sqrt(2)). For every m = 3 + n >= 3, on the fixed positive capacity vector C_n = (3 rho^2 + rho - 7, 1, rho, 0.1, ..., 0.1) with n copies of 0.1: (a) every deterministic irrevocable online policy faces a feasible stream of at most 6 positive jobs forcing L_i >= rho C_{n,i} for some bin i; (b) for every t < rho, even when exact job count m+6, exact total work sum(C_n), and OPT = 1 are revealed in advance on the same fixed C_n, every deterministic policy faces a feasible stream of m+6 positive jobs with total work sum(C_n) and OPT = 1 forcing L_i > t C_{n,i} for some bin i; and (c) on the three-machine integer vector (89, 206, 292), every deterministic policy faces a feasible stream of at most 6 positive integer jobs forcing stretch at least 413/292 > sqrt(2). Hence the uniform deterministic stretch satisfies R_m >= rho for every m >= 3."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: Endpoint
+        declaration: Stretch.Trap.endpoint
+      - method: lean-formalized
+        workspace: local
+        target: Integer
+        declaration: Stretch.Trap.compact
+      - method: lean-formalized
+        workspace: local
+        target: Corollaries
+        declaration: Corollaries.fixedAnnouncements
+      - method: exact-computation
+        command: ["python3", "verification/scripts/certificate.py"]
+        expected:
+          stdout_regex: "PASS exact arithmetic, branching, packing, minimax and polynomial bracket"
+  - id: T3
+    kind: theorem
+    statement: "Over any linearly ordered field with decidable comparisons containing s > 0 with s^2 = 2 (derived from HasSuprema over Dedekind-complete ordered fields), for every positive a > 0 (including a = 2/3 and a > 1 via label-exchange from (1, 1, a)), there exists a deterministic irrevocable online policy for capacities (a, 1, 1) achieving per-bin load at most s times capacity at every prefix of every feasible finite list of positive jobs. Over every complete ordered field, this separates the equal-pair family (a, 1, 1) from general unequal triples (a, 1, c), which admit no universal sqrt(2) guarantee by T2."
+    paper_anchor: "#t3"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: Main
+        declaration: Stretch.Frontier.Extra.New.equal_big
+      - method: lean-formalized
+        workspace: local
+        target: Corollaries
+        declaration: Corollaries.equalPairCuts
+      - method: lean-formalized
+        workspace: local
+        target: Corollaries
+        declaration: Corollaries.pairAndFailure
+  - id: N1
+    kind: negative
+    statement: "The T1 one-bit priority rule is tight at 77/40 on capacities (40, 41) with feasible jobs (37, 40), and the generalized local payment inequality (with a >= 1/2, g > 0, g + a <= R - 1, R < 2) fails for all R < 1/2 + sqrt(2) under a fixed window-bottom job and has exact real threshold R* = 3(1 + sqrt(17))/8 ≈ 1.9211646096 when the window job varies. Both results characterize the specific algorithm and local proof technique only; neither implies a lower bound on global online scheduling, and the optimal uniform stretch R_m remains open in [rho, 77/40]."
+    paper_anchor: "#n1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: Example
+        declaration: Window.Example.reaches
+      - method: lean-formalized
+        workspace: local
+        target: Limit
+        declaration: Window.Limit.obstruction
+      - method: lean-formalized
+        workspace: local
+        target: LocalCheck
+        declaration: Review.two_cases
+      - method: lean-formalized
+        workspace: local
+        target: LocalCheck
+        declaration: Review.at_endpoint

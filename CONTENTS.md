@@ -4,15 +4,16 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 57
-- **Total claims:** 163
-- **By category:** `research-result`: 57
-- **By status:** `active`: 57
+- **Discoveries:** 60
+- **Total claims:** 173
+- **By category:** `research-result`: 60
+- **By status:** `active`: 60
 
 ## By Field
 
 | Field | Discovery | Category | Published | Status | Claims |
 | :--- | :--- | :--- | :--- | :--- | ---: |
+| `algorithms` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `algorithms` | [Logarithmic Overhead with High Probability for Tiny Object Reallocation](discoveries/memory-reallocation-tiny-objects-whp-log-overhead/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `applied-probability` | [Near-linear queue scaling for input-queued switches at arbitrary admissible rates](discoveries/input-queued-switch-near-linear-queue-scaling-all-rates/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `approximation-algorithms` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
@@ -26,11 +27,14 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `coding-theory` | [Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity](discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `coding-theory` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `research-result` | 2026-12-17 | `active` | 4 |
 | `coding-theory` | [Polynomial-Time Recovery at the Information Threshold for Sublinear Quantitative Group Testing](discoveries/sublinear-qgt-polynomial-time-information-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
+| `combinatorial-optimization` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `combinatorics` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `combinatorics` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `combinatorics` | [A one-out-of-six maximin share for five agents](discoveries/five-agent-one-out-of-six-ordinal-mms-existence/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `combinatorics` | [The Havet–Thomassé Tree Embedding Bound for All Sufficiently Large Orders](discoveries/havet-thomasse-tournament-tree-embedding-large-n/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `combinatorics` | [Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity](discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `combinatorics` | [Single-Exponential Field Size Upper Bound for Square Maximally Recoverable Grid Codes with Two Global Parities](discoveries/mr-grid-h2-single-exponential/README.md) | `research-result` | 2026-12-17 | `active` | 4 |
+| `combinatorics` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `combinatorics` | [Full-degree and orientation dimensions can separate in robust learning](discoveries/robust-pac-full-degree-dimension-separation/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `combinatorics` | [Stembridge's Monomial Characters on Products of Interval Sums](discoveries/stembridge-monomial-character-interval-products/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `combinatorics-on-words` | [How much can one edit increase the number of cyclic BWT runs?](discoveries/bwt-runs-single-edit-polynomial-r-constant-sensitivity/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
@@ -60,6 +64,8 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `formal-verification` | [A square-root quantum query lower bound above n/2 for total Boolean functions](discoveries/boolean-quantum-query-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 1 |
 | `formal-verification` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `research-result` | 2026-12-17 | `active` | 9 |
 | `formal-verification` | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `research-result` | 2026-12-27 | `active` | 2 |
+| `formal-verification` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
+| `formal-verification` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `formal-verification` | [Linear effective distance for hypergraph Union-Find across transversal CNOT layers](discoveries/hypergraph-uf-transversal-cnot-linear-effective-distance/README.md) | `research-result` | 2026-12-26 | `active` | 5 |
 | `formal-verification` | [Near-linear queue scaling for input-queued switches at arbitrary admissible rates](discoveries/input-queued-switch-near-linear-queue-scaling-all-rates/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `formal-verification` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
@@ -82,6 +88,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `formal-verification` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `functional-analysis` | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `gaussian-analysis` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
+| `graph-coloring` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `graph-theory` | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `graph-theory` | [The Havet–Thomassé Tree Embedding Bound for All Sufficiently Large Orders](discoveries/havet-thomasse-tournament-tree-embedding-large-n/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `graph-theory` | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
@@ -116,6 +123,8 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `numerical-analysis` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `numerical-analysis` | [The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals](discoveries/parini-reverse-cheeger-square-convex-quadrilaterals/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `online-algorithms` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
+| `online-algorithms` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
+| `online-algorithms` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `online-algorithms` | [A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization](discoveries/randomized-k-component-dynamization-k-over-log-k/README.md) | `research-result` | 2026-12-25 | `active` | 1 |
 | `online-algorithms` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `optimization` | [A deterministic two-sided matrix-vector query lower bound for box-simplex games](discoveries/box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
@@ -140,6 +149,8 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `representation-theory` | [Stembridge's Monomial Characters on Products of Interval Sums](discoveries/stembridge-monomial-character-interval-products/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `robotics` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `scheduling` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
+| `scheduling` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
+| `scheduling` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `scheduling` | [A Square-Root Lower Bound for Eliminating Migration under Restricted Assignment](discoveries/migration-elimination-restricted-assignment-sqrt-m-copies/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `scheduling` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `scheduling` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
@@ -176,6 +187,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `lean-formalized` | [Uniform calibrated PhaseLift from logarithmically many coded diffraction masks](discoveries/coded-diffraction-uniform-phaselift-log-masks/README.md) | `T1`, `C1` | 2026-12-27 |
 | `lean-formalized` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `T1` | 2026-12-19 |
 | `lean-formalized` | [A one-out-of-six maximin share for five agents](discoveries/five-agent-one-out-of-six-ordinal-mms-existence/README.md) | `T1` | 2026-12-19 |
+| `lean-formalized` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `T1`, `T2`, `T3`, `N1` | 2026-12-29 |
 | `lean-formalized` | [Linear effective distance for hypergraph Union-Find across transversal CNOT layers](discoveries/hypergraph-uf-transversal-cnot-linear-effective-distance/README.md) | `T1`, `T2`, `T3`, `T4` | 2026-12-26 |
 | `lean-formalized` | [Near-linear queue scaling for input-queued switches at arbitrary admissible rates](discoveries/input-queued-switch-near-linear-queue-scaling-all-rates/README.md) | `T1`, `T2` | 2026-12-26 |
 | `lean-formalized` | [Definite Defectives on Kautz–Singleton Matches the Random-Design Achievability Constant](discoveries/kautz-singleton-dd-threshold/README.md) | `T1` | 2026-12-17 |
@@ -209,6 +221,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `A1`, `N1` | 2026-12-17 |
 | `analytical-proof` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `T1` | 2026-12-20 |
 | `analytical-proof` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `T1`, `N1`, `T2`, `T3`, `T4`, `T5`, `N2` | 2026-12-25 |
+| `analytical-proof` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `C2`, `C3` | 2026-12-29 |
 | `analytical-proof` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `T1` | 2026-12-19 |
 | `analytical-proof` | [The Havet–Thomassé Tree Embedding Bound for All Sufficiently Large Orders](discoveries/havet-thomasse-tournament-tree-embedding-large-n/README.md) | `T1` | 2026-12-26 |
 | `analytical-proof` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `T1`, `T2`, `N1`, `T3`, `T4`, `T5` | 2026-12-25 |
@@ -225,6 +238,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques](discoveries/noisy-network-gme-clique-chain-polylog-degree-agme/README.md) | `T3` | 2026-12-20 |
 | `analytical-proof` | [How the norm budget determines sum-of-squares degree for weak rank](discoveries/normwrank-polynomial-radius-linear-sos-degree/README.md) | `T1`, `T2` | 2026-12-26 |
 | `analytical-proof` | [Sharp Error Dependence for One-Bit-Probe Set Membership](discoveries/one-bit-probe-membership-sharp-error-lower-bound/README.md) | `T2` | 2026-12-24 |
+| `analytical-proof` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `T1` | 2026-12-29 |
 | `analytical-proof` | [Square-root sample verification for unions of planar rectangles](discoveries/pac-verification-2d-rectangles-sqrtk-verifier/README.md) | `T1` | 2026-12-22 |
 | `analytical-proof` | [The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals](discoveries/parini-reverse-cheeger-square-convex-quadrilaterals/README.md) | `T1` | 2026-12-26 |
 | `analytical-proof` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `C1` | 2026-12-28 |
@@ -250,10 +264,13 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `exact-computation` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `C1` | 2026-12-26 |
 | `exact-computation` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `C1`, `C2` | 2026-12-25 |
+| `exact-computation` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `C1`, `C2`, `C3`, `C4` | 2026-12-29 |
 | `exact-computation` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `C1` | 2026-12-19 |
 | `exact-computation` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `C1` | 2026-12-25 |
+| `exact-computation` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `T1`, `T2` | 2026-12-29 |
 | `exact-computation` | [Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity](discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2/README.md) | `C1` | 2026-12-24 |
 | `exact-computation` | [Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques](discoveries/noisy-network-gme-clique-chain-polylog-degree-agme/README.md) | `C1` | 2026-12-20 |
+| `exact-computation` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `T1`, `C1` | 2026-12-29 |
 | `exact-computation` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Multi-output two-layer ReLU surjectivity is Π₂ᵖ-complete, and bias removal fails for m = 2](discoveries/relu-2layer-multioutput-surjectivity-pi2p-complete/README.md) | `C1`, `C2`, `C3` | 2026-12-20 |
 | `exact-computation` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `C1` | 2026-12-17 |
@@ -264,7 +281,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `combinatorics`, `online-algorithms`, `graph-coloring` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-29 | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `functional-analysis`, `interval-arithmetic` | `analytical-proof` | `1.0.0` |
+| 2026-12-29 | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `online-algorithms`, `scheduling`, `combinatorial-optimization`, `formal-verification` | `exact-computation`, `lean-formalized` | `1.0.0` |
+| 2026-12-29 | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `algorithms`, `combinatorics`, `scheduling`, `formal-verification` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-28 | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `invariant-theory`, `machine-learning`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
 | 2026-12-28 | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `control-theory`, `computability`, `formal-verification` | `lean-formalized` | `1.0.0` |
 | 2026-12-28 | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `theoretical-computer-science`, `scheduling`, `computational-complexity` | `analytical-proof`, `lean-formalized` | `1.0.0` |

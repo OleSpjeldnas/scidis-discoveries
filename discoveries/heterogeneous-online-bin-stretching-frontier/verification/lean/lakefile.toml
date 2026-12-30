@@ -1,0 +1,156 @@
+name = "heterogeneous-online-bin-stretching-frontier"
+version = "0.1.0"
+defaultTargets = ["Streaming", "Endpoint", "Integer", "Main", "Corollaries", "Example", "Limit", "LocalCheck", "Driver", "Audit", "LowerAudit"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "Price"
+
+[[lean_lib]]
+name = "Policy"
+
+[[lean_lib]]
+name = "Scan"
+
+[[lean_lib]]
+name = "Cut"
+
+[[lean_lib]]
+name = "Payment"
+
+[[lean_lib]]
+name = "Fractional"
+
+[[lean_lib]]
+name = "Online"
+
+[[lean_lib]]
+name = "Streaming"
+
+[[lean_lib]]
+name = "Driver"
+
+[[lean_lib]]
+name = "Example"
+
+[[lean_lib]]
+name = "Limit"
+
+[[lean_lib]]
+name = "LocalCheck"
+
+[[lean_lib]]
+name = "Audit"
+
+[[lean_lib]]
+name = "Three"
+
+[[lean_lib]]
+name = "Adversary"
+
+[[lean_lib]]
+name = "Tree"
+
+[[lean_lib]]
+name = "Integer"
+
+[[lean_lib]]
+name = "LowerBound"
+
+[[lean_lib]]
+name = "Padding"
+
+[[lean_lib]]
+name = "Complete"
+
+[[lean_lib]]
+name = "Forecast"
+
+[[lean_lib]]
+name = "Endpoint"
+
+[[lean_lib]]
+name = "Geometry"
+
+[[lean_lib]]
+name = "Coins"
+
+[[lean_lib]]
+name = "Credit"
+
+[[lean_lib]]
+name = "Windows"
+
+[[lean_lib]]
+name = "Program"
+
+[[lean_lib]]
+name = "Safe"
+
+[[lean_lib]]
+name = "Cone"
+
+[[lean_lib]]
+name = "Reserve"
+
+[[lean_lib]]
+name = "Sparse"
+
+[[lean_lib]]
+name = "Plans"
+
+[[lean_lib]]
+name = "Wait"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Protect"
+
+[[lean_lib]]
+name = "Regions"
+
+[[lean_lib]]
+name = "Range"
+
+[[lean_lib]]
+name = "Endpoints"
+
+[[lean_lib]]
+name = "Coverage"
+
+[[lean_lib]]
+name = "Engine"
+
+[[lean_lib]]
+name = "Charge"
+
+[[lean_lib]]
+name = "Shape"
+
+[[lean_lib]]
+name = "CloseGame"
+
+[[lean_lib]]
+name = "CloseProof"
+
+[[lean_lib]]
+name = "Debit"
+
+[[lean_lib]]
+name = "High"
+
+[[lean_lib]]
+name = "HighProof"
+
+[[lean_lib]]
+name = "Main"
+
+[[lean_lib]]
+name = "Corollaries"
+
+[[lean_lib]]
+name = "LowerAudit"

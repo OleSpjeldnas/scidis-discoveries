@@ -1,0 +1,77 @@
+id: online-unit-interval-coloring-omega4
+title: "Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient"
+version: "1.0.0"
+published: 2026-12-29
+status: active
+category: research-result
+fields:
+  - combinatorics
+  - online-algorithms
+  - graph-coloring
+review_status: internally-reviewed
+summary: >-
+  For every deterministic online coloring algorithm that receives closed unit intervals one by
+  one with exact real coordinates and assigns irrevocable colors under clique bound ω ≤ 4,
+  seven colors are necessary and sufficient in the worst case. An adaptive forcing strategy of
+  at most 27 arrivals (integer starts m/1000 with 0 ≤ m ≤ 13040 and no coincident endpoints,
+  so open and half-open unit intervals agree) forces a seventh color against every deterministic
+  algorithm, giving a strict competitive-ratio lower bound of 7/4 at ω = 4; First-Fit achieves
+  the matching 7-color upper bound. This closes the gap above the ω = 4 specialization (6) of
+  Curbelo (arXiv:2612.41520v1, 24 December 2026) and Biró–Curbelo (2023) in the exact-unit
+  model, matching the proper-representation value 7 of Curbelo–Malko (DMTCS 2025). As of
+  29 December 2026, to our knowledge based on a targeted literature search, no prior proof
+  resolves the exact-unit case at ω ≤ 4; priority remains provisional. The proof is finite and
+  computer-assisted (not formalized in a proof assistant), with no asymptotic improvement and
+  no claim of minimal forcing horizon.
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every deterministic online coloring algorithm that receives closed unit intervals
+      [x, x+1] one by one, observes their exact real coordinates, and immediately assigns an
+      irrevocable color distinct from every earlier intersecting interval, if the input has
+      clique number ω ≤ 4 then 7 colors are necessary and sufficient in the worst case.
+      Specifically, an adaptive adversary of at most 27 arrivals (all of the form
+      [m/1000, (m+1000)/1000] with integer 0 ≤ m ≤ 13040 and pairwise distinct endpoints on
+      every play, so the lower bound also holds for open and half-open unit intervals) forces
+      a seventh color or a proper-coloring violation against every deterministic algorithm,
+      yielding a strict competitive-ratio lower bound of 7/4 at ω = 4; and First-Fit colors
+      every online unit-interval input with ω ≤ 4 using at most 7 colors. This proof is finite
+      and computer-assisted (not formalized in a proof assistant) for fixed ω = 4, with no
+      asymptotic improvement and no claim of minimal forcing horizon.
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Paper §4 gives the First-Fit 7-color upper bound for ω ≤ 4, the offline 4-coloring
+          bound (establishing the 7/4 ratio at ω = 4), the canonical-first-use relabeling
+          reduction covering algorithms with arbitrary label names and full coordinate memory,
+          and the backward induction from verified terminal configurations. An independent
+          blind audit re-verified the entire tree and a weighted canonical-branch enumeration
+          in C++ counting all 1,328,288,419 labeled positions and 586,443,600 leaves (summing
+          exact permutation weights across the 1,846,628 canonical nodes / 814,505 canonical
+          leaves), but this is an internal automated check, not external peer review, and the
+          theorem is not formalized in a proof assistant.
+      - method: exact-computation
+        command: ["python3", "-I", "verification/verify_tree.py"]
+        expected:
+          stdout_exact: "PASS 1846628 nodes, 814505 leaves by depth [(10, 7), (11, 202), (12, 1766), (13, 8600), (14, 24380), (15, 45493), (16, 61207), (17, 64260), (18, 42496), (19, 34501), (20, 41097), (21, 56784), (22, 90704), (23, 120748), (24, 107036), (25, 68800), (26, 36224), (27, 10200)]"
+  - id: C1
+    kind: construction
+    statement: >-
+      The symbolic difference-constraint certificate verification/proof.dag (SHA-256
+      48c2a36f7338a1b642913d566d58ff0ea3ecae260713d8ac86fe004be75c0e7b) consists of 3,539
+      strict difference-constraint rules of height 27 (10,722 conflict references and 9,716
+      continuations) passing all-pairs shortest-path projection checks, and expands and
+      quantizes byte-for-byte to the integer preorder witness verification/starts.txt.gz
+      (SHA-256 7fc8c3de683778061d8d27bcf3aa58832fb8ad7720e19ef0fc7d5267b480c95a; 1,846,628
+      canonical nodes and 814,505 canonical leaves at depths 10–27, 10,200 leaves at depth 27,
+      starts in [0, 13.040] with no coincident endpoints). This finite computer-assisted
+      certificate (not formalized in a proof assistant) verifies the 27-arrival lower bound
+      of T1 and makes no claim of minimal horizon or asymptotic improvement.
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "-I", "verification/check_dag.py", "verification/proof.dag"]
+        expected:
+          stdout_exact: "verification/proof.dag ('', [[1, 0, -14]], {'conflicts': 10722, 'continuations': 9716, 'rules': 3539, 'height': 27, 'nominal_nodes': 1436225059, 'nominal_leaves': 642586320})"

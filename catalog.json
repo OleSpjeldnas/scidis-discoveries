@@ -1,5 +1,5 @@
 {
-  "count": 57,
+  "count": 60,
   "discoveries": [
     {
       "category": "research-result",
@@ -636,6 +636,68 @@
     },
     {
       "category": "research-result",
+      "claim_count": 4,
+      "claims": [
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "For every integer 1 <= n <= 7, every positive real rate vector h = (h_1, ..., h_n) with sum S = sum(h_i), every legal discrete Reduce-Max cut sequence (under arbitrary tie breaking), and every day t >= 1, every pre-cut height is strictly less than 2S (worst-case supremum 2 for 2 <= n <= 7 and 1 for n = 1). The Lean soundness theorem Small.safe uses only standard axioms; the universal Lean theorem Small.at_most_seven additionally invokes 7 native_decide axioms (one per n in {1, ..., 7}). Independently, exact arbitrary-precision integer Python certificate verification checks all 26,621 preorder nodes of the minimal certificates (and 20,541 preorder nodes of the extended volume-and-age certificates)."
+        },
+        {
+          "id": "C2",
+          "kind": "construction",
+          "methods": [
+            "exact-computation",
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c2",
+          "statement": "For every integer n >= 8, there exists a fixed positive-rate bamboo garden whose discrete Reduce-Max trajectory exceeds 2S regardless of tie choices. At n = 8, the integer rates (11685, 3187, 2656, 2274, 1925, 797, 423, 422) with S = 23,369 have a unique maximum on every day (minimum winning margin 1 through the first state repeat p(260) = p(388), period 128) and exceed 2S = 46,738 uniquely on day 59 at 46,740/23,369 (transient); appending n - 8 positive rates summing to 1/2 extends the violation to every n > 8. Together with C1, the exact minimum size for a violation is n = 8."
+        },
+        {
+          "id": "C3",
+          "kind": "construction",
+          "methods": [
+            "exact-computation",
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c3",
+          "statement": "At n = 11, the fixed integer-rate garden (10567, 2882, 2402, 2202, 1001, 725, 333, 318, 262, 232, 209) with S = 21,133 has a unique maximum on every day (minimum winning margin 1 across days 1-1902), repeats post-cut state p(935) = p(1902) (period 967), and exceeds 2S = 42,266 on precisely the days 1602 + 967k (k >= 0) with normalized peak 42,268/21,133 and asymptotic frequency 1/967, persisting under unnormalized coordinatewise perturbations strictly smaller than 1/4000. Thus n = 11 is sufficient for forced recurrence under all tie rules; the exact minimum forced-recurrence size remains open in [8, 11]."
+        },
+        {
+          "id": "C4",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c4",
+          "statement": "At n = 8, the fixed integer-rate garden (1820, 780, 520, 208, 144, 88, 61, 18) with S = 3,639, paired with a deterministic stationary tie-breaking policy specified by 21 exceptional age vectors deviating from lowest-index tie breaking, enters a cycle of period 283 after a 189-cut prefix and attains normalized peak 7,280/3,639 on precisely the days 190 + 283k (k >= 0). This example depends on the chosen tie rule (it does not force violations under all tie rules) and does not narrow the [8, 11] forced-recurrence interval."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "algorithms",
+        "combinatorics",
+        "scheduling",
+        "formal-verification"
+      ],
+      "id": "discrete-reduce-max-bamboo-trimming-thresholds",
+      "path": "discoveries/discrete-reduce-max-bamboo-trimming-thresholds",
+      "published": "2026-12-29",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Under discrete Reduce-Max bamboo garden trimming, n=7 or fewer bamboos remain strictly below twice total growth for all positive real rates, tie rules, and days, while n=8 attains a tie-free transient violation (46740/23369) extending to all n>=8. A fixed n=11 garden forces unique-winner violations (42268/21133) on precisely days 1602+967k, leaving the minimum forced-recurrence size open in [8, 11]; a different n=8 garden recurs at 7280/3639 under a chosen stationary tie rule.",
+      "title": "Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 2,
       "claims": [
         {
@@ -818,6 +880,77 @@
       "status": "active",
       "summary": "For K generic real signals of length p under random cyclic shifts (b = 1) or shifts and reflections (b = 2), the second and third moments determine the weights and signals up to symmetry when K \u2264 p/(6b) \u2212 64\u221ap or p \u2265 60\u2308bK/2\u2309 + 240, while finite-list recovery fails for K > p/(6b) + 4, so the capacity is p/(6b) + O(\u221ap). The proof is hand-written with six exact determinant certificates; the exact finite threshold of Conjecture 4.9 of Bandeira et al. remains open.",
       "title": "Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 4,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized",
+            "exact-computation"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every finite list of known positive capacities (s_0, ..., s_{m-1}) over a linearly ordered field with decidable comparisons (including Q via Std Rat and R mathematically) and every finite stream of positive jobs admitting an integral offline packing\u2014or satisfying either the stated fractional relaxation (per-bin fractional count of jobs strictly exceeding 4s/5 at most 1) or the at most 2m+1 finite price tests at {0} union {s_i, 4s_i/5}\u2014one explicit deterministic irrevocable online one-bit priority rule assigns every arrival to an original label i without future knowledge, total work, job count, or packing oracle, achieving 40 L_i <= 77 s_i (ratio 77/40 = 1.925) for every label i at every prefix. This improves the published Aspnes et al. (1993) fixed-target factor 2 by 3/40. The nine generic polymorphic online functions have empty axiom dependencies; closed Rat wrappers depend on standard axioms via Rat's field instance."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized",
+            "exact-computation"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Let rho be the unique root of F(x) = 6x^3 + 8x^2 - 17x - 9 = 0 on [1, 2], satisfying 1.4159184612549 < rho < 1.4159184612550 (strictly above sqrt(2)). For every m = 3 + n >= 3, on the fixed positive capacity vector C_n = (3 rho^2 + rho - 7, 1, rho, 0.1, ..., 0.1) with n copies of 0.1: (a) every deterministic irrevocable online policy faces a feasible stream of at most 6 positive jobs forcing L_i >= rho C_{n,i} for some bin i; (b) for every t < rho, even when exact job count m+6, exact total work sum(C_n), and OPT = 1 are revealed in advance on the same fixed C_n, every deterministic policy faces a feasible stream of m+6 positive jobs with total work sum(C_n) and OPT = 1 forcing L_i > t C_{n,i} for some bin i; and (c) on the three-machine integer vector (89, 206, 292), every deterministic policy faces a feasible stream of at most 6 positive integer jobs forcing stretch at least 413/292 > sqrt(2). Hence the uniform deterministic stretch satisfies R_m >= rho for every m >= 3."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "Over any linearly ordered field with decidable comparisons containing s > 0 with s^2 = 2 (derived from HasSuprema over Dedekind-complete ordered fields), for every positive a > 0 (including a = 2/3 and a > 1 via label-exchange from (1, 1, a)), there exists a deterministic irrevocable online policy for capacities (a, 1, 1) achieving per-bin load at most s times capacity at every prefix of every feasible finite list of positive jobs. Over every complete ordered field, this separates the equal-pair family (a, 1, 1) from general unequal triples (a, 1, c), which admit no universal sqrt(2) guarantee by T2."
+        },
+        {
+          "id": "N1",
+          "kind": "negative",
+          "methods": [
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized",
+            "lean-formalized"
+          ],
+          "paper_anchor": "#n1",
+          "statement": "The T1 one-bit priority rule is tight at 77/40 on capacities (40, 41) with feasible jobs (37, 40), and the generalized local payment inequality (with a >= 1/2, g > 0, g + a <= R - 1, R < 2) fails for all R < 1/2 + sqrt(2) under a fixed window-bottom job and has exact real threshold R* = 3(1 + sqrt(17))/8 \u2248 1.9211646096 when the window job varies. Both results characterize the specific algorithm and local proof technique only; neither implies a lower bound on global online scheduling, and the optimal uniform stretch R_m remains open in [rho, 77/40]."
+        }
+      ],
+      "evidence_methods": [
+        "exact-computation",
+        "lean-formalized"
+      ],
+      "fields": [
+        "online-algorithms",
+        "scheduling",
+        "combinatorial-optimization",
+        "formal-verification"
+      ],
+      "id": "heterogeneous-online-bin-stretching-frontier",
+      "path": "discoveries/heterogeneous-online-bin-stretching-frontier",
+      "published": "2026-12-29",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Establishes a uniform deterministic upper bound of 77/40 = 1.925 for heterogeneous online bin stretching with arbitrary positive capacities and unrestricted bin count (improving the published Aspnes et al. 1993 factor 2 by 3/40), a lower bound \u03c1 \u2248 1.41591846 > \u221a2 for every m \u2265 3 (even when job count, total work, and OPT = 1 are announced), and a \u221a2 upper bound for all equal-pair capacity triples (a, 1, 1) with a > 0. All headline results are formalized in pure-Std Lean 4.37.1.",
+      "title": "Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound \u03c1 \u2248 1.415918 (m \u2265 3), and Equal-Pair Bound \u221a2",
       "version": "1.0.0"
     },
     {
@@ -1588,6 +1721,48 @@
       "summary": "Every static scheme that deterministically stores each subset of [n] of size at most r in m bits and answers membership with one randomized bit probe and two-sided error 0 < epsilon <= 1/4 needs m >= 2^{-40} min{n, r min{r, ln(n/r)}/epsilon^2} for r >= 16 and n >= 64r (machine-checked in Lean 4). This matches the epsilon^{-2} dependence of the 2002 upper bound of Buhrman, Miltersen, Radhakrishnan and Venkatesh up to constants when ln n <= r <= n^{1-b} for fixed b > 0.",
       "title": "Sharp Error Dependence for One-Bit-Probe Set Membership",
       "version": "1.0.1"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof",
+            "exact-computation"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every deterministic online coloring algorithm that receives closed unit intervals [x, x+1] one by one, observes their exact real coordinates, and immediately assigns an irrevocable color distinct from every earlier intersecting interval, if the input has clique number \u03c9 \u2264 4 then 7 colors are necessary and sufficient in the worst case. Specifically, an adaptive adversary of at most 27 arrivals (all of the form [m/1000, (m+1000)/1000] with integer 0 \u2264 m \u2264 13040 and pairwise distinct endpoints on every play, so the lower bound also holds for open and half-open unit intervals) forces a seventh color or a proper-coloring violation against every deterministic algorithm, yielding a strict competitive-ratio lower bound of 7/4 at \u03c9 = 4; and First-Fit colors every online unit-interval input with \u03c9 \u2264 4 using at most 7 colors. This proof is finite and computer-assisted (not formalized in a proof assistant) for fixed \u03c9 = 4, with no asymptotic improvement and no claim of minimal forcing horizon."
+        },
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "The symbolic difference-constraint certificate verification/proof.dag (SHA-256 48c2a36f7338a1b642913d566d58ff0ea3ecae260713d8ac86fe004be75c0e7b) consists of 3,539 strict difference-constraint rules of height 27 (10,722 conflict references and 9,716 continuations) passing all-pairs shortest-path projection checks, and expands and quantizes byte-for-byte to the integer preorder witness verification/starts.txt.gz (SHA-256 7fc8c3de683778061d8d27bcf3aa58832fb8ad7720e19ef0fc7d5267b480c95a; 1,846,628 canonical nodes and 814,505 canonical leaves at depths 10\u201327, 10,200 leaves at depth 27, starts in [0, 13.040] with no coincident endpoints). This finite computer-assisted certificate (not formalized in a proof assistant) verifies the 27-arrival lower bound of T1 and makes no claim of minimal horizon or asymptotic improvement."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "combinatorics",
+        "online-algorithms",
+        "graph-coloring"
+      ],
+      "id": "online-unit-interval-coloring-omega4",
+      "path": "discoveries/online-unit-interval-coloring-omega4",
+      "published": "2026-12-29",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every deterministic online coloring algorithm that receives closed unit intervals one by one with exact real coordinates and assigns irrevocable colors under clique bound \u03c9 \u2264 4, seven colors are necessary and sufficient in the worst case. An adaptive forcing strategy of at most 27 arrivals (integer starts m/1000 with 0 \u2264 m \u2264 13040 and no coincident endpoints, so open and half-open unit intervals agree) forces a seventh color against every deterministic algorithm, giving a strict competitive-ratio lower bound of 7/4 at \u03c9 = 4; First-Fit achieves the matching 7-color upper bound. This closes the gap above the \u03c9 = 4 specialization (6) of Curbelo (arXiv:2612.41520v1, 24 December 2026) and Bir\u00f3\u2013Curbelo (2023) in the exact-unit model, matching the proper-representation value 7 of Curbelo\u2013Malko (DMTCS 2025). As of 29 December 2026, to our knowledge based on a targeted literature search, no prior proof resolves the exact-unit case at \u03c9 \u2264 4; priority remains provisional. The proof is finite and computer-assisted (not formalized in a proof assistant), with no asymptotic improvement and no claim of minimal forcing horizon.",
+      "title": "Online unit-interval coloring at clique number \u03c9 \u2264 4: seven colors are necessary and sufficient",
+      "version": "1.0.0"
     },
     {
       "category": "research-result",

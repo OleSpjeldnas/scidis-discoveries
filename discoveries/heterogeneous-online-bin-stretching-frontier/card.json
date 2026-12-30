@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Heterogeneous Online Bin Stretching: 1.415918 ≤ R_m ≤ 77/40 and (a,1,1) ≤ √2",
+  "topic": "Online scheduling",
+  "field": "Combinatorial optimization",
+  "lead": "A deterministic one-bit priority rule lowers the uniform upper bound for heterogeneous online bin stretching from Aspnes et al. (1993)'s factor 2 to 77/40 = 1.925, while a six-job adversary raises the lower bound above √2 for all m ≥ 3 and every equal-pair triple (a,1,1) remains within √2.",
+  "metrics": [
+    {
+      "value": "77/40 (1.925)",
+      "label": "Uniform upper bound (vs. 2 prior)"
+    },
+    {
+      "value": "1.415918",
+      "label": "Lower bound ρ > √2 (all m ≥ 3)"
+    },
+    {
+      "value": "≤ √2",
+      "label": "Equal-pair triples (a,1,1), all a > 0"
+    }
+  ],
+  "result": "Three separate theorems in pure-Std Lean 4.37.1 bound deterministic irrevocable online bin stretching with known positive capacities: (T1) an explicit one-bit priority policy achieves per-bin load at most (77/40)s_i at every prefix for arbitrary bin count and capacity ratios under integral packing, fractional relaxation, or 2m+1 price tests; (T2) for every m ≥ 3, a fixed capacity vector forces ratio at least ρ ≈ 1.41591846 (unique root of 6x^3 + 8x^2 - 17x - 9 = 0 in [1,2], with integer 3-bin witness (89,206,292) forcing 413/292 > √2), persisting even when exact job count, total work, and OPT = 1 are revealed; (T3) every equal-pair triple (a,1,1) with a > 0 admits a √2-stretch deterministic policy at every prefix.",
+  "change": "Relative to the published fixed-target factor 2 of Aspnes, Azar, Fiat, Plotkin, and Waarts (STOC 1993 / JACM 1997, Lemma 3.2), T1 lowers the uniform upper bound by 3/40 to 1.925 using disjoint residual intervals across a single moving price cutoff. To our knowledge (literature search cutoff 2026-12-29), no prior published result establishes a deterministic uniform bound below 2 for unrestricted machine counts and arbitrary positive capacities, a deterministic lower bound strictly above √2 for m ≥ 3 in this model, or the √2 upper bound across all (a,1,1).",
+  "evidence": "All three headline theorems (T1–T3) plus policy tightness at 77/40 and the local payment barrier (N1) are formalized across 50 pure-Std Lean 4.37.1 modules with zero sorry and only standard axioms (propext, Classical.choice, Quot.sound); the nine generic online functions in T1 have empty axiom dependencies. Independent exact Python checks reproduce differential routing across 8,268 streams (73,843 decisions) and exact rational minimax game values (413/292 and q = 14159184612549/10^13). Limits: policy tightness at 77/40 and the local proof-technique barrier R* = 3(1+√17)/8 ≈ 1.9211646 concern only the submitted rule and local inequality, not global optimality; R_m remains open in [ρ, 1.925]. Residual priority risk includes unindexed theorems or unadvertised specializations (direct Google Scholar and automated DBLP access were unavailable; one 2010 CNKI record was abstract-only). No production workload or economic gain was measured.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}

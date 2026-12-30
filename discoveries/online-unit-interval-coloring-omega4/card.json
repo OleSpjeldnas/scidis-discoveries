@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Online unit-interval coloring at ω ≤ 4 needs 7 colors",
+  "topic": "Online graph coloring",
+  "field": "Combinatorics",
+  "lead": "Seven colors are necessary and sufficient to online-color exact unit intervals with clique number at most four, even when algorithms observe all disclosed real coordinates.",
+  "metrics": [
+    {
+      "value": "7 vs. 6",
+      "label": "Exact colors at ω ≤ 4 vs. prior unit-interval lower bound"
+    },
+    {
+      "value": "≤ 27",
+      "label": "Arrivals in the verified adaptive forcing tree"
+    },
+    {
+      "value": "7/4",
+      "label": "Strict competitive-ratio lower bound at ω = 4"
+    }
+  ],
+  "result": "We give a finite, computer-assisted proof (not formalized in a proof assistant) that for deterministic online coloring of exact closed unit intervals with clique number ω ≤ 4, seven colors are necessary and sufficient. An adaptive adversary presents at most 27 intervals of the form [m/1000, (m+1000)/1000] (0 ≤ m ≤ 13040) with no coincident endpoints—so the lower bound also holds for open and half-open unit intervals—and forces a seventh color or coloring violation against every deterministic algorithm. First-Fit achieves the matching seven-color upper bound, and offline greedy coloring uses at most four colors, giving a strict 7/4 competitive-ratio lower bound at fixed ω = 4 with no asymptotic improvement and no claim of minimal forcing horizon.",
+  "change": "Earlier exact-unit lower bounds give 6 colors at ω = 4, including Biró and Curbelo (2023; ⌈3ω/2⌉) and Curbelo's 24 December 2026 preprint (arXiv:2612.41520v1; ⌊(8ω+1)/5⌋), while Curbelo and Malko (DMTCS 2025) proved 7 colors only under a proper (variable-length) representation. This closes the gap at ω = 4 for exact unit intervals, showing that seeing exact unit coordinates does not save a color. As of 29 December 2026, to our knowledge based on a targeted literature search, no prior proof resolves the exact-unit case at ω ≤ 4; priority remains provisional.",
+  "evidence": "A standalone Python standard-library verifier checks the entire integer preorder tree (1,846,628 canonical nodes, 814,505 leaves, depths 10–27) directly from coordinates without solver assumptions; a separate checker validates the 3,539-rule symbolic difference-constraint DAG, and an optional C++20 replay rebuilds the tree byte for byte and counts all 1,328,288,419 labeled positions and 586,443,600 leaves by weighted canonical-branch enumeration (summing exact permutation weights across the 1,846,628 canonical nodes / 814,505 canonical leaves). An independent blind audit verified both certificates and negative controls. The proof is computer-assisted, not formalized in a proof assistant, and applies only to deterministic algorithms against an adaptive adversary at fixed ω = 4.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}
