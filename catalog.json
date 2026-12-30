@@ -1,5 +1,5 @@
 {
-  "count": 61,
+  "count": 60,
   "discoveries": [
     {
       "category": "research-result",
@@ -734,56 +734,6 @@
       "status": "active",
       "summary": "A packet-size-independent positive gap below the adaptive benchmark for fixed-rate non-adaptive equal-burst relaying with nondivisible delay.",
       "title": "A strict rate ceiling for non-adaptive equal-burst relay streaming",
-      "version": "1.0.0"
-    },
-    {
-      "category": "research-result",
-      "claim_count": 3,
-      "claims": [
-        {
-          "id": "C1",
-          "kind": "algorithm",
-          "methods": [
-            "exact-computation"
-          ],
-          "paper_anchor": "#c1",
-          "statement": "For uppercase A/C/G/T string pairs of length 0 to 55,000 per side under unit-cost global edit distance (score only, no traceback or affine gap costs), src/exact.hpp matches an independent unbanded Wagner\u2013Fischer oracle (src/oracle.hpp), satisfies constructive upper-bound feasibility (d <= K <= max(n, m)), and satisfies backward 6-mer suffix-bound admissibility across the bundled deterministic C++20 test suite (4,704 cases, 130,330 threshold tests, 821,366 admissibility points, and 40 extreme-length boundary pairs). No formal proof or AddressSanitizer pass is claimed; callers must validate alphabet and length because the two-bit encoding aliases non-A/C/G/T symbols."
-        },
-        {
-          "id": "M1",
-          "kind": "measurement",
-          "methods": [
-            "empirical-evaluation"
-          ],
-          "paper_anchor": "#m1",
-          "statement": "On one preselected 640-record real genomic benchmark (240 hg38 vs. hs1/panTro6/rheMac10 assembly windows and 400 pa-bench ONT records; 639 distinct ordered pairs; single Apple M3 Pro thread, macOS user-initiated QoS, score-only end-to-end process timing), the clean-rebuild candidate takes 200.438 ms median versus 395.833 ms for the fastest of 11 fixed external configurations (trimmed A*PA2 simple-incremental), a 1.975\u00d7 ratio (original supplied raw timings: 1.977\u00d7; in-memory API ratio: 2.391\u00d7; per-pair hindsight over 11 fixed arms: 1.589\u00d7). Against a stronger post-selection BiWFA/A*PA2 hybrid dispatcher built by the independent reviewer using only the two input strings and common-end trimming (15 shuffled crossover rounds per executable), the process ratio narrows to 1.247\u20131.272\u00d7 (1.272\u00d7 compact executable, 1.247\u00d7 larger executable; in-memory API: 1.380\u00d7) and to 1.176\u20131.185\u00d7 when borrowing the candidate's own upper bound. A local ablation isolates the backward suffix guide's contribution at 1.066\u00d7 throughput over gap-only pruning (6.18% elapsed-time reduction; static band to guided: 1.229\u00d7). Eight original run stdout/stderr build receipts listed in FINAL.sha256 are missing from the source archive, and no realized economic savings, adoption, or whole-pipeline speedup are demonstrated."
-        },
-        {
-          "id": "N1",
-          "kind": "negative",
-          "methods": [
-            "empirical-evaluation"
-          ],
-          "paper_anchor": "#n1",
-          "statement": "The candidate does not dominate uniformly across workloads. In the 640-record API evaluation, it loses on 10 kb chimpanzee (panTro6) pairs (0.846\u00d7 vs. raw BiWFA) and on short (<2 kb), highly divergent (>=15%) pairs (0.914\u00d7 vs. trimmed BiWFA). On a controlled synthetic counterexample of 72 50 kb pairs with 200 edits clustered at the ends (zero trimmable flanks, exact distance 200), early wavefront abandonment triggers the guided DP fallback and trimmed BiWFA is 2.786\u00d7 faster end to end (ratio 0.359\u00d7; 10 kb clustered: 0.456\u00d7). Simply disabling early abandonment hurts the 640-record benchmark by +18.15% (199.988 ms to 236.287 ms)."
-        }
-      ],
-      "evidence_methods": [
-        "empirical-evaluation",
-        "exact-computation"
-      ],
-      "fields": [
-        "bioinformatics",
-        "algorithms",
-        "systems-performance"
-      ],
-      "id": "exact-global-edit-distance-arm64-neon",
-      "path": "discoveries/exact-global-edit-distance-arm64-neon",
-      "published": "2026-12-29",
-      "review_status": "internally-reviewed",
-      "status": "active",
-      "summary": "A single-threaded C++20 ARM64 NEON score-only exact global edit-distance solver achieves 1.25\u20131.27\u00d7 process speedup over a reviewer-tuned BiWFA/A*PA2 hybrid dispatcher and 1.975\u00d7 over the best of 11 fixed external configurations (Edlib 1.2.7, WFA2 2.3.6/BiWFA, A*PA2) on one 640-record genomic benchmark on Apple M3 Pro, while losing on 10 kb chimp (0.85\u00d7) and synthetic 50 kb clustered-edit pairs (BiWFA 2.79\u00d7 faster).",
-      "title": "Exact Global Edit Distance on Apple Silicon ARM64 (NEON)",
       "version": "1.0.0"
     },
     {

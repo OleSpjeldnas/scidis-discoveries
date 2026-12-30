@@ -4,23 +4,21 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 61
-- **Total claims:** 176
-- **By category:** `research-result`: 61
-- **By status:** `active`: 61
+- **Discoveries:** 60
+- **Total claims:** 173
+- **By category:** `research-result`: 60
+- **By status:** `active`: 60
 
 ## By Field
 
 | Field | Discovery | Category | Published | Status | Claims |
 | :--- | :--- | :--- | :--- | :--- | ---: |
 | `algorithms` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
-| `algorithms` | [Exact Global Edit Distance on Apple Silicon ARM64 (NEON)](discoveries/exact-global-edit-distance-arm64-neon/README.md) | `research-result` | 2026-12-29 | `active` | 3 |
 | `algorithms` | [Logarithmic Overhead with High Probability for Tiny Object Reallocation](discoveries/memory-reallocation-tiny-objects-whp-log-overhead/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `applied-probability` | [Near-linear queue scaling for input-queued switches at arbitrary admissible rates](discoveries/input-queued-switch-near-linear-queue-scaling-all-rates/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `approximation-algorithms` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `approximation-algorithms` | [Cost, time and length slack for undirected spanning trees](discoveries/undirected-length-constrained-spanning-tree-sh-cost-stretch-hardness/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `approximation-algorithms` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
-| `bioinformatics` | [Exact Global Edit Distance on Apple Silicon ARM64 (NEON)](discoveries/exact-global-edit-distance-arm64-neon/README.md) | `research-result` | 2026-12-29 | `active` | 3 |
 | `byzantine-agreement` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
 | `circuit-complexity` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `coding-theory` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
@@ -167,7 +165,6 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `streaming-codes` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `research-result` | 2026-12-19 | `active` | 2 |
 | `sum-of-squares` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
 | `switched-systems` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
-| `systems-performance` | [Exact Global Edit Distance on Apple Silicon ARM64 (NEON)](discoveries/exact-global-edit-distance-arm64-neon/README.md) | `research-result` | 2026-12-29 | `active` | 3 |
 | `theoretical-computer-science` | [A square-root quantum query lower bound above n/2 for total Boolean functions](discoveries/boolean-quantum-query-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 1 |
 | `theoretical-computer-science` | [How much can one edit increase the number of cyclic BWT runs?](discoveries/bwt-runs-single-edit-polynomial-r-constant-sensitivity/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `theoretical-computer-science` | [Logarithmic Overhead with High Probability for Tiny Object Reallocation](discoveries/memory-reallocation-tiny-objects-whp-log-overhead/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
@@ -269,7 +266,6 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `exact-computation` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `C1`, `C2` | 2026-12-25 |
 | `exact-computation` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `C1`, `C2`, `C3`, `C4` | 2026-12-29 |
 | `exact-computation` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `C1` | 2026-12-19 |
-| `exact-computation` | [Exact Global Edit Distance on Apple Silicon ARM64 (NEON)](discoveries/exact-global-edit-distance-arm64-neon/README.md) | `C1` | 2026-12-29 |
 | `exact-computation` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `C1` | 2026-12-25 |
 | `exact-computation` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `T1`, `T2` | 2026-12-29 |
 | `exact-computation` | [Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity](discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2/README.md) | `C1` | 2026-12-24 |
@@ -280,7 +276,6 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `exact-computation` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `C1` | 2026-12-17 |
 | `exact-computation` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Near-Total Projection Fan-In for Full Joins Under Local Degree Caps](discoveries/wcoj-near-total-projection-fan-in-lower-bound/README.md) | `C1` | 2026-12-26 |
-| `empirical-evaluation` | [Exact Global Edit Distance on Apple Silicon ARM64 (NEON)](discoveries/exact-global-edit-distance-arm64-neon/README.md) | `M1`, `N1` | 2026-12-29 |
 
 ## By Publication Date
 
@@ -289,7 +284,6 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | 2026-12-29 | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `combinatorics`, `online-algorithms`, `graph-coloring` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-29 | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `functional-analysis`, `interval-arithmetic` | `analytical-proof` | `1.0.0` |
 | 2026-12-29 | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `online-algorithms`, `scheduling`, `combinatorial-optimization`, `formal-verification` | `exact-computation`, `lean-formalized` | `1.0.0` |
-| 2026-12-29 | [Exact Global Edit Distance on Apple Silicon ARM64 (NEON)](discoveries/exact-global-edit-distance-arm64-neon/README.md) | `bioinformatics`, `algorithms`, `systems-performance` | `empirical-evaluation`, `exact-computation` | `1.0.0` |
 | 2026-12-29 | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `algorithms`, `combinatorics`, `scheduling`, `formal-verification` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-28 | [Quadratic Separating Degree for Real Symmetric Matrices](discoveries/symmetric-matrix-polynomial-separation-degree-n52/README.md) | `invariant-theory`, `machine-learning`, `formal-verification` | `analytical-proof`, `lean-formalized` | `1.0.0` |
 | 2026-12-28 | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `control-theory`, `computability`, `formal-verification` | `lean-formalized` | `1.0.0` |

@@ -2,6 +2,10 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2026-12-30
+
+- Placed `exact-global-edit-distance-arm64-neon` on `hold` and removed it from the published catalog due to unresolved cross-assessor disagreement (claims M1 and N1 marked `open` with tier `prototype` in the Astra assessment, pending claim narrowing or additional evidence and re-challenge).
+
 ## 2026-12-29
 
 - Published `exact-global-edit-distance-arm64-neon`, a single-threaded C++20 ARM64 NEON score-only global edit-distance solver achieving 1.975x vs. 11 fixed external configurations and 1.247-1.272x vs. a tuned BiWFA/A*PA2 hybrid dispatcher on 640 held-out genomic pairs on Apple M3 Pro (with clustered-edit and short-chimp losing regimes disclosed).
