@@ -848,6 +848,61 @@ class TestGenerateCatalog(unittest.TestCase):
                 generate_catalog.load_discoveries(root)
             self.assertEqual(generate_catalog.main(["--repo-root", str(root)]), 1)
 
+    def test_native_card_validation(self) -> None:
+        valid_card = {
+            "schema": "scidis-card-v1",
+            "title": "Short Title",
+            "topic": "Math / Proof",
+            "field": "Mathematics",
+            "lead": "One-sentence summary.",
+            "metrics": [{"value": "2x", "label": "Speedup"}],
+            "result": "What was established.",
+            "change": "What changed vs. prior work.",
+            "evidence": "Verified by Lean 4.",
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            disc_native = _create_fixture_discovery(root, slug="native-item")
+            card_path = disc_native / "card.json"
+
+            # Valid card without importance passes schema-only, fails --publish
+            card_path.write_text(json.dumps(valid_card), encoding="utf-8")
+            _, errs = verify.validate_discovery_schema(disc_native, "native-item")
+            self.assertEqual(errs, [])
+            _, pub_errs = verify.validate_discovery_schema(
+                disc_native, "native-item", require_importance=True
+            )
+            self.assertTrue(any("importance" in e for e in pub_errs))
+
+            # Valid card with importance passes --publish schema validation
+            card_with_imp = {
+                **valid_card,
+                "importance": {"scientific": "Question-level advance"},
+            }
+            card_path.write_text(json.dumps(card_with_imp), encoding="utf-8")
+            self.assertEqual(
+                verify.validate_discovery_schema(
+                    disc_native, "native-item", require_importance=True
+                )[1],
+                [],
+            )
+
+            # Malformed cards fail closed
+            bad_cases = [
+                "{not json",
+                json.dumps({**valid_card, "schema": "other"}),
+                json.dumps({**valid_card, "lead": "   "}),
+                json.dumps({**valid_card, "metrics": [{"value": "1", "label": "a"}] * 4}),
+                json.dumps({**valid_card, "metrics": [{"value": "1", "label": ""}]}),
+                json.dumps({**valid_card, "importance": {}}),
+                json.dumps({**valid_card, "importance": {"overall": "Gold"}}),
+                json.dumps({**valid_card, "importance": {"scientific": "  "}}),
+            ]
+            for payload in bad_cases:
+                card_path.write_text(payload, encoding="utf-8")
+                _, errs = verify.validate_discovery_schema(disc_native, "native-item")
+                self.assertTrue(any("card.json" in e for e in errs), payload)
+
 
 if __name__ == "__main__":
     unittest.main()

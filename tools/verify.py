@@ -675,8 +675,65 @@ def _is_valid_command(cmd: Any) -> bool:
     return _is_command_list(cmd)
 
 
+CARD_REQUIRED_STRINGS = (
+    "title",
+    "topic",
+    "field",
+    "lead",
+    "result",
+    "change",
+    "evidence",
+)
+CARD_IMPORTANCE_KEYS = frozenset({"scientific", "tech_econ"})
+
+
+def _validate_card_json(
+    discovery_dir: Path, *, require_importance: bool = False
+) -> list[str]:
+    """Validate optional native card.json fail-closed."""
+    card_path = discovery_dir / "card.json"
+    if not card_path.is_file():
+        return []
+    try:
+        card = json.loads(card_path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+        return [f"card.json: invalid JSON: {exc}"]
+    if not isinstance(card, dict) or card.get("schema") != "scidis-card-v1":
+        return ["card.json: must be a JSON object with schema 'scidis-card-v1'."]
+    errors = [
+        f"card.json: '{k}' must be a nonblank string."
+        for k in CARD_REQUIRED_STRINGS
+        if not _is_non_empty_str(card.get(k))
+    ]
+    metrics = card.get("metrics")
+    if (
+        not isinstance(metrics, list)
+        or len(metrics) > 3
+        or any(
+            not isinstance(m, dict)
+            or not _is_non_empty_str(m.get("value"))
+            or not _is_non_empty_str(m.get("label"))
+            for m in metrics
+        )
+    ):
+        errors.append("card.json: 'metrics' must be a list of 0-3 {value, label} objects.")
+    if "importance" in card or require_importance:
+        imp = card.get("importance")
+        if (
+            not isinstance(imp, dict)
+            or not imp
+            or not set(imp.keys()) <= CARD_IMPORTANCE_KEYS
+            or any(not _is_non_empty_str(v) for v in imp.values())
+        ):
+            errors.append(
+                "card.json: 'importance' must be a non-empty object with keys in "
+                "{'scientific', 'tech_econ'} and nonblank string values."
+            )
+    return errors
+
+
 def validate_discovery_schema(
-    discovery_dir: Path, slug: str
+    discovery_dir: Path, slug: str, *, require_importance: bool = False
 ) -> tuple[dict[str, Any] | None, list[str]]:
     """Validate required files, discovery.yaml schema, hygiene, anchors, and artifacts."""
     errors: list[str] = []
@@ -686,6 +743,7 @@ def validate_discovery_schema(
             errors.append(f"Missing required file: {rel_path}")
 
     errors.extend(scan_public_hygiene(discovery_dir))
+    errors.extend(_validate_card_json(discovery_dir, require_importance=require_importance))
 
     yaml_path = discovery_dir / "discovery.yaml"
     if not yaml_path.is_file():
@@ -1323,7 +1381,9 @@ def verify_discovery(
             "claim_outcomes": [],
         }
 
-    data, errors = validate_discovery_schema(discovery_dir, slug)
+    data, errors = validate_discovery_schema(
+        discovery_dir, slug, require_importance=publish
+    )
     results: list[dict[str, str]] = []
     warnings: list[str] = []
 
