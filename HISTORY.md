@@ -4,6 +4,7 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-29
 
+- Published `exact-global-edit-distance-arm64-neon`, a single-threaded C++20 ARM64 NEON score-only global edit-distance solver achieving 1.975x vs. 11 fixed external configurations and 1.247-1.272x vs. a tuned BiWFA/A*PA2 hybrid dispatcher on 640 held-out genomic pairs on Apple M3 Pro (with clustered-edit and short-chimp losing regimes disclosed).
 - Published `online-unit-interval-coloring-omega4`, establishing that 7 colors are necessary and sufficient for deterministic online coloring of exact unit intervals with clique number at most 4 (27-arrival computer-assisted forcing tree).
 - Published `discrete-reduce-max-bamboo-trimming-thresholds`, establishing the exact minimum garden size 8 for exceeding backlog 2S under discrete Reduce-Max and a fixed 11-bamboo garden forcing periodic violations under every tie rule.
 - Published `heterogeneous-online-bin-stretching-frontier`, a Lean 4 formalization establishing the uniform heterogeneous online bin stretching bounds 1.415918 <= R_m <= 77/40 = 1.925 for m >= 3 and (a, 1, 1) <= sqrt(2) for all positive a.

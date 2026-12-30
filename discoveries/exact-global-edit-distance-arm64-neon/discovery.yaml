@@ -1,0 +1,166 @@
+id: exact-global-edit-distance-arm64-neon
+title: "Exact Global Edit Distance on Apple Silicon ARM64 (NEON)"
+version: "1.0.0"
+published: 2026-12-29
+status: active
+category: research-result
+fields:
+  - bioinformatics
+  - algorithms
+  - systems-performance
+review_status: internally-reviewed
+summary: "A single-threaded C++20 ARM64 NEON score-only exact global edit-distance solver achieves 1.25–1.27× process speedup over a reviewer-tuned BiWFA/A*PA2 hybrid dispatcher and 1.975× over the best of 11 fixed external configurations (Edlib 1.2.7, WFA2 2.3.6/BiWFA, A*PA2) on one 640-record genomic benchmark on Apple M3 Pro, while losing on 10 kb chimp (0.85×) and synthetic 50 kb clustered-edit pairs (BiWFA 2.79× faster)."
+
+claims:
+  - id: C1
+    kind: algorithm
+    statement: "For uppercase A/C/G/T string pairs of length 0 to 55,000 per side under unit-cost global edit distance (score only, no traceback or affine gap costs), src/exact.hpp matches an independent unbanded Wagner–Fischer oracle (src/oracle.hpp), satisfies constructive upper-bound feasibility (d <= K <= max(n, m)), and satisfies backward 6-mer suffix-bound admissibility across the bundled deterministic C++20 test suite (4,704 cases, 130,330 threshold tests, 821,366 admissibility points, and 40 extreme-length boundary pairs). No formal proof or AddressSanitizer pass is claimed; callers must validate alphabet and length because the two-bit encoding aliases non-A/C/G/T symbols."
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/run_exact_check.py"]
+        cwd: "."
+        expected:
+          stdout_lines:
+            - "PASS cases=4704 threshold_tests=130330 admissibility_points=821366"
+            - "PASS 40 directed extreme-length pairs"
+
+  - id: M1
+    kind: measurement
+    statement: "On one preselected 640-record real genomic benchmark (240 hg38 vs. hs1/panTro6/rheMac10 assembly windows and 400 pa-bench ONT records; 639 distinct ordered pairs; single Apple M3 Pro thread, macOS user-initiated QoS, score-only end-to-end process timing), the clean-rebuild candidate takes 200.438 ms median versus 395.833 ms for the fastest of 11 fixed external configurations (trimmed A*PA2 simple-incremental), a 1.975× ratio (original supplied raw timings: 1.977×; in-memory API ratio: 2.391×; per-pair hindsight over 11 fixed arms: 1.589×). Against a stronger post-selection BiWFA/A*PA2 hybrid dispatcher built by the independent reviewer using only the two input strings and common-end trimming (15 shuffled crossover rounds per executable), the process ratio narrows to 1.247–1.272× (1.272× compact executable, 1.247× larger executable; in-memory API: 1.380×) and to 1.176–1.185× when borrowing the candidate's own upper bound. A local ablation isolates the backward suffix guide's contribution at 1.066× throughput over gap-only pruning (6.18% elapsed-time reduction; static band to guided: 1.229×). Eight original run stdout/stderr build receipts listed in FINAL.sha256 are missing from the source archive, and no realized economic savings, adoption, or whole-pipeline speedup are demonstrated."
+    paper_anchor: "#m1"
+    evidence:
+      - method: empirical-evaluation
+        mode: archived-recompute
+        command: ["python3", "verification/recompute_benchmarks.py"]
+        cwd: "."
+        input_artifacts:
+          - artifacts/heldout_process.tsv
+          - artifacts/rebuild_process.tsv
+          - artifacts/rebuild_cohorts.tsv
+          - artifacts/rebuild_routes.tsv
+          - artifacts/paired4_batch.tsv
+          - artifacts/paired5_batch.tsv
+          - artifacts/paired6_batch.tsv
+        expected:
+          json_assertions:
+            - key: "heldout_fixed_ratio"
+              target: 1.977325
+              tolerance: 0.0001
+            - key: "rebuild_fixed_ratio"
+              target: 1.974843
+              tolerance: 0.0001
+            - key: "rebuild_api_fixed_ratio"
+              target: 2.391454
+              tolerance: 0.0001
+            - key: "rebuild_api_hindsight_ratio"
+              target: 1.589171
+              tolerance: 0.0001
+            - key: "compact_tuned_dispatcher_ratio"
+              target: 1.271539
+              tolerance: 0.0001
+            - key: "larger_tuned_dispatcher_ratio"
+              target: 1.24727
+              tolerance: 0.0001
+            - key: "compact_hybrid_ratio"
+              target: 1.184618
+              tolerance: 0.0001
+            - key: "larger_hybrid_ratio"
+              target: 1.176061
+              tolerance: 0.0001
+            - key: "suffix_guide_vs_gap_only_ratio"
+              target: 1.06587
+              tolerance: 0.0001
+            - key: "suffix_guide_vs_static_ratio"
+              target: 1.22916
+              tolerance: 0.0001
+            - key: "missing_original_build_receipts"
+              target: 8
+              tolerance: 0
+
+  - id: N1
+    kind: negative
+    statement: "The candidate does not dominate uniformly across workloads. In the 640-record API evaluation, it loses on 10 kb chimpanzee (panTro6) pairs (0.846× vs. raw BiWFA) and on short (<2 kb), highly divergent (>=15%) pairs (0.914× vs. trimmed BiWFA). On a controlled synthetic counterexample of 72 50 kb pairs with 200 edits clustered at the ends (zero trimmable flanks, exact distance 200), early wavefront abandonment triggers the guided DP fallback and trimmed BiWFA is 2.786× faster end to end (ratio 0.359×; 10 kb clustered: 0.456×). Simply disabling early abandonment hurts the 640-record benchmark by +18.15% (199.988 ms to 236.287 ms)."
+    paper_anchor: "#n1"
+    evidence:
+      - method: empirical-evaluation
+        mode: archived-recompute
+        command: ["python3", "verification/recompute_negative_regimes.py"]
+        cwd: "."
+        input_artifacts:
+          - artifacts/rebuild_cohorts.tsv
+          - artifacts/rebuild_crossover.tsv
+          - artifacts/stress_batch.tsv
+          - artifacts/noearly_batch.tsv
+        expected:
+          json_assertions:
+            - key: "chimp_10k_api_ratio"
+              target: 0.845527
+              tolerance: 0.0001
+            - key: "short_high_div_api_ratio"
+              target: 0.913739
+              tolerance: 0.0001
+            - key: "ends_50k_twfab_over_mix"
+              target: 0.358989
+              tolerance: 0.0001
+            - key: "ends_50k_biwfa_speedup"
+              target: 2.785599
+              tolerance: 0.001
+            - key: "ends_10k_twfab_over_mix"
+              target: 0.455726
+              tolerance: 0.0001
+            - key: "heldout_noearly_regression_pct"
+              target: 18.15
+              tolerance: 0.05
+
+artifacts:
+  - path: artifacts/heldout_process.tsv
+    description: "Original supplied process-level benchmark summary across 14 arms (5 shuffled passes per arm)."
+    origin: "Archived from original 640-record benchmark evaluation on Apple M3 Pro."
+    license: CC-BY-4.0
+    sha256: "7492f1857b12dab3e5db79100f917e625afdfea1cce9ffa48ecabe1d06ef19fc"
+  - path: artifacts/rebuild_process.tsv
+    description: "Independent clean-rebuild process-level benchmark summary across 14 arms (5 shuffled passes per arm)."
+    origin: "Archived from independent clean-source rebuild on Apple M3 Pro."
+    license: CC-BY-4.0
+    sha256: "93e09e41d8473c9e858d3b4795d9caf10a5b210d9aeedb88a961ab1524372309"
+  - path: artifacts/rebuild_cohorts.tsv
+    description: "Independent clean-rebuild per-cohort in-memory API timings across all 640 genomic records."
+    origin: "Archived from independent clean-source rebuild on Apple M3 Pro."
+    license: CC-BY-4.0
+    sha256: "6a949bb36e6ef5b74b6991b5f0eb1537988d65adf40f4fc421b961d1b49a83e1"
+  - path: artifacts/rebuild_crossover.tsv
+    description: "Independent clean-rebuild length-by-divergence crossover bin API timings across 640 records."
+    origin: "Archived from independent clean-source rebuild on Apple M3 Pro."
+    license: CC-BY-4.0
+    sha256: "0a5455af605a76c1ae47e4b8c7c265e354913ea590b8cf04e1d9f6db3f356958"
+  - path: artifacts/rebuild_routes.tsv
+    description: "Independent clean-rebuild route breakdown (trimmed, wavefront, bit-vector DP) and ablation ratios."
+    origin: "Archived from independent clean-source rebuild on Apple M3 Pro."
+    license: CC-BY-4.0
+    sha256: "9be6ef894cff79a9d58a07aa0be8219e223a821156c0fbc2fd9076428c8112e8"
+  - path: artifacts/paired4_batch.tsv
+    description: "15-round shuffled crossover timings (compact executable): candidate, trimmed A*PA2 inc, tuned BiWFA/A*PA2 dispatcher, and candidate-bound hybrid."
+    origin: "Archived from independent review crossover run on Apple M3 Pro."
+    license: CC-BY-4.0
+    sha256: "b4ed3762c47309a9014eb3526e358f9a1854b5aaa94084e392151d7de3a5eea0"
+  - path: artifacts/paired5_batch.tsv
+    description: "15-round shuffled crossover timings (larger executable): candidate, trimmed A*PA2 inc, tuned BiWFA/A*PA2 dispatcher, and candidate-bound hybrid."
+    origin: "Archived from independent review crossover run on Apple M3 Pro."
+    license: CC-BY-4.0
+    sha256: "89185ec09e662027dec7838d991568b11038928a15d70d6069495ae59cae62d6"
+  - path: artifacts/paired6_batch.tsv
+    description: "15-round shuffled crossover timings (original rebuilt executable): candidate vs. trimmed A*PA2 inc."
+    origin: "Archived from independent review crossover run on Apple M3 Pro."
+    license: CC-BY-4.0
+    sha256: "b21f010c12d6b2038136cfeec0b39403e811787daaad03173bd62b9d60bd3128"
+  - path: artifacts/stress_batch.tsv
+    description: "7-round shuffled process timings on synthetic 10 kb and 50 kb spread vs. end-clustered edit pairs (exact distance 200)."
+    origin: "Archived from independent review synthetic stress test on Apple M3 Pro."
+    license: CC-BY-4.0
+    sha256: "1a0a8ab4b7dc1633fd99ab4ec7fd8ec859578658ab7fd9a7ab0f6c600b641993"
+  - path: artifacts/noearly_batch.tsv
+    description: "7-round shuffled process timings comparing default early wavefront exit against early exit disabled on stress and 640-record files."
+    origin: "Archived from independent review diagnostic ablation on Apple M3 Pro."
+    license: CC-BY-4.0
+    sha256: "3e461aab74e539c63bfee7e91e2d67a4384e58474975c188662e22e1307be253"
