@@ -4,6 +4,7 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2026-12-30
 
+- **2026-12-31:** Published `fk-random-cluster-slab-threshold-equality` (`question` / `none`, `card.json` + 50,650-line Lean 4.37.1 proof in `verification/lean/` for `T1` and finite-box `C1`; `verify_finite_lemmas.py` + Sonnet 5.6 + `jev-1.14.0` `0.99`).
 - Published `metric-sp-msa-factor-2-eth-hardness-and-barriers`, proving ETH (2 - delta)-inapproximability of unweighted metric SP-MSA with exact pairwise regularity and fixed-arity local path consistency, unconditional sharp pairwise-bound (2 - 2/k and sup 2) and bounded-arity path-relaxation barriers, and four deterministic below-2 approximations for structured metric regimes.
 - Placed `exact-global-edit-distance-arm64-neon` on `hold` and removed it from the published catalog due to unresolved cross-assessor disagreement (claims M1 and N1 marked `open` with tier `prototype` in the Astra assessment, pending claim narrowing or additional evidence and re-challenge).
 

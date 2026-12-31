@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Equality of bulk and two-dimensional slab thresholds for the random-cluster model",
+  "topic": "Random-cluster model",
+  "field": "Probability",
+  "lead": "Above the bulk threshold, a slab of fixed thickness keeps the probability of an open connection from the origin to any site bounded away from zero as the square grows.",
+  "metrics": [
+    {
+      "value": "q ≥ 1",
+      "label": "Real cluster weight"
+    },
+    {
+      "value": "d ≥ 3",
+      "label": "Lattice dimension"
+    },
+    {
+      "value": "Lean 4",
+      "label": "50,650-line formal proof"
+    }
+  ],
+  "result": "For every real q ≥ 1 and integer d ≥ 3, the nearest-neighbor random-cluster model on ℤᵈ satisfies p̂_c(q,d) = p_c(q,d), where p̂_c uses free boundary conditions φ⁰ on two-dimensional slabs S(L,N) and p_c uses the wired infinite-volume law φ¹. For every real q ≥ 1, integer d ≥ 3 and p ∈ (p_c(q,d), 1], there is a constant c(p,q,d) > 0 such that E_p G_k ≥ c(p,q,d) k^(d−2) for all sufficiently large integers k, where G_k is the maximum number of edge-disjoint open paths from B_k to infinity under φ¹.",
+  "change": "The known Bernoulli and FK-Ising cases correspond to q = 1 and q = 2. The argument also covers noninteger cluster weights. To our knowledge as of December 2026, no prior proof covers all real q ≥ 1 in this free two-dimensional slab geometry.",
+  "evidence": "Both headline theorems (T1 as FkSlab.phat_c_eq_pc and C1 as FkSlab.flow_lower_bound_C1) are formalized in Lean 4 for T1 and in finite-box wired-measure form for C1 (with the infinite-volume flow statement derived in the paper) in Lean 4 (v4.37.1) with Mathlib across 37 modules (50,650 lines), depending strictly on [propext, Classical.choice, Quot.sound] with zero sorry, custom axioms, or native_decide. Formalization also recorded a minor algebraic tightening in fk_sharp_threshold (4a ≤ c_fe²). Exact-arithmetic Python checks independently test finite instances of the Jiang–Lang–Sun scalar inequality and Lemma 4’s density ratio and variance charge.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}

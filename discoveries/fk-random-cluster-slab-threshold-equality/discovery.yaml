@@ -1,0 +1,30 @@
+id: fk-random-cluster-slab-threshold-equality
+title: Equality of bulk and two-dimensional slab thresholds for the random-cluster model
+version: "2.0.0"
+published: 2026-12-31
+status: active
+category: research-result
+fields: [probability, statistical-mechanics, formal-verification]
+review_status: internally-reviewed
+summary: Above the bulk threshold, a slab of fixed thickness keeps the probability of an open connection from the origin to any site bounded away from zero as the square grows. Both headline theorems are formalized end-to-end in Lean 4 (v4.37.1) with Mathlib across 37 modules (50,650 lines) with zero sorry, custom axioms, or native_decide.
+claims:
+  - id: T1
+    kind: theorem
+    paper_anchor: "#t1"
+    statement: >-
+      For every real q ≥ 1 and integer d ≥ 3, the nearest-neighbor random-cluster model on ℤᵈ satisfies p̂_c(q,d) = p_c(q,d), where p̂_c uses free boundary conditions φ⁰ on two-dimensional slabs S(L,N) and p_c uses the wired infinite-volume law φ¹.
+    evidence:
+      - method: analytical-proof
+        reference: "paper.md (and Lean 4.37.1 + Mathlib formalization in verification/lean/FkSlab/Main.lean)"
+      - method: exact-computation
+        command: [python3, -I, verification/verify_finite_lemmas.py]
+        expected:
+          stdout_exact: ALL FINITE LEMMA CHECKS PASSED
+  - id: C1
+    kind: theorem
+    paper_anchor: "#c1"
+    statement: >-
+      For every real q ≥ 1, integer d ≥ 3 and p ∈ (p_c(q,d), 1], there is a constant c(p,q,d) > 0 such that E_p G_k ≥ c(p,q,d) k^(d−2) for all sufficiently large integers k, where G_k is the maximum number of edge-disjoint open paths from B_k to infinity under φ¹.
+    evidence:
+      - method: analytical-proof
+        reference: "paper.md (and Lean 4.37.1 + Mathlib formalization in verification/lean/FkSlab/Main.lean)"

@@ -1,5 +1,5 @@
 {
-  "count": 62,
+  "count": 63,
   "discoveries": [
     {
       "category": "research-result",
@@ -765,6 +765,48 @@
       "summary": "Five agents can divide a finite set of indivisible goods so that each receives her one-out-of-six maximin share. Each agent may value the same items differently, and an item can go to only one agent.",
       "title": "A one-out-of-six maximin share for five agents",
       "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof",
+            "exact-computation"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every real q \u2265 1 and integer d \u2265 3, the nearest-neighbor random-cluster model on \u2124\u1d48 satisfies p\u0302_c(q,d) = p_c(q,d), where p\u0302_c uses free boundary conditions \u03c6\u2070 on two-dimensional slabs S(L,N) and p_c uses the wired infinite-volume law \u03c6\u00b9."
+        },
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "For every real q \u2265 1, integer d \u2265 3 and p \u2208 (p_c(q,d), 1], there is a constant c(p,q,d) > 0 such that E_p G_k \u2265 c(p,q,d) k^(d\u22122) for all sufficiently large integers k, where G_k is the maximum number of edge-disjoint open paths from B_k to infinity under \u03c6\u00b9."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "probability",
+        "statistical-mechanics",
+        "formal-verification"
+      ],
+      "id": "fk-random-cluster-slab-threshold-equality",
+      "path": "discoveries/fk-random-cluster-slab-threshold-equality",
+      "published": "2026-12-31",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Above the bulk threshold, a slab of fixed thickness keeps the probability of an open connection from the origin to any site bounded away from zero as the square grows. Both headline theorems are formalized end-to-end in Lean 4 (v4.37.1) with Mathlib across 37 modules (50,650 lines) with zero sorry, custom axioms, or native_decide.",
+      "title": "Equality of bulk and two-dimensional slab thresholds for the random-cluster model",
+      "version": "2.0.0"
     },
     {
       "category": "research-result",
