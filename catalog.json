@@ -1,5 +1,5 @@
 {
-  "count": 71,
+  "count": 72,
   "discoveries": [
     {
       "category": "research-result",
@@ -2824,6 +2824,74 @@
       "summary": "An explicit finite construction separates two dimensions of the robust one-inclusion graph.",
       "title": "Full-degree and orientation dimensions can separate in robust learning",
       "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 5,
+      "claims": [
+        {
+          "id": "C1",
+          "kind": "negative",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "Exact enumeration (cross-checked against every Johnson permutation and retaining all ties) verifies 10 positive-integer-base separation witnesses on Q' (including instance.txt, weight 17, R* = 10, unique W = {312}, gaps (1,2,1,1,1,1), overlapping at real pair (1,0); and simple.txt on the minimum 2-pair grid), 4 overlap controls, 3 model-boundary witnesses (one-binary-unrestricted.txt, zero-base-w11.txt, and halved simple.txt), overlap at (1,0) or (0,1) for all 12 weight-17 hits, a piecewise-affine exact path-line certificate proving gap >= 1/2 across all real pairs for continuous.txt (weight 31, 7 subintervals), exact grid/ratio/ties family checks for m in {3,...,30,10000}, exact strictly tie-free checks for the tight DTJ family F_{k,m} (k=2..30 at m=(k+1)^2, brute-force OPT for k<=4, F_{4,10000}=130016/90026, F_{50,10000}=1511327/1011429, F_{100,20000}=6025152/4025354) and distinct-delay variant (F^{dist}_{4,1000}=234299/162470, F^{dist}_{20,4000}=12211643/8213702), the prior 6-job review lead (2130/1480), a 5,000-trial 3/2 upper-bound stress test (0 violations), v5 Remark 19 checks (OPT=181, favorable=218, index=241), and rejection of a wrong-expectation control."
+        },
+        {
+          "id": "C2",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c2",
+          "statement": "Exhaustive enumeration over all 351,206 sorted job multisets with 3 <= n <= 8, positive integer base processing times, nonnegative integer delays, and integer weight sum(a + b + x + y) <= 17 finds 0 Q'-separations below weight 17 and exactly 12 Q'-separations at weight 17 (all at n = 3), establishing weight 17 as sharp for Q'-separation under positive integer base times (all 12 overlap at (1,0) or (0,1); zero base times permit weight-11 separation via zero-base-w11.txt)."
+        },
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "Every instance with n <= 2 has a robust optimum that also minimizes the transformed nominal makespan at some pair in Q', whereas separation persists for every n >= 3 (by inserting (1, 1, 0, 0) jobs). Three jobs suffice for separation over all nonnegative real threshold pairs via continuous.txt (weight 31, exact gap 1/2) and with strictly positive pairwise-distinct delays per machine via distinct.txt. Conversely, for integer base times and integer delays, binary delays on both machines (or delays of spread <= 1 on each machine) guarantee that a robust optimum intersects the base-time nominal minimizers; and when one machine has binary delays and the other has identically zero delays, overlap holds at (1, 0) or (0, 1) (or (0, 0) if all delays vanish)."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Over all instances with positive integer base times, nonnegative integer delays, and independent unit budgets, when restricting to transformed nominal minimizers after choosing the best threshold, the supremum of the actual robust makespan ratio R_T / R* under favorable ties lies in [4/3, 3/2] over Q' and in [5/4, 3/2] over all nonnegative real pairs (lower bounds persist with strictly positive pairwise-distinct delays per machine). Under adverse ties over all nominal minimizers, the supremum D_T / R* is exactly 2 over both domains (upper bound credited to arXiv:2602.22110v5 Theorem 8). By T3, the 3/2 upper bound is constructively achieved by DTJ under every Johnson tie-breaking rule."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "For the dual-threshold Johnson heuristic (DTJ) of Goldberg, Hermelin, Poss, and Shabtay (arXiv:2602.22110v5, Section 4.3) under independent unit budgets Gamma = (1, 1): (1) for every instance with nonnegative real processing times and delays and every tie-breaking rule in Johnson's algorithm (including arbitrary J_1/J_2 assignment of boundary ties), DTJ achieves makespan at most (3/2) OPT (already attained at a single threshold pair in Q'); (2) the explicit (k+2)-job family F_{k,m} (k >= 2, m >= (k+1)^2, positive integer base times, nonnegative integer delays, x = 0) produces a unique, strictly tie-free Johnson permutation at every threshold pair in Q' and achieves DTJ/OPT -> (3k+1)/(2k+1) -> 3/2 as m, k -> infinity (persisting with strictly positive pairwise-distinct delays on both machines via F^{dist}_{k,m}). Thus DTJ's exact tight worst-case approximation ratio at Gamma = (1, 1) is 3/2, and for general budgets Gamma lies in [3/2, 2] (general-budget tightness open)."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "scheduling",
+        "robust-optimization",
+        "combinatorial-optimization"
+      ],
+      "id": "robust-two-machine-flowshop-minimizer-separation",
+      "path": "discoveries/robust-two-machine-flowshop-minimizer-separation",
+      "published": "2027-01-01",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For the two-machine permutation flow shop with positive integer base processing times, nonnegative integer delays, and independent unit budgets (Gamma = (1,1)), three jobs of weight 17 sharply separate the unique robust optimum from all nominal minimizers on Q' (all 12 weight-17 hits overlap at (1,0) or (0,1)); a separate 3-job weight-31 witness (continuous.txt) separates over all nonnegative real threshold pairs (minimum real-threshold weight unknown in (17, 31]). We prove integer-base binary-delay / spread <= 1 overlap, bound the best-tie nominal-minimizer cost-ratio suprema by [4/3, 3/2] on Q' and [5/4, 3/2] on real pairs (adverse supremum 2 via arXiv:2602.22110v5 Theorem 8), and determine the exact tight worst-case approximation ratio 3/2 for v5's dual-threshold Johnson (DTJ) heuristic at Gamma = (1,1) under every tie-breaking rule (raising the general-budget DTJ lower bound to 3/2, with general budgets open inside [3/2, 2]).",
+      "title": "Minimizer Separation, Ratio Bounds, and the Exact 3/2 Worst-Case Ratio of Dual-Threshold Johnson for Unit-Budget Two-Machine Flow Shops",
+      "version": "3.0.0"
     },
     {
       "category": "research-result",

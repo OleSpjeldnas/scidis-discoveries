@@ -1,0 +1,156 @@
+id: robust-two-machine-flowshop-minimizer-separation
+title: "Minimizer Separation, Ratio Bounds, and the Exact 3/2 Worst-Case Ratio of Dual-Threshold Johnson for Unit-Budget Two-Machine Flow Shops"
+version: "3.0.0"
+published: 2027-01-01
+status: active
+category: research-result
+fields:
+  - scheduling
+  - robust-optimization
+  - combinatorial-optimization
+review_status: internally-reviewed
+summary: >-
+  For the two-machine permutation flow shop with positive integer base processing times, nonnegative integer delays, and independent unit budgets (Gamma = (1,1)), three jobs of weight 17 sharply separate the unique robust optimum from all nominal minimizers on Q' (all 12 weight-17 hits overlap at (1,0) or (0,1)); a separate 3-job weight-31 witness (continuous.txt) separates over all nonnegative real threshold pairs (minimum real-threshold weight unknown in (17, 31]). We prove integer-base binary-delay / spread <= 1 overlap, bound the best-tie nominal-minimizer cost-ratio suprema by [4/3, 3/2] on Q' and [5/4, 3/2] on real pairs (adverse supremum 2 via arXiv:2602.22110v5 Theorem 8), and determine the exact tight worst-case approximation ratio 3/2 for v5's dual-threshold Johnson (DTJ) heuristic at Gamma = (1,1) under every tie-breaking rule (raising the general-budget DTJ lower bound to 3/2, with general budgets open inside [3/2, 2]).
+claims:
+  - id: C1
+    kind: negative
+    statement: >-
+      Exact enumeration (cross-checked against every Johnson permutation and retaining all ties) verifies 10 positive-integer-base separation witnesses on Q' (including instance.txt, weight 17, R* = 10, unique W = {312}, gaps (1,2,1,1,1,1), overlapping at real pair (1,0); and simple.txt on the minimum 2-pair grid), 4 overlap controls, 3 model-boundary witnesses (one-binary-unrestricted.txt, zero-base-w11.txt, and halved simple.txt), overlap at (1,0) or (0,1) for all 12 weight-17 hits, a piecewise-affine exact path-line certificate proving gap >= 1/2 across all real pairs for continuous.txt (weight 31, 7 subintervals), exact grid/ratio/ties family checks for m in {3,...,30,10000}, exact strictly tie-free checks for the tight DTJ family F_{k,m} (k=2..30 at m=(k+1)^2, brute-force OPT for k<=4, F_{4,10000}=130016/90026, F_{50,10000}=1511327/1011429, F_{100,20000}=6025152/4025354) and distinct-delay variant (F^{dist}_{4,1000}=234299/162470, F^{dist}_{20,4000}=12211643/8213702), the prior 6-job review lead (2130/1480), a 5,000-trial 3/2 upper-bound stress test (0 violations), v5 Remark 19 checks (OPT=181, favorable=218, index=241), and rejection of a wrong-expectation control.
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify.py"]
+        expected:
+          json_assertions:
+            - key: "witness_checks_passed"
+              equals: true
+            - key: "separation_cases_verified"
+              equals: 10
+            - key: "overlap_controls_verified"
+              equals: 4
+            - key: "model_boundary_checks_passed"
+              equals: true
+            - key: "primary_R_star"
+              equals: 10
+            - key: "primary_gaps"
+              equals: [1, 2, 1, 1, 1, 1]
+            - key: "primary_overlaps_at_1_0"
+              equals: true
+            - key: "weight17_real_overlaps"
+              equals: "12/12"
+            - key: "continuous_weight"
+              equals: 31
+            - key: "continuous_min_real_gap"
+              equals: "1/2"
+            - key: "continuous_subintervals_certified"
+              equals: 7
+            - key: "family_checks_passed"
+              equals: true
+            - key: "family_m_count"
+              equals: 29
+            - key: "family_m_max"
+              equals: 10000
+            - key: "dtj_tight_k4_ratio"
+              equals: "130016/90026"
+            - key: "dtj_tight_distinct_k4_ratio"
+              equals: "234299/162470"
+            - key: "dtj_tight_k_range_max"
+              equals: 30
+            - key: "dtj_tight_k50_ratio"
+              equals: "1511327/1011429"
+            - key: "dtj_tight_k100_ratio"
+              equals: "6025152/4025354"
+            - key: "dtj_tight_distinct_k20_ratio"
+              equals: "12211643/8213702"
+            - key: "dtj_tight_tie_free"
+              equals: true
+            - key: "review_lead_6job_ratio"
+              equals: "2130/1480"
+            - key: "dtj_3_2_upper_bound_stress_trials"
+              equals: 5000
+            - key: "dtj_3_2_upper_bound_violations"
+              equals: 0
+            - key: "v5_remark19_opt"
+              equals: 181
+            - key: "v5_remark19_favorable_dtj"
+              equals: 218
+            - key: "v5_remark19_index_dtj"
+              equals: 241
+            - key: "v5_remark19_overlapping_pairs"
+              equals: 2
+            - key: "negative_control_rejected"
+              equals: true
+  - id: C2
+    kind: construction
+    statement: >-
+      Exhaustive enumeration over all 351,206 sorted job multisets with 3 <= n <= 8, positive integer base processing times, nonnegative integer delays, and integer weight sum(a + b + x + y) <= 17 finds 0 Q'-separations below weight 17 and exactly 12 Q'-separations at weight 17 (all at n = 3), establishing weight 17 as sharp for Q'-separation under positive integer base times (all 12 overlap at (1,0) or (0,1); zero base times permit weight-11 separation via zero-base-w11.txt).
+    paper_anchor: "#c2"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/run_census.py"]
+        expected:
+          json_assertions:
+            - key: "census_matches_expected"
+              equals: true
+            - key: "multisets_below_17"
+              equals: 155558
+            - key: "separations_below_17"
+              equals: 0
+            - key: "multisets_at_17"
+              equals: 195648
+            - key: "separations_at_17"
+              equals: 12
+  - id: T1
+    kind: theorem
+    statement: >-
+      Every instance with n <= 2 has a robust optimum that also minimizes the transformed nominal makespan at some pair in Q', whereas separation persists for every n >= 3 (by inserting (1, 1, 0, 0) jobs). Three jobs suffice for separation over all nonnegative real threshold pairs via continuous.txt (weight 31, exact gap 1/2) and with strictly positive pairwise-distinct delays per machine via distinct.txt. Conversely, for integer base times and integer delays, binary delays on both machines (or delays of spread <= 1 on each machine) guarantee that a robust optimum intersects the base-time nominal minimizers; and when one machine has binary delays and the other has identically zero delays, overlap holds at (1, 0) or (0, 1) (or (0, 0) if all delays vanish).
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/verify.py"]
+        expected:
+          json_assertions:
+            - key: "witness_checks_passed"
+              equals: true
+            - key: "model_boundary_checks_passed"
+              equals: true
+            - key: "continuous_min_real_gap"
+              equals: "1/2"
+  - id: T2
+    kind: theorem
+    statement: >-
+      Over all instances with positive integer base times, nonnegative integer delays, and independent unit budgets, when restricting to transformed nominal minimizers after choosing the best threshold, the supremum of the actual robust makespan ratio R_T / R* under favorable ties lies in [4/3, 3/2] over Q' and in [5/4, 3/2] over all nonnegative real pairs (lower bounds persist with strictly positive pairwise-distinct delays per machine). Under adverse ties over all nominal minimizers, the supremum D_T / R* is exactly 2 over both domains (upper bound credited to arXiv:2602.22110v5 Theorem 8). By T3, the 3/2 upper bound is constructively achieved by DTJ under every Johnson tie-breaking rule.
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/verify.py"]
+        expected:
+          json_assertions:
+            - key: "family_checks_passed"
+              equals: true
+            - key: "grid_ratio_10000"
+              equals: "40003/30004"
+            - key: "real_ratio_10000"
+              equals: "50004/40006"
+            - key: "adverse_ratio_10000"
+              equals: "20005/10005"
+  - id: T3
+    kind: theorem
+    statement: >-
+      For the dual-threshold Johnson heuristic (DTJ) of Goldberg, Hermelin, Poss, and Shabtay (arXiv:2602.22110v5, Section 4.3) under independent unit budgets Gamma = (1, 1): (1) for every instance with nonnegative real processing times and delays and every tie-breaking rule in Johnson's algorithm (including arbitrary J_1/J_2 assignment of boundary ties), DTJ achieves makespan at most (3/2) OPT (already attained at a single threshold pair in Q'); (2) the explicit (k+2)-job family F_{k,m} (k >= 2, m >= (k+1)^2, positive integer base times, nonnegative integer delays, x = 0) produces a unique, strictly tie-free Johnson permutation at every threshold pair in Q' and achieves DTJ/OPT -> (3k+1)/(2k+1) -> 3/2 as m, k -> infinity (persisting with strictly positive pairwise-distinct delays on both machines via F^{dist}_{k,m}). Thus DTJ's exact tight worst-case approximation ratio at Gamma = (1, 1) is 3/2, and for general budgets Gamma lies in [3/2, 2] (general-budget tightness open).
+    paper_anchor: "#t3"
+    evidence:
+      - method: analytical-proof
+        command: ["python3", "verification/verify.py"]
+        expected:
+          json_assertions:
+            - key: "dtj_tight_tie_free"
+              equals: true
+            - key: "dtj_tight_k4_ratio"
+              equals: "130016/90026"
+            - key: "dtj_tight_k100_ratio"
+              equals: "6025152/4025354"
+            - key: "dtj_tight_distinct_k20_ratio"
+              equals: "12211643/8213702"
+            - key: "dtj_3_2_upper_bound_violations"
+              equals: 0

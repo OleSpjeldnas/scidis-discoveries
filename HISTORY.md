@@ -4,6 +4,8 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2027-01-01
 
+- Published `robust-two-machine-flowshop-minimizer-separation` (question / none). Dual-threshold Johnson has tight worst-case ratio 3/2 with independent unit budgets, including all tie choices. This resolves the unit-budget case of the question in [Goldberg et al., §4.3](https://arxiv.org/abs/2602.22110v5). The general-budget case remains open. For earlier examples of suboptimal Johnson schedules see [Juvin et al.](https://laas.hal.science/hal-03963365v1/document).
+
 - Published `clamped-plate-3d-positive-regimes-and-p3-failure` (question / none). In three dimensions the ball minimizes the clamped-plate quotient at q = 2 for every finite p ≥ 2. Related prior work includes [Suragan](https://arxiv.org/abs/2611.11250) on the classical case in dimensions four and five and [Leylekian](https://arxiv.org/abs/2610.37433) on the planar p = q case.
 
 - Published `planar-quadratic-lyapunov-subexponential-degree` (question / none). The worst-case degree of regional polynomial Lyapunov certificates for planar quadratic systems grows subexponentially in the condition budget.

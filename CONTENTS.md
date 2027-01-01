@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 71
-- **Total claims:** 207
-- **By category:** `research-result`: 71
-- **By status:** `active`: 71
+- **Discoveries:** 72
+- **Total claims:** 212
+- **By category:** `research-result`: 72
+- **By status:** `active`: 72
 
 ## By Field
 
@@ -35,6 +35,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `coding-theory` | [Polynomial-Time Recovery at the Information Threshold for Sublinear Quantitative Group Testing](discoveries/sublinear-qgt-polynomial-time-information-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `combinatorial-optimization` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `combinatorial-optimization` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `research-result` | 2026-12-30 | `active` | 3 |
+| `combinatorial-optimization` | [Minimizer Separation, Ratio Bounds, and the Exact 3/2 Worst-Case Ratio of Dual-Threshold Johnson for Unit-Budget Two-Machine Flow Shops](discoveries/robust-two-machine-flowshop-minimizer-separation/README.md) | `research-result` | 2027-01-01 | `active` | 5 |
 | `combinatorics` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `combinatorics` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
 | `combinatorics` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
@@ -175,6 +176,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `real-algebraic-geometry` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `representation-theory` | [Stembridge's Monomial Characters on Products of Interval Sums](discoveries/stembridge-monomial-character-interval-products/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `robotics` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
+| `robust-optimization` | [Minimizer Separation, Ratio Bounds, and the Exact 3/2 Worst-Case Ratio of Dual-Threshold Johnson for Unit-Budget Two-Machine Flow Shops](discoveries/robust-two-machine-flowshop-minimizer-separation/README.md) | `research-result` | 2027-01-01 | `active` | 5 |
 | `sampling` | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `research-result` | 2027-01-01 | `active` | 4 |
 | `scheduling` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `scheduling` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
@@ -182,6 +184,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `scheduling` | [A Square-Root Lower Bound for Eliminating Migration under Restricted Assignment](discoveries/migration-elimination-restricted-assignment-sqrt-m-copies/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `scheduling` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `scheduling` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
+| `scheduling` | [Minimizer Separation, Ratio Bounds, and the Exact 3/2 Worst-Case Ratio of Dual-Threshold Johnson for Unit-Budget Two-Machine Flow Shops](discoveries/robust-two-machine-flowshop-minimizer-separation/README.md) | `research-result` | 2027-01-01 | `active` | 5 |
 | `scheduling` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `shape-optimization` | [3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1](discoveries/clamped-plate-3d-positive-regimes-and-p3-failure/README.md) | `research-result` | 2027-01-01 | `active` | 7 |
 | `shape-optimization` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
@@ -294,6 +297,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `T6` | 2026-12-24 |
 | `analytical-proof` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `T1`, `T2` | 2026-12-26 |
 | `analytical-proof` | [Multi-output two-layer ReLU surjectivity is Π₂ᵖ-complete, and bias removal fails for m = 2](discoveries/relu-2layer-multioutput-surjectivity-pi2p-complete/README.md) | `T1`, `T2` | 2026-12-20 |
+| `analytical-proof` | [Minimizer Separation, Ratio Bounds, and the Exact 3/2 Worst-Case Ratio of Dual-Threshold Johnson for Unit-Budget Two-Machine Flow Shops](discoveries/robust-two-machine-flowshop-minimizer-separation/README.md) | `T1`, `T2`, `T3` | 2027-01-01 |
 | `analytical-proof` | [Stembridge's Monomial Characters on Products of Interval Sums](discoveries/stembridge-monomial-character-interval-products/README.md) | `T1`, `T2` | 2026-12-26 |
 | `analytical-proof` | [Viscosity-scale stability of perpendicularly stratified Couette flow](discoveries/stratified-couette-boussinesq-viscosity-scale-stability-threshold/README.md) | `T1` | 2026-12-26 |
 | `analytical-proof` | [Polynomial-Time Recovery at the Information Threshold for Sublinear Quantitative Group Testing](discoveries/sublinear-qgt-polynomial-time-information-threshold/README.md) | `T1` | 2026-12-26 |
@@ -324,6 +328,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `exact-computation` | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `T1`, `T2`, `T3`, `T4` | 2027-01-01 |
 | `exact-computation` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Multi-output two-layer ReLU surjectivity is Π₂ᵖ-complete, and bias removal fails for m = 2](discoveries/relu-2layer-multioutput-surjectivity-pi2p-complete/README.md) | `C1`, `C2`, `C3` | 2026-12-20 |
+| `exact-computation` | [Minimizer Separation, Ratio Bounds, and the Exact 3/2 Worst-Case Ratio of Dual-Threshold Johnson for Unit-Budget Two-Machine Flow Shops](discoveries/robust-two-machine-flowshop-minimizer-separation/README.md) | `C1`, `C2` | 2027-01-01 |
 | `exact-computation` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `C1` | 2026-12-17 |
 | `exact-computation` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Near-Total Projection Fan-In for Full Joins Under Local Degree Caps](discoveries/wcoj-near-total-projection-fan-in-lower-bound/README.md) | `C1` | 2026-12-26 |
@@ -333,6 +338,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
 | 2027-01-01 | [Convergence of normalized extremal sizes for weak forbidden subposets of the Boolean lattice](discoveries/weak-forbidden-poset-convergence/README.md) | `combinatorics`, `extremal-set-theory` | `lean-formalized` | `1.0.0` |
+| 2027-01-01 | [Minimizer Separation, Ratio Bounds, and the Exact 3/2 Worst-Case Ratio of Dual-Threshold Johnson for Unit-Budget Two-Machine Flow Shops](discoveries/robust-two-machine-flowshop-minimizer-separation/README.md) | `scheduling`, `robust-optimization`, `combinatorial-optimization` | `analytical-proof`, `exact-computation` | `3.0.0` |
 | 2027-01-01 | [Subexponential degree bounds for regional planar quadratic Lyapunov certificates](discoveries/planar-quadratic-lyapunov-subexponential-degree/README.md) | `systems-and-control`, `dynamical-systems`, `optimization` | `analytical-proof` | `1.0.0` |
 | 2027-01-01 | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `theoretical-computer-science`, `probability-theory`, `algorithms`, `sampling` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2027-01-01 | [Global Uniqueness of the Figure-Eight Action Minimizer for Homogeneous Potentials](discoveries/figure-eight-unique-minimizer-homogeneous-potentials/README.md) | `dynamical-systems`, `celestial-mechanics`, `calculus-of-variations` | `analytical-proof` | `1.0.0` |

@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Exact 3/2 tight ratio for dual-threshold Johnson and sharp minimizer separation in unit-budget two-machine flow shops",
+  "topic": "Robust scheduling",
+  "field": "Combinatorial optimization",
+  "lead": "For unit-budgeted two-machine flow shops, we prove arXiv:2602.22110v5's dual-threshold Johnson (DTJ) heuristic has exact tight worst-case ratio 3/2 under every tie-breaking rule, while for positive integer base times and nonnegative integer delays, 3 jobs of minimum weight 17 separate robust optima from all nominal minimizers on Q'.",
+  "metrics": [
+    {
+      "value": "3/2 (exact)",
+      "label": "DTJ worst-case ratio at Gamma = (1,1)"
+    },
+    {
+      "value": "[3/2, 2]",
+      "label": "DTJ bounds for general budgets"
+    },
+    {
+      "value": "n = 3, w = 17",
+      "label": "Sharp Q' separation (positive integer base)"
+    }
+  ],
+  "result": "Under independent unit budgets (Gamma = (1,1)), every dual-threshold Johnson (DTJ) run achieves makespan at most (3/2) OPT over all nonnegative real processing times and delays and under every tie-breaking rule, and an explicit tie-free (k+2)-job family F_{k,m} (positive integer base times, x = 0; plus a strictly positive distinct-delay variant) gives a ratio lower bound approaching (3k+1)/(2k+1) as m grows and then 3/2 as k grows with zero ties anywhere (e.g., 130016/90026 = 1.4442 at n=6, 6025152/4025354 = 1.4968 at n=102). Thus DTJ's exact worst-case ratio at Gamma=(1,1) is 3/2, and for general budgets lies in [3/2, 2]. Independently, for positive integer base times, n <= 2 always overlaps on Q', weight 17 is sharp on Q' (0/155,558 below 17; 12/195,648 at 17, all n=3 and overlapping at (1,0) or (0,1)), continuous.txt (weight 31) and distinct.txt separate over all real thresholds (gap exactly 1/2 for continuous.txt and at least 1/2 for distinct.txt), and binary/spread <= 1 delays guarantee overlap for integer base times.",
+  "change": "Goldberg, Hermelin, Poss, and Shabtay (arXiv:2602.22110v5, 28 Dec 2026) replaced the withdrawn v1 reduction (v3/v4 withdrawn May/Dec 2026) with NP-hardness, a PTAS, a factor-2 bound for every permutation (Theorem 8), and DTJ (Section 4.3), giving Remark 19 (241/181 = 1.3315, tie-dependent; best ties 218/181) and asking in Section 6 whether DTJ's ratio can be strictly below 2. Following a 6-job structural lead flagged in internal review (2130/1480 = 1.4392), this work completely resolves the unit-budget case at exact ratio 3/2 (tie-free) and strengthens the general-budget lower bound to 3/2 (tightness open inside [3/2, 2]), alongside unit-budget separation and overlap boundaries. To our knowledge (targeted search checked 2027-01-01), no published source establishes these results; dated provisional priority, not a claim of being first.",
+  "evidence": "Pure Python stdlib verifier checks 10 separation witnesses, 4 overlap controls, 3 model-boundary witnesses, all 12 weight-17 real overlaps, a piecewise-affine exact path-line certificate on continuous.txt (7 subintervals, min gap 1/2), exact tie-free DTJ families F_{k,m} (k=2..30 at m=(k+1)^2, brute-force OPT for k<=4, F_{4,10000}=130016/90026, F_{50,10000}=1511327/1011429, F_{100,20000}=6025152/4025354, distinct-delay F^{dist}_{4,1000}=234299/162470 and F^{dist}_{20,4000}=12211643/8213702), the prior 6-job lead (2130/1480), a 5,000-trial 3/2 upper-bound stress test (0 violations), v5 Remark 19 (OPT=181, best=218, index=241), and a negative control. A C++17 census confirms 0 separations in 155,558 multisets below weight 17 and 12 in 195,648 at weight 17. Limits: exact 3/2 DTJ ratio is for Gamma=(1,1) (general budgets open in [3/2, 2]); weight 17 is for Q' with positive integer base times only; no Lean formalization; targeted prior-work search only.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}
