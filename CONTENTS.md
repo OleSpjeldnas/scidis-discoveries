@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 73
-- **Total claims:** 216
-- **By category:** `research-result`: 73
-- **By status:** `active`: 73
+- **Discoveries:** 74
+- **Total claims:** 218
+- **By category:** `research-result`: 74
+- **By status:** `active`: 74
 
 ## By Field
 
@@ -35,6 +35,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `coding-theory` | [Polynomial-Time Recovery at the Information Threshold for Sublinear Quantitative Group Testing](discoveries/sublinear-qgt-polynomial-time-information-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `combinatorial-optimization` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `combinatorial-optimization` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `research-result` | 2026-12-30 | `active` | 3 |
+| `combinatorial-optimization` | [Exact Integer-Checked Lower-Bound Certificates for All 22 PESPlib Benchmarks](discoveries/pesplib-certified-lower-bounds-v2/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
 | `combinatorial-optimization` | [Minimizer Separation, Ratio Bounds, and the Exact 3/2 Worst-Case Ratio of Dual-Threshold Johnson for Unit-Budget Two-Machine Flow Shops](discoveries/robust-two-machine-flowshop-minimizer-separation/README.md) | `research-result` | 2027-01-01 | `active` | 5 |
 | `combinatorics` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `combinatorics` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
@@ -69,6 +70,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `database-theory` | [Near-Total Projection Fan-In for Full Joins Under Local Degree Caps](discoveries/wcoj-near-total-projection-fan-in-lower-bound/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `databases` | [Vertex-cover reductions for nonbipartite chain-query resilience](discoveries/rpq-resilience-nonbipartite-chain-language-np-hard/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `differential-geometry` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
+| `discrete-mathematics` | [Exact Integer-Checked Lower-Bound Certificates for All 22 PESPlib Benchmarks](discoveries/pesplib-certified-lower-bounds-v2/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
 | `distributed-computing` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
 | `distributed-computing` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
 | `distributed-computing` | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
@@ -152,6 +154,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `online-algorithms` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `online-algorithms` | [A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization](discoveries/randomized-k-component-dynamization-k-over-log-k/README.md) | `research-result` | 2026-12-25 | `active` | 1 |
 | `online-algorithms` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
+| `operations-research` | [Exact Integer-Checked Lower-Bound Certificates for All 22 PESPlib Benchmarks](discoveries/pesplib-certified-lower-bounds-v2/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
 | `optimization` | [A deterministic two-sided matrix-vector query lower bound for box-simplex games](discoveries/box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `optimization` | [Subexponential degree bounds for regional planar quadratic Lyapunov certificates](discoveries/planar-quadratic-lyapunov-subexponential-degree/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
 | `optimization` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
@@ -336,6 +339,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `exact-computation` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `C1` | 2026-12-17 |
 | `exact-computation` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Near-Total Projection Fan-In for Full Joins Under Local Degree Caps](discoveries/wcoj-near-total-projection-fan-in-lower-bound/README.md) | `C1` | 2026-12-26 |
+| `empirical-evaluation` | [Exact Integer-Checked Lower-Bound Certificates for All 22 PESPlib Benchmarks](discoveries/pesplib-certified-lower-bounds-v2/README.md) | `C1`, `C2` | 2027-01-01 |
 
 ## By Publication Date
 
@@ -344,6 +348,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | 2027-01-01 | [Convergence of normalized extremal sizes for weak forbidden subposets of the Boolean lattice](discoveries/weak-forbidden-poset-convergence/README.md) | `combinatorics`, `extremal-set-theory` | `lean-formalized` | `1.0.0` |
 | 2027-01-01 | [Minimizer Separation, Ratio Bounds, and the Exact 3/2 Worst-Case Ratio of Dual-Threshold Johnson for Unit-Budget Two-Machine Flow Shops](discoveries/robust-two-machine-flowshop-minimizer-separation/README.md) | `scheduling`, `robust-optimization`, `combinatorial-optimization` | `analytical-proof`, `exact-computation` | `3.0.0` |
 | 2027-01-01 | [Subexponential degree bounds for regional planar quadratic Lyapunov certificates](discoveries/planar-quadratic-lyapunov-subexponential-degree/README.md) | `systems-and-control`, `dynamical-systems`, `optimization` | `analytical-proof` | `1.0.0` |
+| 2027-01-01 | [Exact Integer-Checked Lower-Bound Certificates for All 22 PESPlib Benchmarks](discoveries/pesplib-certified-lower-bounds-v2/README.md) | `combinatorial-optimization`, `operations-research`, `discrete-mathematics` | `empirical-evaluation` | `1.0.0` |
 | 2027-01-01 | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `theoretical-computer-science`, `probability-theory`, `algorithms`, `sampling` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2027-01-01 | [Global Uniqueness of the Figure-Eight Action Minimizer for Homogeneous Potentials](discoveries/figure-eight-unique-minimizer-homogeneous-potentials/README.md) | `dynamical-systems`, `celestial-mechanics`, `calculus-of-variations` | `analytical-proof` | `1.0.0` |
 | 2027-01-01 | [A 5/3-competitive deterministic algorithm for preemptive FIFO buffer management](discoveries/fifo-buffer-management-five-thirds/README.md) | `theoretical-computer-science`, `online-algorithms` | `analytical-proof`, `exact-computation` | `1.3.0` |

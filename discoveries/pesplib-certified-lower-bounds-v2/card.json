@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Exact Integer-Checked Lower-Bound Certificates for All 22 PESPlib Benchmarks",
+  "topic": "Periodic Timetabling",
+  "field": "Combinatorial Optimization",
+  "lead": "Twenty-two standalone exact integer-checked lower-bound certificates exceed the strongest dated external exact lower bounds (pesplib-railway-bounds v1.0.0, 2026-12-29) on all 22 PESPlib benchmarks by +7.92% to +15.65%; all 22 companion primal upper bounds trail listed incumbents.",
+  "metrics": [
+    {
+      "value": "+7.92% to +15.65%",
+      "label": "Certified LB vs. Dec 2026 baseline (22/22)"
+    },
+    {
+      "value": "15.22% to 32.37%",
+      "label": "Gap at TimPassLib listed UB (22/22)"
+    },
+    {
+      "value": "0 / 22",
+      "label": "Instances reaching <=10% own-gap benchmark"
+    }
+  ],
+  "result": "On all 22 official PESPlib instances (T=60), standalone exact integer-checked lower-bound certificates produced by Google Gemini Helium runs of dual_v2 (using MIT-licensed solver code with mixed contributions from Anthropic Claude Opus, OpenAI Astra, and Google Gemini Helium) exceed joangorting/pesplib-railway-bounds v1.0.0 (commit daa12f9b, 2026-12-29, HEAD checked 2027-01-01; matched to committed receipts, verifier not bundled or run by this package) by +7.92% (BL1: 5,158,907 vs. 4,780,172) to +15.65% (R4L4: 24,210,295 vs. 20,934,844), and exceed the earlier literature maximums listed in comparators.tsv by +12.49% (R1L1) to +34.79% (R4L4). All 22 companion primal upper bounds from prim_v2 trail TimPassLib listed incumbents (+3.25% on R4L4v to +22.18% on BL4), and 0/22 reach <=10% own gap (own gap 20.24%-34.50%; gap at listed B 15.22%-32.37%). Scope is limited strictly to these 22 standalone numeric certificates, with no claims of held-out freshness, prior-version comparison, algorithm novelty, runtime advantage, general performance, or solver superiority.",
+  "change": "The dated exact baseline (joangorting/pesplib-railway-bounds v1.0.0, 2026-12-29) reported 22 exact rational flip-cut lower bounds (8.3 MB total) leaving 22.04%-41.52% gaps to TimPassLib listed upper bounds. To our knowledge as of 2027-01-01, no published source reports stronger certified full-instance numeric lower bounds across these 22 PESPlib instances; these archived certificates narrow gaps at listed B to 15.22%-32.37%.",
+  "evidence": "The 66 certificate/solution files are packaged deterministically as certificates.tar.gz (777,048,568 B, SHA-256 ae3d74baad065f8496b4a7aa7d5400355792528ac43a8d5be67a43a0a1ca5bce; planned release asset URL not yet uploaded and returns 404 until uploaded after approval) and replay offline via verification/replay_certificates.py, verification/checker_v2.py (exact integer arithmetic with range-guarded NumPy int64 tables and Python integer totals), and official verification.cpp (-std=c++98) against official TimPassLib inputs, confirming exact LB/UB equality and LB <= UB across all 22/22 instances. The 6 shipped source/checker files match FREEZE_V2.sha256 (checker/checker_v2.py ships at verification/checker_v2.py). Limits: binaries, run scripts, internal protocols/reports, prior-version certificates, and summary.txt logs are not shipped, so run history, prior exposure, wall-time/RSS/load figures, unshipped freeze entries, and the original <=10% target history cannot be verified from this package alone; checker_v2.py has no machine-checked proof (unlike the baseline's Lean 4.36.0 verifier proof) and shares author provenance with the solver execution; certificates are ~94x larger than the baseline; no matched-budget rival dual comparison or combined-cost test with incumbent B was run.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}

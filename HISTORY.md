@@ -4,6 +4,8 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2027-01-01
 
+- Published `pesplib-certified-lower-bounds-v2` (question / none). Certified lower bounds improve on the December 2026 baseline by 7.92–15.65% across all 22 instances. All companion schedules trail listed incumbents. The [certificate archive](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/pesplib-certificates-v2/certificates.tar.gz) described as planned in the frozen manuscript is now available and verified by online replay.
+
 - Published `fifo-buffer-management-five-thirds` (question / none). A deterministic FIFO buffer algorithm improves the competitive ratio from √3 to 5/3. The best single-threshold Preemptive Greedy ratio, taking the supremum over buffer sizes, is 1 + 1/√2. This settles the conjecture stated in [Englert’s dissertation](https://publications.rwth-aachen.de/record/50173/files/Englert_Matthias.pdf). Historical correction to C2 and the literature note — Theorem 8 sends a full buffer of low-value packets followed by half a buffer of high-value packets. The ratio is unchanged. Earlier related approaches include credit-based preemption by Al-Bawani et al. and the loss analysis of Kesselman and Mansour.
 
 - Published `robust-two-machine-flowshop-minimizer-separation` (question / none). Dual-threshold Johnson has tight worst-case ratio 3/2 with independent unit budgets, including all tie choices. This resolves the unit-budget case of the question in [Goldberg et al., §4.3](https://arxiv.org/abs/2602.22110v5). The general-budget case remains open. For earlier examples of suboptimal Johnson schedules see [Juvin et al.](https://laas.hal.science/hal-03963365v1/document).

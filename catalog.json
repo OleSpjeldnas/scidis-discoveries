@@ -1,5 +1,5 @@
 {
-  "count": 73,
+  "count": 74,
   "discoveries": [
     {
       "category": "research-result",
@@ -2348,6 +2348,46 @@
       "status": "active",
       "summary": "For every integer $d\\ge1$, every field $F$, and every subset $S\\subseteq\\mathrm{Mat}_{2d}(F)$ generating that matrix algebra as a unital $F$-algebra, put $n=2d$ and $V=F I+\\mathrm{span}_F(S)$. If over an algebraic closure of $F$ a generic projective line in $V$ has every eigenspace of dimension at most two at every parameter, including infinity, then $\\ell(S)\\le4d-2=2n-2$.",
       "title": "Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "C1",
+          "kind": "measurement",
+          "methods": [
+            "empirical-evaluation"
+          ],
+          "paper_anchor": "#c1--22-standalone-lower-bound-certificates-vs-external-baselines",
+          "statement": "On all 22 official PESPlib instances (T=60), the 22 standalone exact integer-checked lower-bound certificates produced by Google Gemini Helium runs of dual_v2 exceed joangorting/pesplib-railway-bounds v1.0.0 (daa12f9b, 2026-12-29, HEAD checked 2027-01-01; matched to committed receipts, verifier not bundled or run by this package) by +7.92% (BL1: 5,158,907 vs 4,780,172) to +15.65% (R4L4: 24,210,295 vs 20,934,844), and exceed the earlier published literature maximums listed in verification/comparators.tsv on all 22/22 instances by +12.49% (R1L1: 23,512,402 vs 20,901,883) to +34.79% (R4L4: 24,210,295 vs 17,961,400). Scope is limited strictly to these 22 standalone dated numeric certificates, with no claims of held-out freshness, prior-version comparison, algorithm novelty, runtime advantage, general performance, or solver superiority.\n"
+        },
+        {
+          "id": "C2",
+          "kind": "negative",
+          "methods": [
+            "empirical-evaluation"
+          ],
+          "paper_anchor": "#c2--primal-losses-and-unmet-optimality-gap-benchmark",
+          "statement": "All 22 verified companion primal upper bounds produced by prim_v2 are worse than TimPassLib listed incumbents (+3.25% on R4L4v to +22.18% on BL4), and 0/22 instances reach a <=10% own-gap benchmark (own gap 20.24%-34.50%; gap at listed B 15.22%-32.37%). That <=10% was the original target rests on an unshipped internal protocol; the gaps themselves are computed from the archived certificates and solutions.\n"
+        }
+      ],
+      "evidence_methods": [
+        "empirical-evaluation"
+      ],
+      "fields": [
+        "combinatorial-optimization",
+        "operations-research",
+        "discrete-mathematics"
+      ],
+      "id": "pesplib-certified-lower-bounds-v2",
+      "path": "discoveries/pesplib-certified-lower-bounds-v2",
+      "published": "2027-01-01",
+      "review_status": "unreviewed",
+      "status": "active",
+      "summary": "Twenty-two standalone exact integer-checked lower-bound certificates produced by Google Gemini Helium runs of dual_v2 (using MIT-licensed code with mixed solver authorship across Anthropic Claude Opus, OpenAI Astra, and Google Gemini Helium) exceed the dated exact lower bounds in joangorting/pesplib-railway-bounds v1.0.0 (daa12f9b, 2026-12-29, HEAD checked 2027-01-01; matched to committed receipts, verifier not bundled or run by this package) on all 22 official PESPlib instances (T=60) by +7.92% (BL1: 5,158,907 vs 4,780,172) to +15.65% (R4L4: 24,210,295 vs 20,934,844), and exceed earlier published literature maximums listed in verification/comparators.tsv on all 22/22 instances by +12.49% (R1L1) to +34.79% (R4L4). All 22 companion primal upper bounds from prim_v2 trail TimPassLib listed incumbents (+3.25% to +22.18%), and 0/22 reach a <=10% own-gap benchmark (own gap 20.24%-34.50%; gap at listed B 15.22%-32.37%). Scope is limited strictly to these 22 standalone numeric certificates, with no claims of held-out freshness, prior-version comparison, algorithm novelty, runtime advantage, general performance, or solver superiority. The 66 certificate/solution files are packaged deterministically as certificates.tar.gz (777,048,568 B, SHA-256 ae3d74baad065f8496b4a7aa7d5400355792528ac43a8d5be67a43a0a1ca5bce) for the planned release URL (not yet uploaded; returns 404 until uploaded after approval).",
+      "title": "Exact Integer-Checked Lower-Bound Certificates for All 22 PESPlib Benchmarks",
       "version": "1.0.0"
     },
     {

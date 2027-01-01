@@ -1,0 +1,150 @@
+id: pesplib-certified-lower-bounds-v2
+title: "Exact Integer-Checked Lower-Bound Certificates for All 22 PESPlib Benchmarks"
+category: research-result
+status: active
+review_status: unreviewed
+version: "1.0.0"
+published: 2027-01-01
+fields:
+  - combinatorial-optimization
+  - operations-research
+  - discrete-mathematics
+authors:
+  - "Scienceworks — certificate results & execution: Google Gemini Helium; solver pipeline: Anthropic Claude Opus, OpenAI Astra, Google Gemini Helium"
+license: MIT
+summary: >
+  Twenty-two standalone exact integer-checked lower-bound certificates produced by
+  Google Gemini Helium runs of dual_v2 (using MIT-licensed code with mixed solver
+  authorship across Anthropic Claude Opus, OpenAI Astra, and Google Gemini Helium)
+  exceed the dated exact lower bounds in joangorting/pesplib-railway-bounds v1.0.0
+  (daa12f9b, 2026-12-29, HEAD checked 2027-01-01; matched to committed receipts,
+  verifier not bundled or run by this package) on all 22 official PESPlib instances
+  (T=60) by +7.92% (BL1: 5,158,907 vs 4,780,172) to +15.65% (R4L4: 24,210,295 vs
+  20,934,844), and exceed earlier published literature maximums listed in
+  verification/comparators.tsv on all 22/22 instances by +12.49% (R1L1) to +34.79%
+  (R4L4). All 22 companion primal upper bounds from prim_v2 trail TimPassLib listed
+  incumbents (+3.25% to +22.18%), and 0/22 reach a <=10% own-gap benchmark (own gap
+  20.24%-34.50%; gap at listed B 15.22%-32.37%). Scope is limited strictly to these
+  22 standalone numeric certificates, with no claims of held-out freshness,
+  prior-version comparison, algorithm novelty, runtime advantage, general performance,
+  or solver superiority. The 66 certificate/solution files are packaged
+  deterministically as certificates.tar.gz (777,048,568 B, SHA-256
+  ae3d74baad065f8496b4a7aa7d5400355792528ac43a8d5be67a43a0a1ca5bce) for the planned
+  release URL (not yet uploaded; returns 404 until uploaded after approval).
+claims:
+  - id: C1
+    kind: measurement
+    paper_anchor: "#c1--22-standalone-lower-bound-certificates-vs-external-baselines"
+    statement: >
+      On all 22 official PESPlib instances (T=60), the 22 standalone exact
+      integer-checked lower-bound certificates produced by Google Gemini Helium runs
+      of dual_v2 exceed joangorting/pesplib-railway-bounds v1.0.0 (daa12f9b,
+      2026-12-29, HEAD checked 2027-01-01; matched to committed receipts, verifier
+      not bundled or run by this package) by +7.92% (BL1: 5,158,907 vs 4,780,172)
+      to +15.65% (R4L4: 24,210,295 vs 20,934,844), and exceed the earlier published
+      literature maximums listed in verification/comparators.tsv on all 22/22
+      instances by +12.49% (R1L1: 23,512,402 vs 20,901,883) to +34.79% (R4L4:
+      24,210,295 vs 17,961,400). Scope is limited strictly to these 22 standalone
+      dated numeric certificates, with no claims of held-out freshness, prior-version
+      comparison, algorithm novelty, runtime advantage, general performance, or
+      solver superiority.
+    evidence:
+      - method: empirical-evaluation
+        mode: archived-recompute
+        description: >
+          Reconciles results/summary_22.tsv against verification/comparators.tsv and
+          results/certificates_manifest.tsv metadata offline (verify_tables.py does not
+          replay certificates). Full 22-instance exact replay runs
+          verification/replay_certificates.py against certificates.tar.gz (777,048,568 B,
+          SHA-256 ae3d74baad065f8496b4a7aa7d5400355792528ac43a8d5be67a43a0a1ca5bce;
+          offline via --certificates-archive until the planned release URL is uploaded),
+          official TimPassLib inputs (verification/raw.sha256), verification/checker_v2.py,
+          and official verification.cpp (-std=c++98).
+        input_artifacts:
+          - results/summary_22.tsv
+          - results/certificates_manifest.tsv
+          - verification/comparators.tsv
+        command:
+          - python3
+          - verification/verify_tables.py
+        expected:
+          json_assertions:
+            - key: all_22_beat_flipcut
+              target: 22
+              tolerance: 0
+            - key: all_22_min_lb_gain_pct
+              target: 7.92
+              tolerance: 0.01
+            - key: all_22_max_lb_gain_pct
+              target: 15.65
+              tolerance: 0.01
+            - key: all_22_beat_prior_lit
+              target: 22
+              tolerance: 0
+            - key: all_22_min_lb_gain_vs_prior_lit_pct
+              target: 12.49
+              tolerance: 0.01
+            - key: all_22_max_lb_gain_vs_prior_lit_pct
+              target: 34.79
+              tolerance: 0.01
+  - id: C2
+    kind: negative
+    paper_anchor: "#c2--primal-losses-and-unmet-optimality-gap-benchmark"
+    statement: >
+      All 22 verified companion primal upper bounds produced by prim_v2 are worse
+      than TimPassLib listed incumbents (+3.25% on R4L4v to +22.18% on BL4), and
+      0/22 instances reach a <=10% own-gap benchmark (own gap 20.24%-34.50%; gap at
+      listed B 15.22%-32.37%). That <=10% was the original target rests on an
+      unshipped internal protocol; the gaps themselves are computed from the
+      archived certificates and solutions.
+    evidence:
+      - method: empirical-evaluation
+        mode: archived-recompute
+        description: Verifies primal losses and remaining gaps across all 22 instances.
+        input_artifacts:
+          - results/summary_22.tsv
+          - verification/comparators.tsv
+        command:
+          - python3
+          - verification/verify_tables.py
+        expected:
+          json_assertions:
+            - key: ub_worse_than_listed_b
+              target: 22
+              tolerance: 0
+            - key: own_gap_le_10_pct
+              target: 0
+              tolerance: 0
+artifacts:
+  - path: results/summary_22.tsv
+    description: Per-instance reconciled LB/UB, external comparator gains, gaps, cluster counts, and unverified run-log accounting metadata (wall times, peak RSS, load, timestamps) for all 22 PESPlib instances. The split column holds immutable archive subdirectory path keys matching certificates.tar.gz, not freshness or held-out claims.
+    origin: Extracted from PESPlib v2 run summaries (2026-12-31 to 2027-01-01); prior-version LB column removed.
+    license: MIT
+    sha256: 88635524b5c841dea00818c65256576f95a35212952cf1e7c9c954cd8424c17b
+  - path: results/certificates_manifest.tsv
+    description: Byte sizes and SHA-256 digests for all 88 run artifacts (the 66 cert.bin, cert.json, sol.txt files are bundled in the pinned certificates.tar.gz release asset; 22 summary.txt logs are excluded from that archive). The split column holds immutable archive subdirectory path keys matching certificates.tar.gz.
+    origin: Computed locally on 2027-01-01 over frozen v2 run outputs.
+    license: MIT
+    sha256: 78e2d176de001ee1f194d8c23ddcbdd973e02215e756109afecbc58fb13846de
+  - path: results/FREEZE_V2.sha256
+    description: SHA-256 manifest recorded at 2026-12-31 18:10:16 EST. Five entries match src/* in place, checker/checker_v2.py ships at verification/checker_v2.py with matching SHA-256, and five entries (bin/dual_v2, bin/prim_v2, run_v2.sh, queue_v2.sh, PROTOCOL_V2.md) are not shipped.
+    origin: Recorded alongside the v2 run archive.
+    license: MIT
+    sha256: 7b707e29950e00babce58b01323a2e7882e55aa8a6295550af30adcc7b415635
+  - path: verification/comparators.tsv
+    description: Pinned published lower bounds (pesplib-railway-bounds v1.0.0 and prior literature), listed TimPassLib UBs, and Dec 2026 unlisted UBs.
+    origin: Compiled from pesplib-railway-bounds (2026-12-29), TimPassLib (checked 2027-01-01), and mobluehq-llc/planning-records-dec-2026 (checked 2027-01-01).
+    license: MIT
+    sha256: f8dbd22a1f72652b931af141733c12187044d3914d540f710ea516dde1d114a1
+  - path: verification/raw.sha256
+    description: Pinned SHA-256 digests for the 22 official PESPlib .txt benchmark instances (not redistributed).
+    origin: Official TimPassLib archives (set-01, set-02, set-03).
+    license: MIT
+    sha256: 2c15853b40090b26e1ecf3933190e2bb343a9642326f2b3e4ba7748bd58ff2f9
+external_artifacts:
+  - name: certificates.tar.gz
+    url: https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/pesplib-certificates-v2/certificates.tar.gz
+    size_bytes: 777048568
+    sha256: ae3d74baad065f8496b4a7aa7d5400355792528ac43a8d5be67a43a0a1ca5bce
+    members: 66
+    description: Deterministic tar.gz containing only cert.bin, cert.json, and sol.txt for all 22 PESPlib instances (1,997,806,750 B uncompressed; no raw upstream data or logs). Planned release URL—not yet uploaded (returns 404 until uploaded after approval).
