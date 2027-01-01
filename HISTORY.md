@@ -2,6 +2,10 @@
 
 All repository releases, newly published discoveries, corrections, retractions, and verification tooling changes are logged here.
 
+## 2027-01-01
+
+- Published `deterministic-spanning-forest-sketching-below-half-n` (question / none). A deterministic protocol uses at most 0.489n bits per vertex for n ≥ 12,700.
+
 ## 2026-12-30
 
 - **2026-12-31:** Published `fk-random-cluster-slab-threshold-equality` (`question` / `none`, `card.json` + 50,650-line Lean 4.37.1 proof in `verification/lean/` for `T1` and finite-box `C1`; `verify_finite_lemmas.py` + Sonnet 5.6 + `jev-1.14.0` `0.99`).

@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 64
-- **Total claims:** 181
-- **By category:** `research-result`: 64
-- **By status:** `active`: 64
+- **Discoveries:** 65
+- **Total claims:** 183
+- **By category:** `research-result`: 65
+- **By status:** `active`: 65
 
 ## By Field
 
@@ -32,6 +32,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `combinatorial-optimization` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `combinatorial-optimization` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `research-result` | 2026-12-30 | `active` | 3 |
 | `combinatorics` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `combinatorics` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
 | `combinatorics` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `combinatorics` | [A one-out-of-six maximin share for five agents](discoveries/five-agent-one-out-of-six-ordinal-mms-existence/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `combinatorics` | [The Havet–Thomassé Tree Embedding Bound for All Sufficiently Large Orders](discoveries/havet-thomasse-tournament-tree-embedding-large-n/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
@@ -62,6 +63,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `databases` | [Vertex-cover reductions for nonbipartite chain-query resilience](discoveries/rpq-resilience-nonbipartite-chain-language-np-hard/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `differential-geometry` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `distributed-computing` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `distributed-computing` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
 | `distributed-computing` | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `economics-and-computation` | [Scale-Free Optimality and a 1.576 Lower Bound for Universally Truthful Two-Machine Scheduling](discoveries/nisan-ronen-two-machine-universal-vs-tie-separation/README.md) | `research-result` | 2026-12-26 | `active` | 5 |
 | `fair-division` | [A one-out-of-six maximin share for five agents](discoveries/five-agent-one-out-of-six-ordinal-mms-existence/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
@@ -95,6 +97,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `formal-verification` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `functional-analysis` | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `gaussian-analysis` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
+| `graph-algorithms` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
 | `graph-coloring` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `graph-theory` | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `graph-theory` | [The Havet–Thomassé Tree Embedding Bound for All Sufficiently Large Orders](discoveries/havet-thomasse-tournament-tree-embedding-large-n/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
@@ -233,6 +236,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `A1`, `N1` | 2026-12-17 |
 | `analytical-proof` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `T1` | 2026-12-20 |
 | `analytical-proof` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `T1`, `N1`, `T2`, `T3`, `T4`, `T5`, `N2` | 2026-12-25 |
+| `analytical-proof` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `T1` | 2027-01-01 |
 | `analytical-proof` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `C2`, `C3` | 2026-12-29 |
 | `analytical-proof` | [Energy and compactness bounds for the homogeneous frontier de Sitter potential](discoveries/dst-casimir-stationary-bounds/README.md) | `C1`, `C2` | 2026-12-31 |
 | `analytical-proof` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `T1` | 2026-12-19 |
@@ -280,6 +284,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `exact-computation` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `C1` | 2026-12-26 |
 | `exact-computation` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `C1`, `C2` | 2026-12-25 |
+| `exact-computation` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `C1` | 2027-01-01 |
 | `exact-computation` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `C1`, `C2`, `C3`, `C4` | 2026-12-29 |
 | `exact-computation` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `C1` | 2026-12-19 |
 | `exact-computation` | [Equality of bulk and two-dimensional slab thresholds for the random-cluster model](discoveries/fk-random-cluster-slab-threshold-equality/README.md) | `T1` | 2026-12-31 |
@@ -299,6 +304,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `distributed-computing`, `graph-algorithms`, `combinatorics` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-31 | [Equality of bulk and two-dimensional slab thresholds for the random-cluster model](discoveries/fk-random-cluster-slab-threshold-equality/README.md) | `probability`, `statistical-mechanics`, `formal-verification` | `analytical-proof`, `exact-computation` | `2.0.0` |
 | 2026-12-31 | [Energy and compactness bounds for the homogeneous frontier de Sitter potential](discoveries/dst-casimir-stationary-bounds/README.md) | `theoretical-physics`, `compactification` | `analytical-proof` | `2.0.0` |
 | 2026-12-30 | [Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils](discoveries/paz-sharp-length-regular-doubled-pencils/README.md) | `linear-algebra`, `algebra`, `mathematical-physics` | `analytical-proof` | `1.0.0` |

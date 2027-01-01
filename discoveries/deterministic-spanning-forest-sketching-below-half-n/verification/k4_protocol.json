@@ -1,0 +1,10 @@
+{
+  "description": "Deterministic spanning-forest sketch on K4 (vertices 0,1,2,3). Key 'v:a,b' = message of vertex v when N(v) = {a,b} (empty set written ''). Vertex 0 has alphabet {0..6} (7 symbols), vertices 1,2,3 have alphabet {0,1}. Product of alphabet sizes = 7*2*2*2 = 56 < 64 = 2^C(4,2). Found by SAT (kissat) on the host; certified by exhaustive fiber check in verify.py.",
+  "alphabet": [7, 2, 2, 2],
+  "table": {
+    "0:": 0, "0:1": 4, "0:1,2": 6, "0:1,2,3": 3, "0:1,3": 5, "0:2": 2, "0:2,3": 3, "0:3": 1,
+    "1:": 0, "1:0": 1, "1:0,2": 0, "1:0,2,3": 1, "1:0,3": 0, "1:2": 1, "1:2,3": 0, "1:3": 1,
+    "2:": 0, "2:0": 0, "2:0,1": 1, "2:0,1,3": 1, "2:0,3": 0, "2:1": 1, "2:1,3": 0, "2:3": 1,
+    "3:": 0, "3:0": 0, "3:0,1": 1, "3:0,1,2": 1, "3:0,2": 0, "3:1": 0, "3:1,2": 1, "3:2": 1
+  }
+}

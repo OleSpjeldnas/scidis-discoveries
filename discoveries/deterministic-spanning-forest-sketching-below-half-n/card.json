@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Deterministic spanning-forest sketching beats n/2 bits per vertex",
+  "topic": "Distributed graph sketching",
+  "field": "Distributed computing theory",
+  "lead": "An explicit 4-vertex sketch composed over a transversal design computes a spanning forest deterministically with at most 0.489n bits per vertex for all n >= 12700, refuting the optimality of the naive n/2 protocol.",
+  "metrics": [
+    {
+      "value": "0.489n",
+      "label": "Upper bound (n >= 12700)"
+    },
+    {
+      "value": "56 < 64",
+      "label": "K4 alphabet product"
+    },
+    {
+      "value": "n/2",
+      "label": "Naive bound refuted"
+    }
+  ],
+  "result": "In the deterministic simultaneous-message spanning-forest sketching model (labels 1..n known to all, one message per vertex from its neighborhood, referee outputs an exact spanning forest on every n-vertex graph), C_sf(n) <= 0.489n < (1/2 - 1/100)n for every n >= 12700. A 4-vertex sketch merges only two neighborhoods of vertex 0 ({2,3} and {1,2,3}) while vertices 1-3 send one bit each (alphabet product 7*2*2*2 = 56 < 64), and composes edge-disjointly along an explicit transversal design TD(4, q) with gcd(q, 6) = 1.",
+  "change": "Refutes the leading-order optimality of the naive floor(n/2)-bit protocol posed as open by Holm, King, Thorup, Zamir, and Zwick (FOCS 2019, arXiv:1909.11147 Section 1.4) and restated as open by Holm and Lolck (2026, arXiv:2611.32155 Section 1). To our knowledge (external search checked 2027-01-01), no deterministic spanning-forest protocol using (1/2 - delta)n bits per vertex was previously published; this is a dated provisional priority statement, not a claim of being first.",
+  "evidence": "Self-contained proof (fiber criterion, hand-checkable 4-vertex decoder, edge-disjoint spanning-forest composition lemma, explicit TD(4, q) construction, and exact rational tail bound) paired with an exhaustive stdlib Python checker covering all 64 graphs on 4 vertices, TD(4, q) structure for q in {5,7,11,13,17,19,23,25}, 120 simulated composed graphs, exact lengths for all n in [12700, 60000], and a corrupted symbol-merge negative control. Limits: the true constant remains open between Omega(n^(1/3)) and ~0.484n, and there is no Lean formalization.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}
