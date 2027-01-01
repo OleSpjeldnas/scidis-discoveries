@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "A tighter energy ceiling for a proposed de Sitter vacuum",
+  "topic": "Casimir energy",
+  "field": "Theoretical physics",
+  "lead": "In a proposed M-theory model, every positive minimum of the homogeneous potential has less than 1/111 of the magnitude of the Casimir energy.",
+  "metrics": [
+    {
+      "value": "1/48",
+      "label": "Previous analytic ceiling"
+    },
+    {
+      "value": "< 1/111",
+      "label": "New energy ratio bound"
+    },
+    {
+      "value": "56.8%",
+      "label": "Reduction in the ceiling, rounded"
+    }
+  ],
+  "result": "For the discrete flux families studied by Guleryuz, even unstable stationary points with nonnegative energy stay in a bounded region away from zero lengths. Only finitely many effective flux labels and energy values occur.",
+  "change": "Guleryuz used one change of scale to bound the energy. Coupled changes of lengths and shears lower the ceiling by 21/37 for this potential. The earlier census already stayed at or below 1/167. To our knowledge as of 2026-12-31, the tighter universal bound and extension to all nonnegative stationary points are new.",
+  "evidence": "Analytic proofs use the full winding sum. Symbolic calculations check the shear bound and the reduction to a cubic. Exact rational arithmetic verifies its positivity on ten cones. The results concern the leading homogeneous potential and leave the effects of omitted fields and corrections open.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}

@@ -1,0 +1,7 @@
+# Verification
+
+These are analytic proofs. The two checks below use exact arithmetic and take no arguments or external data. Run from the package root with Python 3.10 or later. Compare stdout with the corresponding log in this directory.
+
+* Run `python3 verification/algebra.py` with SymPy 1.14.0. It starts with a transcription of DST (4.15) and a single summand of (4.16). It checks normalization, the wall path, the length and shear derivatives, ray identities, both signed square decompositions for (4), the second variation and variance remainder, tangent bounds, determinant decomposition, simplex and equality with the polynomial computed by cubic.py. A direct expansion verifies 200 positive coefficients on the ten cones.
+* Run `python3 verification/cubic.py` with the standard library alone. It checks the final homogeneous cubic by polarization on the same ten cones, printing the smallest third difference on each. The calculation is independent of SymPy. This command alone cannot validate the derivation of the cubic.
+* Check the source transcription, analyticity and termwise differentiation, positivity arguments, and the fit to prior work by hand. The symbolic identities verify algebraic remainders. They do not constitute a formal proof. C2 requires review of winding counting, the nonzero G gap, possible cancellation by the wall amplitude, collapsing H and W, and the analytic gradient inequality. The script checks the flux eliminations and H equation used there.

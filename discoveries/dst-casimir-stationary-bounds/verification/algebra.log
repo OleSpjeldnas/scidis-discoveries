@@ -1,0 +1,10 @@
+DST bracket, wall derivative and flux eliminations passed
+Single-winding directional derivatives and both signed squares passed
+Ray, i and j weights, (1), and the nonzero-wall curvature passed
+Shears, X, Y, H, (2), (3) and three averaged length identities passed
+Both signed shear bounds, M = N - 3/2 + s/2, and the r^2/h bound (4) passed
+Winding curvature, mean and exact variance remainder in (6) passed
+Weight reconstruction of (5), value, three first and six second derivatives passed
+Tangent squares, B and C, and signed determinant remainder (7) passed
+Simplex, cubic.py identity, ten covering cones and 200 positive coefficients passed
+Smallest third difference 7292114421/55000

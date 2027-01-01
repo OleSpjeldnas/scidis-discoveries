@@ -1,0 +1,25 @@
+id: dst-casimir-stationary-bounds
+title: "Energy and compactness bounds for the homogeneous frontier de Sitter potential"
+version: "2.0.0"
+published: 2026-12-31
+status: active
+category: research-result
+fields: [theoretical-physics, compactification]
+review_status: unreviewed
+summary: "A strict energy ratio bound of 1/111 at positive minima and compactness for nonnegative stationary points in the specified homogeneous model."
+claims:
+  - id: C1
+    kind: theorem
+    statement: "For either potential of paper §1 with fixed positive coefficients, every positive stationary point with positive semidefinite Hessian, including every positive local minimum, has V divided by the Casimir magnitude strictly below 1/111. This strengthens Guleryuz (3.9), which gives 1/48 for minima."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof
+        description: "Paper §§2–3.3. Coupled variations, signed shear bounds and winding moments reduce the proof to a cubic. This command checks the cubic certificate. For the symbolic derivation see verification/algebra.py."
+        command: ["python3", "verification/cubic.py"]
+  - id: C2
+    kind: theorem
+    statement: "For either potential of paper §1 at fixed positive coefficients and the two tilts, with both n_i in (2/3)Z and integer G of absolute value at least two, the union of all nonnegative stationary points lies in a compact region of the stated fields with positive lengths and has finitely many labels and energy values."
+    paper_anchor: "#c2"
+    evidence:
+      - method: analytical-proof
+        description: "Paper §§2 and 3, C2. First derivatives, counting, discrete flux gaps, uniform midpoint sums and the analytic gradient inequality."

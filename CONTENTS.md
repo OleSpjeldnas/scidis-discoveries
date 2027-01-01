@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 63
-- **Total claims:** 179
-- **By category:** `research-result`: 63
-- **By status:** `active`: 63
+- **Discoveries:** 64
+- **Total claims:** 181
+- **By category:** `research-result`: 64
+- **By status:** `active`: 64
 
 ## By Field
 
@@ -41,6 +41,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `combinatorics` | [Full-degree and orientation dimensions can separate in robust learning](discoveries/robust-pac-full-degree-dimension-separation/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `combinatorics` | [Stembridge's Monomial Characters on Products of Interval Sums](discoveries/stembridge-monomial-character-interval-products/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `combinatorics-on-words` | [How much can one edit increase the number of cyclic BWT runs?](discoveries/bwt-runs-single-edit-polynomial-r-constant-sensitivity/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
+| `compactification` | [Energy and compactness bounds for the homogeneous frontier de Sitter potential](discoveries/dst-casimir-stationary-bounds/README.md) | `research-result` | 2026-12-31 | `active` | 2 |
 | `computability` | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `computational-biology` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `research-result` | 2026-12-30 | `active` | 3 |
 | `computational-complexity` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
@@ -184,6 +185,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `theoretical-computer-science` | [A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization](discoveries/randomized-k-component-dynamization-k-over-log-k/README.md) | `research-result` | 2026-12-25 | `active` | 1 |
 | `theoretical-computer-science` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `theoretical-computer-science` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `theoretical-physics` | [Energy and compactness bounds for the homogeneous frontier de Sitter potential](discoveries/dst-casimir-stationary-bounds/README.md) | `research-result` | 2026-12-31 | `active` | 2 |
 
 ## By Evidence Method
 
@@ -232,6 +234,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `T1` | 2026-12-20 |
 | `analytical-proof` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `T1`, `N1`, `T2`, `T3`, `T4`, `T5`, `N2` | 2026-12-25 |
 | `analytical-proof` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `C2`, `C3` | 2026-12-29 |
+| `analytical-proof` | [Energy and compactness bounds for the homogeneous frontier de Sitter potential](discoveries/dst-casimir-stationary-bounds/README.md) | `C1`, `C2` | 2026-12-31 |
 | `analytical-proof` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `T1` | 2026-12-19 |
 | `analytical-proof` | [Equality of bulk and two-dimensional slab thresholds for the random-cluster model](discoveries/fk-random-cluster-slab-threshold-equality/README.md) | `T1`, `C1` | 2026-12-31 |
 | `analytical-proof` | [The Havet–Thomassé Tree Embedding Bound for All Sufficiently Large Orders](discoveries/havet-thomasse-tournament-tree-embedding-large-n/README.md) | `T1` | 2026-12-26 |
@@ -297,6 +300,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-31 | [Equality of bulk and two-dimensional slab thresholds for the random-cluster model](discoveries/fk-random-cluster-slab-threshold-equality/README.md) | `probability`, `statistical-mechanics`, `formal-verification` | `analytical-proof`, `exact-computation` | `2.0.0` |
+| 2026-12-31 | [Energy and compactness bounds for the homogeneous frontier de Sitter potential](discoveries/dst-casimir-stationary-bounds/README.md) | `theoretical-physics`, `compactification` | `analytical-proof` | `2.0.0` |
 | 2026-12-30 | [Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils](discoveries/paz-sharp-length-regular-doubled-pencils/README.md) | `linear-algebra`, `algebra`, `mathematical-physics` | `analytical-proof` | `1.0.0` |
 | 2026-12-30 | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `approximation-algorithms`, `computational-complexity`, `combinatorial-optimization`, `computational-biology` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-29 | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `combinatorics`, `online-algorithms`, `graph-coloring` | `analytical-proof`, `exact-computation` | `1.0.0` |
