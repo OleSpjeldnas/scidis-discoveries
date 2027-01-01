@@ -4,6 +4,7 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2027-01-01
 
+- Published `parallel-sampling-sqrt-n-round-lower-bound` (question / none). Worst-case approximate sampling requires Ω(√n / log³ n) rounds with polynomially many exact counting queries per round.
 - Published `deterministic-spanning-forest-sketching-below-half-n` (question / none). A deterministic protocol uses at most 0.489n bits per vertex for n ≥ 12,700.
 
 ## 2026-12-30

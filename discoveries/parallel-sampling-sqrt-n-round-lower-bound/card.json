@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Near-Tight √n Round Lower Bound for Parallel Sampling",
+  "topic": "Parallel sampling via counting",
+  "field": "Theoretical computer science",
+  "lead": "In the worst case over full-support binary distributions, any adaptive parallel sampler achieving constant total-variation error with polynomially many exact counting or conditional-marginal queries per round needs Ω(√n / log³ n) rounds, matching the Õ(√n) autospeculation upper bound up to polylogarithmic factors.",
+  "metrics": [
+    {
+      "value": "Ω(√n / log³ n)",
+      "label": "Adaptive round lower bound (poly(n) queries/round)"
+    },
+    {
+      "value": "Ω̃(n¹/³) → Ω̃(n¹/²)",
+      "label": "Improvement over Anari–Gao–Rubinstein (STOC 2024)"
+    },
+    {
+      "value": "1 − o(1)",
+      "label": "Average TV error (and Ω(n) Hamming error)"
+    }
+  ],
+  "result": "For every constant c > 0 there exists a_c > 0 such that for all sufficiently large n, any randomized algorithm making at most n^c exact counting or conditional-marginal queries per round and halting within floor(a_c √n / log₂³ n) rounds suffers average total-variation error 1 − o(1) on a finite-support prior of rational full-support distributions on {0,1}^n (T1). The proof establishes two general sparse-cylinder norm and envelope estimates for ρ-smooth laws (T2), extends to a weak-bias, superpolynomial-query, independent-noise tradeoff Ω(z√n / log³(n(N+1))) (T3), and forces linear Hamming error Ω(n) (or Ω(zn)) under every coupling (T4).",
+  "change": "Previously, the unconditional round complexity of sampling arbitrary distributions on {0,1}^n with poly(n) exact counting or conditional-marginal queries per round lay between Ω̃(n¹/³) (Anari, Gao, and Rubinstein, STOC 2024; arXiv:2408.09442 v1 PDF, Thm. 33) and Õ(n¹/²) (Anari et al., STOC 2026, Thm. 27). T1 closes this polynomial exponent gap completely, matching the autospeculation upper bound up to polylogarithmic factors and ruling out any O(n¹/²−δ)-round approximate sampler in the worst case. Unlike restricted-model lower bounds, T1 applies to arbitrary adaptive randomized algorithms with exact full-support oracles.",
+  "evidence": "Analytical proofs of T1–T4 in paper.md, accompanied by finite exact rational/combinatorial identity checks in verification/identities.py (394 projection classes, 92 coupled-sweep states, 2,800 fragment splits, 81 inverse-channel cases, exact rational constants including H₂(1/16) < 1/2, and a 2×2 Schur complement). No Lean 4 formalization exists; validity rests on human review of the analytical proofs. As of 2027-01-01, to our knowledge based on targeted literature searches, no prior proof establishes an Ω̃(n¹/²) lower bound for exact counting or conditional-marginal parallel sampling; priority remains provisional. The optimal polylogarithmic exponent remains open.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}

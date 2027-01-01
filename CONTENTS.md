@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 65
-- **Total claims:** 183
-- **By category:** `research-result`: 65
-- **By status:** `active`: 65
+- **Discoveries:** 66
+- **Total claims:** 187
+- **By category:** `research-result`: 66
+- **By status:** `active`: 66
 
 ## By Field
 
@@ -16,6 +16,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `algebra` | [Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils](discoveries/paz-sharp-length-regular-doubled-pencils/README.md) | `research-result` | 2026-12-30 | `active` | 1 |
 | `algorithms` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `algorithms` | [Logarithmic Overhead with High Probability for Tiny Object Reallocation](discoveries/memory-reallocation-tiny-objects-whp-log-overhead/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
+| `algorithms` | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `research-result` | 2027-01-01 | `active` | 4 |
 | `applied-probability` | [Near-linear queue scaling for input-queued switches at arbitrary admissible rates](discoveries/input-queued-switch-near-linear-queue-scaling-all-rates/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `approximation-algorithms` | [Metric Sum-of-Pairs Multiple Sequence Alignment: ETH Hardness Near Factor 2, Unconditional Relaxation Barriers, and Structured Below-2 Approximations](discoveries/metric-sp-msa-factor-2-eth-hardness-and-barriers/README.md) | `research-result` | 2026-12-30 | `active` | 3 |
 | `approximation-algorithms` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
@@ -148,6 +149,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `polynomial-optimization` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
 | `probability` | [Equality of bulk and two-dimensional slab thresholds for the random-cluster model](discoveries/fk-random-cluster-slab-threshold-equality/README.md) | `research-result` | 2026-12-31 | `active` | 2 |
 | `probability` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
+| `probability-theory` | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `research-result` | 2027-01-01 | `active` | 4 |
 | `proof-complexity` | [How the norm budget determines sum-of-squares degree for weak rank](discoveries/normwrank-polynomial-radius-linear-sos-degree/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `property-testing` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `research-result` | 2026-12-17 | `active` | 9 |
 | `quantum-error-correction` | [Linear effective distance for hypergraph Union-Find across transversal CNOT layers](discoveries/hypergraph-uf-transversal-cnot-linear-effective-distance/README.md) | `research-result` | 2026-12-26 | `active` | 5 |
@@ -161,6 +163,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `real-algebraic-geometry` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `representation-theory` | [Stembridge's Monomial Characters on Products of Interval Sums](discoveries/stembridge-monomial-character-interval-products/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `robotics` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
+| `sampling` | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `research-result` | 2027-01-01 | `active` | 4 |
 | `scheduling` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `scheduling` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `scheduling` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
@@ -184,6 +187,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `theoretical-computer-science` | [Logarithmic Overhead with High Probability for Tiny Object Reallocation](discoveries/memory-reallocation-tiny-objects-whp-log-overhead/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `theoretical-computer-science` | [A Square-Root Lower Bound for Eliminating Migration under Restricted Assignment](discoveries/migration-elimination-restricted-assignment-sqrt-m-copies/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `theoretical-computer-science` | [How the norm budget determines sum-of-squares degree for weak rank](discoveries/normwrank-polynomial-radius-linear-sos-degree/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
+| `theoretical-computer-science` | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `research-result` | 2027-01-01 | `active` | 4 |
 | `theoretical-computer-science` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `theoretical-computer-science` | [A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization](discoveries/randomized-k-component-dynamization-k-over-log-k/README.md) | `research-result` | 2026-12-25 | `active` | 1 |
 | `theoretical-computer-science` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
@@ -259,6 +263,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Sharp Error Dependence for One-Bit-Probe Set Membership](discoveries/one-bit-probe-membership-sharp-error-lower-bound/README.md) | `T2` | 2026-12-24 |
 | `analytical-proof` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `T1` | 2026-12-29 |
 | `analytical-proof` | [Square-root sample verification for unions of planar rectangles](discoveries/pac-verification-2d-rectangles-sqrtk-verifier/README.md) | `T1` | 2026-12-22 |
+| `analytical-proof` | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `T1`, `T2`, `T3`, `T4` | 2027-01-01 |
 | `analytical-proof` | [The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals](discoveries/parini-reverse-cheeger-square-convex-quadrilaterals/README.md) | `T1` | 2026-12-26 |
 | `analytical-proof` | [Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils](discoveries/paz-sharp-length-regular-doubled-pencils/README.md) | `T1` | 2026-12-30 |
 | `analytical-proof` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `C1` | 2026-12-28 |
@@ -294,6 +299,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `exact-computation` | [Field Size n^(m−5/2+o(1)) for Maximally Recoverable Grid Codes with One Global Parity](discoveries/mr-grid-h1-sphere-labeling-field-size-m-minus-5-2/README.md) | `C1` | 2026-12-24 |
 | `exact-computation` | [Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques](discoveries/noisy-network-gme-clique-chain-polylog-degree-agme/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `T1`, `C1` | 2026-12-29 |
+| `exact-computation` | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `T1`, `T2`, `T3`, `T4` | 2027-01-01 |
 | `exact-computation` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Multi-output two-layer ReLU surjectivity is Π₂ᵖ-complete, and bias removal fails for m = 2](discoveries/relu-2layer-multioutput-surjectivity-pi2p-complete/README.md) | `C1`, `C2`, `C3` | 2026-12-20 |
 | `exact-computation` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `C1` | 2026-12-17 |
@@ -304,6 +310,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 | Published | Discovery | Fields | Evidence Methods | Version |
 | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `theoretical-computer-science`, `probability-theory`, `algorithms`, `sampling` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2027-01-01 | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `distributed-computing`, `graph-algorithms`, `combinatorics` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-31 | [Equality of bulk and two-dimensional slab thresholds for the random-cluster model](discoveries/fk-random-cluster-slab-threshold-equality/README.md) | `probability`, `statistical-mechanics`, `formal-verification` | `analytical-proof`, `exact-computation` | `2.0.0` |
 | 2026-12-31 | [Energy and compactness bounds for the homogeneous frontier de Sitter potential](discoveries/dst-casimir-stationary-bounds/README.md) | `theoretical-physics`, `compactification` | `analytical-proof` | `2.0.0` |

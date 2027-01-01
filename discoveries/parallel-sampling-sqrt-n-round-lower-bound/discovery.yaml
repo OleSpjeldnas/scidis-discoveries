@@ -1,0 +1,109 @@
+id: parallel-sampling-sqrt-n-round-lower-bound
+title: "Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles"
+version: "1.0.0"
+published: 2027-01-01
+status: active
+category: research-result
+fields: [theoretical-computer-science, probability-theory, algorithms, sampling]
+review_status: unreviewed
+summary: >-
+  For every constant c > 0 there exists a_c > 0 such that for all sufficiently
+  large n, any randomized algorithm making at most n^c exact counting or
+  conditional-marginal queries per adaptive round and halting within
+  floor(a_c sqrt(n) / log_2^3 n) rounds suffers average total-variation error
+  1 - o(1) on a finite-support prior of rational full-support distributions on
+  {0,1}^n. This improves the unconditional lower bound from Omega~(n^{1/3})
+  (Anari, Gao, and Rubinstein, STOC 2024) to Omega~(n^{1/2}), matching the
+  O~(n^{1/2}) autospeculation upper bound (Anari et al., STOC 2026) up to
+  polylogarithmic factors. The proof introduces sparse-cylinder norm and
+  envelope estimates for smooth laws, a hidden-clique observation lemma under
+  constant-rate noise, and an adaptive Gaussian transcript comparison with
+  finite rational lattice discretization. It also extends to a weak-bias,
+  superpolynomial-query, independent-noise tradeoff and linear Hamming
+  separation. As of 2027-01-01, to our knowledge based on targeted literature
+  searches, these bounds are new; priority remains provisional. Proofs are
+  analytical with finite exact Python identity checks and no Lean formalization.
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every constant c > 0 there exist constants a_c > 0 and n_0(c) such
+      that for every n >= n_0(c) there is a finite-support prior over rational
+      full-support distributions mu on {0,1}^n such that every randomized
+      algorithm (with unbounded computation and arbitrary adaptation between
+      rounds) accessing mu only through at most n^c exact counting queries per
+      round—or at most n^c exact conditional-marginal queries per round, every
+      conditioning event having strictly positive probability under mu—and
+      halting within at most floor(a_c sqrt(n) / (log_2 n)^3) rounds suffers
+      average total-variation error 1 - o(1) over mu (hence, for every such
+      algorithm, some fixed mu in the prior yields TV(ALG^mu, mu) > 1/10). In
+      particular, the barrier holds for n^{1/2} / (log n)^4 rounds (for any
+      fixed logarithm base) and excludes any O(n^{1/2 - delta})-round sampler
+      with TV error at most 1/10 and failure probability at most 0.01.
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+      - method: exact-computation
+        command: ["python3", "verification/identities.py"]
+        expected:
+          stdout_exact: "PASS: projection=394 sweep=92 graph=2800 inverse=81 constants=1 schur=1"
+  - id: T2
+    kind: theorem
+    statement: >-
+      For every fixed rho in (0, 1/2) there exist constants C_1, C_2 > 0
+      depending only on rho such that for every n >= 1, every rho-smooth
+      full-support distribution pi on {0,1}^n (every one-site conditional given
+      all other bits lies in [rho, 1 - rho]), and every linear combination g of
+      q >= 1 cylinder indicators on {0,1}^n, setting d = ceil(C_1 log_2(q+2))
+      and K = (n + q + 2)^{C_2 log_2(q+2)}: (i) E_pi[|g|] <= K * max_{|u| <= d}
+      |E_pi[g[u]]|, where u = (T, z) ranges over overwrites fixing at most d
+      coordinates; and (ii) there exists a nonnegative linear combination P of
+      at most K cylinder indicators, whose cylinder list depends only on the q
+      input cylinders and whose coefficients do not depend on pi, such that
+      |g| <= P pointwise and E_pi[P] <= K * E_pi[|g|].
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+      - method: exact-computation
+        command: ["python3", "verification/identities.py"]
+        expected:
+          stdout_exact: "PASS: projection=394 sweep=92 graph=2800 inverse=81 constants=1 schur=1"
+  - id: T3
+    kind: theorem
+    statement: >-
+      There exists a universal constant a > 0 such that for any z = z(n) in
+      (0, 1/2] and N = N(n) >= 1, with L = ceil(log_2(n(N+1))), whenever
+      z sqrt(n) / L^3 -> infinity as n -> infinity, every randomized algorithm
+      making at most N exact counting queries per round (or exact conditional-
+      marginal queries, or exact linear measurements supplied as sums of
+      cylinder indicators with at most N total constituent terms per round) and
+      halting within at most floor(a z sqrt(n) / L^3) rounds suffers average
+      total-variation error 1 - o(1) on a finite-support prior over rational
+      full-support distributions mu on {0,1}^n such that: (a) |Pr_mu[X_i = 1 |
+      X_T = s] - 1/2| <= z for every pin (T, s) and every i not in T; and
+      (b) mu = K_{1/2 - z} tau is the output of an independent binary symmetric
+      channel at flip rate 1/2 - z applied to a full-support distribution tau
+      on {0,1}^n (with tau also rational whenever z is rational).
+    paper_anchor: "#t3"
+    evidence:
+      - method: analytical-proof
+      - method: exact-computation
+        command: ["python3", "verification/identities.py"]
+        expected:
+          stdout_exact: "PASS: projection=394 sweep=92 graph=2800 inverse=81 constants=1 schur=1"
+  - id: T4
+    kind: theorem
+    statement: >-
+      Under the same finite-support rational priors as T1 (respectively, T3),
+      for every randomized algorithm within the stated round and query budgets
+      and every coupling (allowed to depend arbitrarily on mu) between the
+      algorithm output X_ALG and a target draw X ~ mu, we have
+      Pr[d_H(X_ALG, X) > n / 1000] = 1 - o(1) (respectively,
+      Pr[d_H(X_ALG, X) > z n / 2000] = 1 - o(1)) on average over mu.
+    paper_anchor: "#t4"
+    evidence:
+      - method: analytical-proof
+      - method: exact-computation
+        command: ["python3", "verification/identities.py"]
+        expected:
+          stdout_exact: "PASS: projection=394 sweep=92 graph=2800 inverse=81 constants=1 schur=1"
