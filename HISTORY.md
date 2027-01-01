@@ -4,6 +4,8 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2027-01-01
 
+- Published `clamped-plate-3d-positive-regimes-and-p3-failure` (question / none). In three dimensions the ball minimizes the clamped-plate quotient at q = 2 for every finite p ≥ 2. Related prior work includes [Suragan](https://arxiv.org/abs/2611.11250) on the classical case in dimensions four and five and [Leylekian](https://arxiv.org/abs/2610.37433) on the planar p = q case.
+
 - Published `planar-quadratic-lyapunov-subexponential-degree` (question / none). The worst-case degree of regional polynomial Lyapunov certificates for planar quadratic systems grows subexponentially in the condition budget.
 
 - Published `figure-eight-unique-minimizer-homogeneous-potentials` (question / none). The equal-mass figure-eight action minimizer is unique up to symmetry in the order-12 symmetry class for every positive homogeneous potential exponent.

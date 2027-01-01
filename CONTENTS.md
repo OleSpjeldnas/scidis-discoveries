@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 70
-- **Total claims:** 200
-- **By category:** `research-result`: 70
-- **By status:** `active`: 70
+- **Discoveries:** 71
+- **Total claims:** 207
+- **By category:** `research-result`: 71
+- **By status:** `active`: 71
 
 ## By Field
 
@@ -23,6 +23,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `approximation-algorithms` | [Cost, time and length slack for undirected spanning trees](discoveries/undirected-length-constrained-spanning-tree-sh-cost-stretch-hardness/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
 | `approximation-algorithms` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `byzantine-agreement` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
+| `calculus-of-variations` | [3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1](discoveries/clamped-plate-3d-positive-regimes-and-p3-failure/README.md) | `research-result` | 2027-01-01 | `active` | 7 |
 | `calculus-of-variations` | [Global Uniqueness of the Figure-Eight Action Minimizer for Homogeneous Potentials](discoveries/figure-eight-unique-minimizer-homogeneous-potentials/README.md) | `research-result` | 2027-01-01 | `active` | 4 |
 | `celestial-mechanics` | [Global Uniqueness of the Figure-Eight Action Minimizer for Homogeneous Potentials](discoveries/figure-eight-unique-minimizer-homogeneous-potentials/README.md) | `research-result` | 2027-01-01 | `active` | 4 |
 | `circuit-complexity` | [Exact Single-Head Rectangular Softmax Attention Matches the Matrix-Multiplication Circuit Exponent](discoveries/single-head-attention-circuit-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
@@ -154,6 +155,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `optimization` | [A polynomial condition-number lower bound for pure ε-unlearning in smooth strongly convex SCO](discoveries/pure-unlearning-smooth-sc-sco-condition-number-lower-bound/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `optimization` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
 | `oracle-complexity` | [A deterministic two-sided matrix-vector query lower bound for box-simplex games](discoveries/box-simplex-two-sided-matvec-deterministic-inverse-eps-lower-bound/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
+| `partial-differential-equations` | [3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1](discoveries/clamped-plate-3d-positive-regimes-and-p3-failure/README.md) | `research-result` | 2027-01-01 | `active` | 7 |
 | `partial-differential-equations` | [Viscosity-scale stability of perpendicularly stratified Couette flow](discoveries/stratified-couette-boussinesq-viscosity-scale-stability-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `polyhedral-geometry` | [Multi-output two-layer ReLU surjectivity is Π₂ᵖ-complete, and bias removal fails for m = 2](discoveries/relu-2layer-multioutput-surjectivity-pi2p-complete/README.md) | `research-result` | 2026-12-20 | `active` | 5 |
 | `polynomial-optimization` | [Putinar Degree Lower Bound Ω(ε^{-1/4}) for g₁g₂ + ε at Transversal Corners](discoveries/putinar-transversal-corner-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 2 |
@@ -181,9 +183,11 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `scheduling` | [Pinwheel Scheduling with an Explicit Unary List Is PSPACE-Complete](discoveries/pinwheel-scheduling-explicit-unary-pspace-complete/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `scheduling` | [Randomized Non-Clairvoyant Scheduling with Predictions: The Cube-Root Consistency–Robustness Tradeoff](discoveries/randomized-nonclairvoyant-scheduling-cube-root-tradeoff/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
 | `scheduling` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
+| `shape-optimization` | [3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1](discoveries/clamped-plate-3d-positive-regimes-and-p3-failure/README.md) | `research-result` | 2027-01-01 | `active` | 7 |
 | `shape-optimization` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `signal-processing` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `research-result` | 2026-12-25 | `active` | 7 |
 | `spectral-geometry` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
+| `spectral-geometry` | [3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1](discoveries/clamped-plate-3d-positive-regimes-and-p3-failure/README.md) | `research-result` | 2027-01-01 | `active` | 7 |
 | `spectral-geometry` | [The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals](discoveries/parini-reverse-cheeger-square-convex-quadrilaterals/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `spectral-graph-theory` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
 | `spectral-theory` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
@@ -251,6 +255,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `T1` | 2026-12-19 |
 | `analytical-proof` | [How much can one edit increase the number of cyclic BWT runs?](discoveries/bwt-runs-single-edit-polynomial-r-constant-sensitivity/README.md) | `C1` | 2026-12-26 |
 | `analytical-proof` | [Forward-only testing for the third qubit Clifford-hierarchy level](discoveries/c3-inverse-free-choi-tester/README.md) | `A1`, `N1` | 2026-12-17 |
+| `analytical-proof` | [3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1](discoveries/clamped-plate-3d-positive-regimes-and-p3-failure/README.md) | `T1`, `T2`, `T3`, `T4`, `T5` | 2027-01-01 |
 | `analytical-proof` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `T1` | 2026-12-20 |
 | `analytical-proof` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `T1`, `N1`, `T2`, `T3`, `T4`, `T5`, `N2` | 2026-12-25 |
 | `analytical-proof` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `T1` | 2027-01-01 |
@@ -303,6 +308,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `exact-computation` | [Extreme-ray dichotomy for the nonlinear Berger-Wang formula on cones](discoveries/berger-wang-extreme-rays-cones/README.md) | `C1`, `C2` | 2027-01-01 |
 | `exact-computation` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `C1` | 2026-12-17 |
 | `exact-computation` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `C1` | 2026-12-26 |
+| `exact-computation` | [3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1](discoveries/clamped-plate-3d-positive-regimes-and-p3-failure/README.md) | `C1`, `C2` | 2027-01-01 |
 | `exact-computation` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `C1` | 2026-12-20 |
 | `exact-computation` | [Sharp asymptotic capacity of projected third moments for heterogeneous cryo-EM](discoveries/cryoem-heterogeneous-projected-cubic-capacity-sharp-threshold/README.md) | `C1`, `C2` | 2026-12-25 |
 | `exact-computation` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `C1` | 2027-01-01 |
@@ -331,6 +337,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | 2027-01-01 | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `theoretical-computer-science`, `probability-theory`, `algorithms`, `sampling` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2027-01-01 | [Global Uniqueness of the Figure-Eight Action Minimizer for Homogeneous Potentials](discoveries/figure-eight-unique-minimizer-homogeneous-potentials/README.md) | `dynamical-systems`, `celestial-mechanics`, `calculus-of-variations` | `analytical-proof` | `1.0.0` |
 | 2027-01-01 | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `distributed-computing`, `graph-algorithms`, `combinatorics` | `analytical-proof`, `exact-computation` | `1.0.0` |
+| 2027-01-01 | [3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1](discoveries/clamped-plate-3d-positive-regimes-and-p3-failure/README.md) | `partial-differential-equations`, `spectral-geometry`, `shape-optimization`, `calculus-of-variations` | `analytical-proof`, `exact-computation` | `1.2.0` |
 | 2027-01-01 | [Extreme-ray dichotomy for the nonlinear Berger-Wang formula on cones](discoveries/berger-wang-extreme-rays-cones/README.md) | `functional-analysis`, `nonlinear-spectral-theory`, `convex-geometry` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-31 | [Equality of bulk and two-dimensional slab thresholds for the random-cluster model](discoveries/fk-random-cluster-slab-threshold-equality/README.md) | `probability`, `statistical-mechanics`, `formal-verification` | `analytical-proof`, `exact-computation` | `2.0.0` |
 | 2026-12-31 | [Energy and compactness bounds for the homogeneous frontier de Sitter potential](discoveries/dst-casimir-stationary-bounds/README.md) | `theoretical-physics`, `compactification` | `analytical-proof` | `2.0.0` |

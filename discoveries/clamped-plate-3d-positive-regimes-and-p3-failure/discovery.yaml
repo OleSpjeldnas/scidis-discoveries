@@ -1,0 +1,183 @@
+id: clamped-plate-3d-positive-regimes-and-p3-failure
+title: "3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1"
+version: "1.2.0"
+published: 2027-01-01
+status: active
+category: research-result
+fields:
+  - partial-differential-equations
+  - spectral-geometry
+  - shape-optimization
+  - calculus-of-variations
+review_status: internally-reviewed
+summary: >-
+  For the 3D nonlinear clamped-plate quotient Gamma_{p,q}(Omega) = inf ||Delta u||_q / ||u||_p
+  in the compact Sobolev range 1/q < 1/p + 2/3, prior published work established ball minimality
+  at (2,2) in R^2 and R^3 (Ashbaugh-Benguria 1995; Dai-Sun-Zhang 2026 also posted proofs for
+  dimensions 4-5 in arXiv:2611.29957 and >= 6 in arXiv:2612.19965), (1,1) in the plane (n = 2)
+  (Parini-Ruf-Tarsi 2015; Katzourakis-Parini 2017 note clamped p = 1 Faber-Krahn was shown
+  only in n = 2), (infty,infty) on C^{1,1} domains in all dimensions (Katzourakis-Parini 2017),
+  and p = infty, q > n/2 in n >= 3 (Bucur-Laugesen 2026, arXiv:2610.29840v1, Thm. 2), while
+  uniform-load mean deflection was proved in Ashbaugh-Bucur-Laugesen-Leylekian (2025),
+  mean-zero bang-bang Poisson comparison in n >= 3 for p >= (3n-1)/4 was proved by
+  Bucur-Laugesen (21 Oct 2026, arXiv:2610.29783v1, Thm. 3; Conjecture 13 remains open and is
+  not settled by T1), real static compliance (1,2) in all n >= 2 was proved by Mortazavi
+  (31 Dec 2026, arXiv:2612.50271v1, Thm. 1 at tau = 0), and Conjecture 3 was publicly refuted
+  for 3 - 10^{-300} <= p < 3 near q = 1 using an opposite-pole dipole with harmonic-moment
+  correction by Uyar (19 Dec 2026, Lean 4). Claiming novelty only for T1 beyond prior (2,2),
+  T4, and T5 (not claiming priority over Conjecture 3's bare refutation, the dipole mechanism,
+  (1,2) static compliance T2, or bounded-Laplacian corollary T3), we present self-contained
+  written proofs (no sign assumptions) for: q = 2, 2 <= p < infty (T1, real and complex, new
+  for 2 < p < infty; two independent proofs), an explicit finite-p region p*delta >= 4*K(r)
+  for every 3/2 < q < infty (T4, real, new), and failure persisting just beyond p = 3 near (3,1)
+  (T5, new; asymptotically for r(p-3) <= 3 - sigma and explicitly for r >= 10^{60},
+  0 <= r(p-3) <= 1/10). Both T2 and T3 are demoted with no novelty claim: corrected T2 is
+  retained as a cited alternative proof (Section 4.2 also handles complex functions), and T3
+  is demoted to a cited extreme-point corollary of Bucur-Laugesen (arXiv:2610.29783v1, Thm. 3)
+  with an explicit derivation and retained alternative direct proof in Section 4.3. None of
+  T1-T5 is formalized in a proof assistant; Python scripts verify a 5,792-box interval
+  certificate for the second proof of T1 (C1) and exact rational constants, truncated O(eps^2)
+  series for T1, exact polynomial identities in Q[t,z] with negative control for Appendix B,
+  nonunit-radius R^4 scaling regressions for T2, and T5 margins (C2).
+
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      [New beyond prior (2,2).] For every nonempty bounded open set Omega in R^3 (with
+      equal-volume ball Omega^*) and every finite p >= 2, Gamma_{p,2}(Omega) >=
+      Gamma_{p,2}(Omega^*) over W_0^{2,2}(Omega) (both real and complex functions), without
+      sign assumptions on minimizers. Does not settle Conjecture 13 of arXiv:2610.29783v1.
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Self-contained pure analytic proof in paper.md Section 4.1 via two-ball nodal relaxation,
+          total positivity of K = T^2 - phi tensor phi, radial biharmonic ODE comparison
+          excluding unequal radii, and a balanced dual second variation excluding equal radii.
+          Independently reproved in Appendix A via a one-sided norm differential identity and
+          a 5,792-box interval certificate (C1). Not machine-checked in Lean.
+
+  - id: T2
+    kind: theorem
+    statement: >-
+      [Demoted to cited alternative proof; no novelty claim.] For every nonempty bounded open
+      set Omega in R^3 (with equal-volume ball Omega^* = B_R(0) of radius R) and every u in
+      W_0^{2,2}(Omega) (real or complex), without sign assumptions,
+      (int_Omega |u| dx)^2 <= (|Omega|*R^4/525) int_Omega |Delta u|^2 dx
+      = (4*pi*R^7/1575) int_Omega |Delta u|^2 dx, with equality on Omega^*; equivalently
+      Gamma_{1,2}(Omega) >= Gamma_{1,2}(Omega^*). The real case is prior work of H. Mortazavi
+      (arXiv:2612.50271v1, 31 Dec 2026, Thm. 1 at tau = 0, n = 3).
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Alternative proof in paper.md Section 4.2 via a 1D clamped chord inequality, angular
+          averaging, and a self-contained three-factor rearrangement inequality (covering both
+          real and complex u without losing a constant). Alternative real proof in Appendix B via
+          an implicit first-order transform, Polya-Szego rearrangement, and a Hardy-type identity.
+          Demoted from headline new result; prior real theorem is Mortazavi (2026). Not
+          machine-checked in Lean.
+
+  - id: T3
+    kind: theorem
+    statement: >-
+      [Demoted to cited corollary; no novelty claim.] For every nonempty bounded open set
+      Omega in R^3 (with equal-volume ball Omega^*) and every finite p >= 2,
+      Gamma_{p,infty}(Omega) >= Gamma_{p,infty}(Omega^*) for real displacements, under both
+      the intersection interpretation W_0^{2,r} (all finite r) and the globally C^{1,1}
+      zero-extension interpretation of W_C^{2,infty}(Omega) with bounded weak Laplacian.
+      Routine extreme-point corollary of Theorem 3 of Bucur-Laugesen (arXiv:2610.29783v1,
+      21 Oct 2026), which yields the analogue for all n >= 3 and (3n-1)/4 <= p <= infty.
+    paper_anchor: "#t3"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Explicit derivation from Theorem 3 of Bucur-Laugesen (arXiv:2610.29783v1) via
+          weak-* compact convex extreme-point reduction over mean-zero |f| <= 1 sources in
+          paper.md Section 4.3, plus retained alternative direct proof (whose nodal reduction
+          is reused in Section 4.4 and Appendix A; M(a,p) + M(1-a,p) <= M(1,p) is the
+          theta = 1/2 case of inequality (31) in Section 8 of arXiv:2610.29783v1).
+          Not machine-checked in Lean.
+
+  - id: T4
+    kind: theorem
+    statement: >-
+      [New.] For every nonempty bounded open set Omega in R^3 (with equal-volume ball Omega^*)
+      and every pair 3/2 < q < infty, 1 < p < infty satisfying p*delta >= 4*K(r) (where
+      r = q/(q-1), delta = 2/3 - 1/q + 1/p > 0, K(r) = max(1, 3/(2r)) for 1 < r <= 2, and
+      K(r) = 1 + 9/(4r^2) for 2 < r < 3), Gamma_{p,q}(Omega) >= Gamma_{p,q}(Omega^*) for
+      real displacements without sign assumptions (in particular, all sufficiently large finite
+      p for each 3/2 < q < infty, including q = 2, p >= 18).
+    paper_anchor: "#t4"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Self-contained proof in paper.md Section 4.4 via a differential identity for the
+          one-sided radial norm D(c), explicit L^r center bounds on the dominating Pareto law,
+          and (a e^b)^4 + (b e^a)^4 <= 1. Not machine-checked in Lean.
+
+  - id: T5
+    kind: negative
+    statement: >-
+      [New; builds on Uyar's dipole mechanism.] Ball minimality for Gamma_{p,q} in R^3
+      (over W_0^{2,q}(Omega) or C_c^infty(Omega), real or complex) fails not only for p < 3
+      near q = 1 (prior work: Uyar, 19 Dec 2026, opposite-pole dipole with harmonic-moment
+      correction) but also just beyond p = 3 near (3,1): for every 0 < sigma < 3 there exists
+      eta > 0 such that for every pair 0 < q-1 < eta, |p-3| < eta with r(p-3) <= 3 - sigma
+      (r = q/(q-1)), there exist equal-volume analytic strictly convex domains Omega
+      arbitrarily close to the ball with Gamma_{p,q}(Omega) < Gamma_{p,q}(Omega^*).
+      Explicitly, this holds for all r >= 10^{60} and 0 <= r(p-3) <= 1/10.
+    paper_anchor: "#t5"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Self-contained proof in paper.md Section 5 via regularized opposite-pole dipole test
+          with harmonic dual correction, extremal existence, boundary L^r trace bootstrap,
+          Calderon-Zygmund boundary-layer Hessian control, shape stationarity, rotation
+          invariance forcing constant boundary sign, and sharp asymptotic high-moment bounds
+          giving the contradiction K_beta(3/2)^3 / K_beta(1)^3 >= 27/16. Proves existence of
+          a spherical-harmonic deformation without an explicit amplitude. Not machine-checked
+          in Lean.
+
+  - id: C1
+    kind: construction
+    statement: >-
+      A standard-library Python script certifies the scalar inequality used in Appendix A's
+      independent second proof of T1 across the closed rectangle 1/32 <= z <= 1/2,
+      2^{-40} <= b <= 1/2 using 5,792 exact directed-rounding Decimal dyadic boxes.
+      Supporting check for Appendix A; does not prove T1 without the analytical reduction.
+    paper_anchor: "#c1"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_q2_boxes.py"]
+        expected:
+          stdout_lines:
+            - "Verified boxes 5792"
+
+  - id: C2
+    kind: construction
+    statement: >-
+      A standard-library Python script verifies exact rational Fraction identities supporting
+      T1 (ratio 1/2, H = 793/525, and quadratic variation coefficients 26/9 and -65/36 via
+      exact truncated O(eps^2) binomial-series arithmetic in Q[eps]/(eps^3)), T2 (unit-ball
+      constant 1/525, nonunit-radius R^4 scaling regression at R = 1/2, 1, 2, 10 including
+      exact ratio 16 vs. the erroneous unscaled constant at R = 2, two-ball failure
+      54/125 < 1, and exact bivariate polynomial verification over Q[t,z] of both Appendix B
+      transform identities with a negative control rejecting the cubic mutation
+      (t-1/10)(t-7/10)(t-6/5)), T3 (derivative lower bound positivity), and T5 (explicit
+      numerical inequalities for r >= 10^{60}, 0 <= r(p-3) <= 1/10, including cutoff/mollifier
+      bounds, rescaling factor > 0.999, 0.999 < H_*/C < 1, ||w||_{3r/2}/S_r < 0.401,
+      ||F||_{3r/2} < 4C, A_r bound, and exact ratio 27/16 at beta = 3). Supporting checks
+      only; do not replace the analytical proofs.
+    paper_anchor: "#c2"
+    evidence:
+      - method: exact-computation
+        command: ["python3", "verification/verify_checks.py"]
+        expected:
+          stdout_lines:
+            - "T1_IDENTITIES: PASS ratio=1/2 H=793/525 cQ=26/9 cm=-65/36 trunc_series=PASS"
+            - "T2_IDENTITIES: PASS compliance=1/525 R4_scaling=PASS(R=1/2,1,2,10) two_ball_6th=54/125 poly_Q_tz=PASS neg_ctrl=PASS"
+            - "T3_IDENTITIES: PASS min_pos_check=PASS"
+            - "T5_MARGINS: PASS r_min=1e60 beta_max=1/10 all_explicit_margins=PASS ratio_at_3=27/16"
+            - "ALL SUPPORTING CHECKS PASSED (does not replace analytical proofs)"

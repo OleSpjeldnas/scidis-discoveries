@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1",
+  "topic": "Spectral geometry and shape optimization",
+  "field": "Partial differential equations",
+  "lead": "Beyond prior work—including Uyar's dipole refutation of Bucur–Laugesen Conjecture 3 for p < 3 (19 Dec 2026), Mortazavi's real (1,2) compliance inequality (31 Dec 2026), and Bucur–Laugesen's bang-bang comparison implying q = ∞, p ≥ 2 (21 Oct 2026)—we prove ball minimality of the 3D clamped-plate quotient in two new sign-independent regimes and prove that symmetry breaking persists just beyond p = 3 near q = 1.",
+  "metrics": [
+    {
+      "value": "q=2, p>2",
+      "label": "New beyond (2,2) (real & complex)"
+    },
+    {
+      "value": "pδ ≥ 4K(r)",
+      "label": "Explicit positive region for q > 3/2 (real)"
+    },
+    {
+      "value": "r≥10⁶⁰",
+      "label": "Explicit failure for 0 ≤ r(p−3) ≤ 1/10"
+    }
+  ],
+  "result": "For nonempty bounded open sets Ω ⊂ ℝ³ (equal-volume ball Ω* of radius R) and the clamped-plate quotient Γ_{p,q}(Ω) = inf ‖Δu‖_q / ‖u‖_p (1/q < 1/p + 2/3), we claim novelty for three headline results without sign assumptions: (T1) q = 2 and all finite p > 2 (real and complex; two independent proofs covering all p ≥ 2, with (2,2) prior); (T4) an explicit two-dimensional region pδ ≥ 4K(r) for every 3/2 < q < ∞ (real, including q = 2, p ≥ 18); and (T5) symmetry breaking persisting just beyond p = 3 near (3,1)—building on Uyar's opposite-pole dipole test with harmonic-moment correction, for every 0 < σ < 3 there exists η > 0 covering all 0 < q−1 < η, |p−3| < η with r(p−3) ≤ 3−σ (r = q/(q−1)), and explicitly for all r ≥ 10⁶⁰ and 0 ≤ r(p−3) ≤ 1/10 via equal-volume analytic strictly convex deformations. Two additional results are demoted with no novelty claim: (T2) corrected static compliance (∫|u|)² ≤ (|Ω|R⁴/525)∫|Δu|² = (4πR⁷/1575)∫|Δu|², retained only as a cited alternative proof (real case: Mortazavi, arXiv:2612.50271v1, 31 Dec 2026; §4.2 also covers complex u); and (T3) bounded Laplacian q = ∞, 2 ≤ p < ∞ (real), demoted to a cited extreme-point corollary of Bucur–Laugesen (arXiv:2610.29783v1, 21 Oct 2026, Thm. 3), with explicit derivation and retained alternative direct proof in §4.3.",
+  "change": "Prior published results for Γ_{p,q} covered (2,2) in ℝ² and ℝ³ (Ashbaugh–Benguria 1995; Dai–Sun–Zhang 2026 posted proofs for dimensions 4–5 and ≥ 6), (1,1) in the plane (n = 2) (Parini–Ruf–Tarsi 2015; Katzourakis–Parini 2017 note clamped p = 1 Faber–Krahn was shown only in n = 2), (∞,∞) on C^{1,1} domains in all dimensions (Katzourakis–Parini 2017), the p = ∞ segment q > n/2 in n ≥ 3 (Bucur–Laugesen 2026, arXiv:2610.29840v1, Thm. 2), uniform-load mean deflection (Ashbaugh–Bucur–Laugesen–Leylekian 2025, arXiv:2501.15026), mean-zero bang-bang Poisson comparison in n ≥ 3 for p ≥ (3n−1)/4 implying T3 (Bucur–Laugesen, 21 Oct 2026, arXiv:2610.29783v1, Thm. 3; Conjecture 13 remains open and is not settled by T1), real static compliance (1,2) in all n ≥ 2 (Mortazavi, 31 Dec 2026, arXiv:2612.50271v1, Thm. 1 at τ = 0), and an oblate-ellipsoid refutation of Conjecture 3 for 3 − 10⁻³⁰⁰ ≤ p < 3 near q = 1 introducing the dipole-with-harmonic-correction test (Uyar, 19 Dec 2026, doi:10.5281/zenodo.25418350). We make no priority claim over Conjecture 3's bare refutation, the dipole mechanism, T2, or T3. As of 1 January 2027, to our knowledge based on targeted literature searches, T1 (for 2 < p < ∞), T4, and T5 (failure just beyond p = 3 near q = 1) are new; priority remains provisional.",
+  "evidence": "All results have self-contained written analytical proofs in paper.md (including two independent proofs of T1, two alternative proofs of corrected T2, and an explicit Theorem 3 derivation plus alternative direct proof for T3). Supporting standard-library Python scripts pass a 5,792-box directed-rounding Decimal interval certificate for the independent second proof of T1 (C1) and exact rational Fraction checks of T1–T3 constants (with exact truncated O(ε²) binomial-series computation of T1's 26/9 and −65/36), exact bivariate polynomial verification over Q[t,z] of both Appendix B transform identities with a negative control rejecting a cubic mutation, nonunit-radius R⁴ scaling regressions for T2 (R = 1/2, 1, 2, 10), and the explicit numerical margins in T5 (C2). Limits: none of T1–T5 is formalized in Lean or another proof assistant; T5 proves existence of a spherical-harmonic deformation in a neighborhood of (3,1) without an explicit deformation amplitude; T3 and T4 cover real displacements only; Conjecture 13 of arXiv:2610.29783v1, 1 < p < 2 at q = 2, q = 3/2, and the critical slope r(p−3) ≥ 3 remain open; and no MathSciNet/zbMATH search was performed.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}
