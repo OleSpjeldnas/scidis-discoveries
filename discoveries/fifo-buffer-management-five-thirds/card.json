@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "A 5/3-competitive deterministic algorithm for FIFO buffer management",
+  "topic": "Online packet scheduling",
+  "field": "Theoretical computer science",
+  "lead": "A two-threshold deterministic FIFO rule achieves competitive ratio 5/3 ≈ 1.667 (down from √3 ≈ 1.732), and single-threshold Preemptive Greedy PG(2+√2) achieves exactly 1 + 1/√2 ≈ 1.707 over all buffer sizes.",
+  "metrics": [
+    {
+      "value": "√3 ≈ 1.732",
+      "label": "Prior deterministic bound"
+    },
+    {
+      "value": "5/3 ≈ 1.667",
+      "label": "Two-threshold bound (exact)"
+    },
+    {
+      "value": "1 + 1/√2 ≈ 1.707",
+      "label": "PG(2+√2) ratio (exact)"
+    }
+  ],
+  "result": "For every buffer capacity B ≥ 1 and every finite sequence of positive real packet values, a deterministic FIFO rule that preempts the earliest packet ≤ v/3 and then the earliest remaining packet ≤ v/15 on each arrival v (even with free space, up to two discards per arrival, with earliest-minimum replacement otherwise) achieves OPT ≤ (5/3) ALG with zero additive constant. The ratio 5/3 is tight uniformly over all capacities B ≥ 1 (not at fixed B; ratio is 1 at B = 1) and optimal over all families of finite descending fixed preemption thresholds, even with sequence-independent additive constants C_B. A single-threshold specialization proves a new upper bound showing that Preemptive Greedy PG(2 + √2) (at most one discard per arrival, even with free space) achieves OPT ≤ (1 + 1/√2) ALG with zero additive constant, uniformly tight over all capacities B ≥ 1 and optimal among fixed-ratio, earliest-eligible single-threshold FIFO rules with greedy fallback (state-dependent one-discard rules are not covered).",
+  "change": "Englert and Westermann (2009) established √3 ≈ 1.732 for Preemptive Greedy (PG), proved a 1 + 1/√2 ≈ 1.707 lower bound for PG (Theorem 8), and conjectured in Section 1.3 that this lower bound is tight for PG; √3 remained the best known deterministic upper bound as cited by Hsieh and Liang (arXiv:2604.26349v1, April 2026), while the general deterministic lower bound is 1.419 (Kesselman, Mansour, and van Stee, 2005). Kesselman, Mansour, and van Stee (CWI Report SEN-E0317, 2003, Thm. 3.7) also gave the 2 − 1/β waiting-phase lower bound for PG(β), already yielding 1 + 1/√2 at β = 2 + √2. The two-threshold rule lowers the upper bound by √3 − 5/3 > 0.06538 (a complementary direction to Englert and Westermann's Section 3 suggestion of combining multiple packet values for preemption), and the new PG(2 + √2) upper bound lowers it by √3 − (1 + 1/√2) > 0.02494 while using at most one discard per arrival, proving Englert and Westermann's 2009 conjecture for the single-threshold PG(β) family (uniformly over B ≥ 1 with free-space preemption; this does not settle the general FIFO optimum, fixed small B, or individual β ≠ 2 + √2). To our knowledge as of 2027-01-01, no published deterministic online algorithm for general-value preemptive FIFO buffer management achieves a competitive ratio below √3, and no prior source establishes the 1 + 1/√2 upper bound for PG(2 + √2) or settles the 2009 PG conjecture.",
+  "evidence": "The 5/3 upper bound, policy-family lower bound, and PG(2 + √2) exact ratio rest on analytical proofs using a maximum-first shadow queue and an order-dependent prefix-cut potential. An exact Python script (assertion-free under -O) checks the Section 2.3 constant identities, sampled Section 4.2 barrier parameter inequalities, t = 1 cut values and two action deltas, 22 rational witness replays (against the shadow queue upper bound, not an explicit FIFO offline schedule), exact Q(√2) PG(2 + √2) identities and 7 witness replays, and the scaled potential on all 107,829 states and 646,974 events over alphabet {1, 3, 5, 15, 16} for B ≤ 4 (it does not check proof functional identities, all t ≥ 0 at the barrier, or all barrier actions). Limitations: no Lean formalization; the (1/3, 1/15) rule uses up to two discards per arrival even with free space (admissible in Kesselman, Mansour, and van Stee, 2005, though distinct from PG's one-discard limit); the general optimum remains open between 1.419 and 5/3, and the one-discard optimum remains open between 1.419 and 1 + 1/√2.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}

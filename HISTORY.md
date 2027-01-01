@@ -4,6 +4,8 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2027-01-01
 
+- Published `fifo-buffer-management-five-thirds` (question / none). A deterministic FIFO buffer algorithm improves the competitive ratio from √3 to 5/3. The best single-threshold Preemptive Greedy ratio, taking the supremum over buffer sizes, is 1 + 1/√2. This settles the conjecture stated in [Englert’s dissertation](https://publications.rwth-aachen.de/record/50173/files/Englert_Matthias.pdf). Historical correction to C2 and the literature note — Theorem 8 sends a full buffer of low-value packets followed by half a buffer of high-value packets. The ratio is unchanged. Earlier related approaches include credit-based preemption by Al-Bawani et al. and the loss analysis of Kesselman and Mansour.
+
 - Published `robust-two-machine-flowshop-minimizer-separation` (question / none). Dual-threshold Johnson has tight worst-case ratio 3/2 with independent unit budgets, including all tie choices. This resolves the unit-budget case of the question in [Goldberg et al., §4.3](https://arxiv.org/abs/2602.22110v5). The general-budget case remains open. For earlier examples of suboptimal Johnson schedules see [Juvin et al.](https://laas.hal.science/hal-03963365v1/document).
 
 - Published `clamped-plate-3d-positive-regimes-and-p3-failure` (question / none). In three dimensions the ball minimizes the clamped-plate quotient at q = 2 for every finite p ≥ 2. Related prior work includes [Suragan](https://arxiv.org/abs/2611.11250) on the classical case in dimensions four and five and [Leylekian](https://arxiv.org/abs/2610.37433) on the planar p = q case.

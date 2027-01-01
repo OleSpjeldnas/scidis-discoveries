@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 72
-- **Total claims:** 212
-- **By category:** `research-result`: 72
-- **By status:** `active`: 72
+- **Discoveries:** 73
+- **Total claims:** 216
+- **By category:** `research-result`: 73
+- **By status:** `active`: 73
 
 ## By Field
 
@@ -147,6 +147,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `numerical-analysis` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `numerical-analysis` | [The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals](discoveries/parini-reverse-cheeger-square-convex-quadrilaterals/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `online-algorithms` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
+| `online-algorithms` | [A 5/3-competitive deterministic algorithm for preemptive FIFO buffer management](discoveries/fifo-buffer-management-five-thirds/README.md) | `research-result` | 2027-01-01 | `active` | 4 |
 | `online-algorithms` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `research-result` | 2026-12-29 | `active` | 4 |
 | `online-algorithms` | [Online unit-interval coloring at clique number ω ≤ 4: seven colors are necessary and sufficient](discoveries/online-unit-interval-coloring-omega4/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `online-algorithms` | [A randomized (1+o(1))k/ln k-competitive algorithm for k-Component Dynamization](discoveries/randomized-k-component-dynamization-k-over-log-k/README.md) | `research-result` | 2026-12-25 | `active` | 1 |
@@ -202,6 +203,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `systems-and-control` | [Subexponential degree bounds for regional planar quadratic Lyapunov certificates](discoveries/planar-quadratic-lyapunov-subexponential-degree/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
 | `theoretical-computer-science` | [A square-root quantum query lower bound above n/2 for total Boolean functions](discoveries/boolean-quantum-query-lower-bound/README.md) | `research-result` | 2026-12-17 | `active` | 1 |
 | `theoretical-computer-science` | [How much can one edit increase the number of cyclic BWT runs?](discoveries/bwt-runs-single-edit-polynomial-r-constant-sensitivity/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
+| `theoretical-computer-science` | [A 5/3-competitive deterministic algorithm for preemptive FIFO buffer management](discoveries/fifo-buffer-management-five-thirds/README.md) | `research-result` | 2027-01-01 | `active` | 4 |
 | `theoretical-computer-science` | [Logarithmic Overhead with High Probability for Tiny Object Reallocation](discoveries/memory-reallocation-tiny-objects-whp-log-overhead/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `theoretical-computer-science` | [A Square-Root Lower Bound for Eliminating Migration under Restricted Assignment](discoveries/migration-elimination-restricted-assignment-sqrt-m-copies/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `theoretical-computer-science` | [How the norm budget determines sum-of-squares degree for weak rank](discoveries/normwrank-polynomial-radius-linear-sos-degree/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
@@ -265,6 +267,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `C2`, `C3` | 2026-12-29 |
 | `analytical-proof` | [Energy and compactness bounds for the homogeneous frontier de Sitter potential](discoveries/dst-casimir-stationary-bounds/README.md) | `C1`, `C2` | 2026-12-31 |
 | `analytical-proof` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `T1` | 2026-12-19 |
+| `analytical-proof` | [A 5/3-competitive deterministic algorithm for preemptive FIFO buffer management](discoveries/fifo-buffer-management-five-thirds/README.md) | `C1`, `C2`, `C4` | 2027-01-01 |
 | `analytical-proof` | [Global Uniqueness of the Figure-Eight Action Minimizer for Homogeneous Potentials](discoveries/figure-eight-unique-minimizer-homogeneous-potentials/README.md) | `T1`, `T2`, `T3`, `T4` | 2027-01-01 |
 | `analytical-proof` | [Equality of bulk and two-dimensional slab thresholds for the random-cluster model](discoveries/fk-random-cluster-slab-threshold-equality/README.md) | `T1`, `C1` | 2026-12-31 |
 | `analytical-proof` | [The Havet–Thomassé Tree Embedding Bound for All Sufficiently Large Orders](discoveries/havet-thomasse-tournament-tree-embedding-large-n/README.md) | `T1` | 2026-12-26 |
@@ -318,6 +321,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `exact-computation` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `C1` | 2027-01-01 |
 | `exact-computation` | [Exact Size Threshold (n=8) and Forced Recurrence (n=11) for Discrete Reduce-Max Bamboo Garden Trimming](discoveries/discrete-reduce-max-bamboo-trimming-thresholds/README.md) | `C1`, `C2`, `C3`, `C4` | 2026-12-29 |
 | `exact-computation` | [A strict rate ceiling for non-adaptive equal-burst relay streaming](discoveries/equal-burst-relay-nonadaptive-strict-converse/README.md) | `C1` | 2026-12-19 |
+| `exact-computation` | [A 5/3-competitive deterministic algorithm for preemptive FIFO buffer management](discoveries/fifo-buffer-management-five-thirds/README.md) | `C3` | 2027-01-01 |
 | `exact-computation` | [Equality of bulk and two-dimensional slab thresholds for the random-cluster model](discoveries/fk-random-cluster-slab-threshold-equality/README.md) | `T1` | 2026-12-31 |
 | `exact-computation` | [Sharp leading-order capacity of heterogeneous multireference alignment with shifts and reflections](discoveries/heterogeneous-cyclic-dihedral-mra-sharp-capacity/README.md) | `C1` | 2026-12-25 |
 | `exact-computation` | [Heterogeneous Online Bin Stretching Frontier: Uniform Upper Bound 77/40, Lower Bound ρ ≈ 1.415918 (m ≥ 3), and Equal-Pair Bound √2](discoveries/heterogeneous-online-bin-stretching-frontier/README.md) | `T1`, `T2` | 2026-12-29 |
@@ -342,6 +346,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | 2027-01-01 | [Subexponential degree bounds for regional planar quadratic Lyapunov certificates](discoveries/planar-quadratic-lyapunov-subexponential-degree/README.md) | `systems-and-control`, `dynamical-systems`, `optimization` | `analytical-proof` | `1.0.0` |
 | 2027-01-01 | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `theoretical-computer-science`, `probability-theory`, `algorithms`, `sampling` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2027-01-01 | [Global Uniqueness of the Figure-Eight Action Minimizer for Homogeneous Potentials](discoveries/figure-eight-unique-minimizer-homogeneous-potentials/README.md) | `dynamical-systems`, `celestial-mechanics`, `calculus-of-variations` | `analytical-proof` | `1.0.0` |
+| 2027-01-01 | [A 5/3-competitive deterministic algorithm for preemptive FIFO buffer management](discoveries/fifo-buffer-management-five-thirds/README.md) | `theoretical-computer-science`, `online-algorithms` | `analytical-proof`, `exact-computation` | `1.3.0` |
 | 2027-01-01 | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `distributed-computing`, `graph-algorithms`, `combinatorics` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2027-01-01 | [3D clamped-plate ball minimality: positive regimes (q=2, large p) and failure just beyond p=3 near q=1](discoveries/clamped-plate-3d-positive-regimes-and-p3-failure/README.md) | `partial-differential-equations`, `spectral-geometry`, `shape-optimization`, `calculus-of-variations` | `analytical-proof`, `exact-computation` | `1.2.0` |
 | 2027-01-01 | [Extreme-ray dichotomy for the nonlinear Berger-Wang formula on cones](discoveries/berger-wang-extreme-rays-cones/README.md) | `functional-analysis`, `nonlinear-spectral-theory`, `convex-geometry` | `analytical-proof`, `exact-computation` | `1.0.0` |
