@@ -1,0 +1,72 @@
+id: berger-wang-extreme-rays-cones
+title: "Extreme-ray dichotomy for the nonlinear Berger-Wang formula on cones"
+version: "1.0.0"
+published: 2027-01-01
+status: active
+category: research-result
+fields: [functional-analysis, nonlinear-spectral-theory, convex-geometry]
+review_status: internally-reviewed
+summary: >-
+  For bounded equicontinuous families of continuous, positively homogeneous,
+  order-preserving self-maps on a nonzero finite-dimensional closed convex
+  pointed cone K, the Berger-Wang equality J = P holds universally if and only
+  if K has at most countably many extreme rays. On every Lorentz cone L_d
+  (d >= 3), an explicit two-map family achieves J >= 2^-12 and P <= 2^-39
+  (with arbitrary separation J -> 1, P -> 0). On any cone, P = 0 implies
+  J = 0, and in the uncountable case the attainable pairs (J, P) are exactly
+  (0,0) and all 0 < P <= J < infinity.
+claims:
+  - id: C1
+    kind: negative
+    paper_anchor: "#c1"
+    statement: >-
+      For every integer d >= 3, on the standard closed Lorentz cone L_d = {(T,z)
+      in R x R^(d-1) : T >= |z|} with norm max(|T|,|z|), there exist two
+      continuous, positively homogeneous (degree 1), order-preserving self-maps
+      of norm at most 1 (finite, bounded, equicontinuous, nonprimitive) with
+      J >= 2^-12 and P <= 2^-39, refuting the universal Berger-Wang equality.
+      Parameterizing 0 < h <= 1/16 and 0 < c <= 1/2 yields P <= 2h and J -> 1
+      as h = 2^-k -> 0 with c = k^-2; adjoining positive scalar multiples in
+      (0,1] gives infinite equicontinuous families with the same J and P.
+    evidence:
+      - method: analytical-proof
+        reference: "paper.md Section 4.1 (self-contained proof on L_d, d >= 3)"
+      - method: exact-computation
+        command: [python3, -I, verification/verify_berger_wang.py]
+        reference: "Supplementary finite checks only (branch/Lipschitz inequalities, periodic exclusion for periods <= 12, chunk witnesses j <= 2000 and r-sum bound n <= 20000, logarithmic inequalities r <= 100, order-preservation algebra on 5,000 sampled pairs using a 3-point surrogate u_ref, hV(p)-deletion check on (1,0) <=_K (2,e_1/2), and dominated series bound); does not prove the universal claim."
+        expected:
+          stdout_exact: ALL FINITE CHECKS PASSED
+  - id: C2
+    kind: theorem
+    paper_anchor: "#c2"
+    statement: >-
+      For every nonzero closed convex pointed cone K in a finite-dimensional
+      real normed space X, the Berger-Wang equality J(A) = P(A) holds for every
+      nonempty bounded equicontinuous family A of continuous, positively
+      homogeneous (degree 1), order-preserving self-maps of K if and only if K
+      has at most countably many extreme rays. Whenever K has uncountably many
+      extreme rays, two maps suffice for failure, achieving
+      (1-eta)exp(-3t) <= J <= 1 and P <= 2eta for any 0 < eta < 1/4 and t > 0
+      (with mass norm ||f_i||_M <= 1).
+    evidence:
+      - method: analytical-proof
+        reference: "paper.md Section 4.2 (Lemmas 1-2, Part A countable, Part B uncountable)"
+      - method: exact-computation
+        command: [python3, -I, verification/verify_berger_wang.py]
+        reference: "Supplementary only: exercises selector inequality (1) on a dense grid and a 51-point sample of the countably infinite extreme-ray cone example in R^3; does not test Lemmas 1-2 or the Part B maps."
+        expected:
+          stdout_exact: ALL FINITE CHECKS PASSED
+  - id: C3
+    kind: theorem
+    paper_anchor: "#c3"
+    statement: >-
+      On every nonzero finite-dimensional closed convex pointed cone K, P(A) = 0
+      implies J(A) = 0 for every nonempty bounded equicontinuous family A of
+      continuous, positively homogeneous (degree 1), order-preserving self-maps
+      of K (including infinite families, without assuming continuity of r). When
+      K has uncountably many extreme rays, the attainable pairs (J(A), P(A)) are
+      precisely (0,0) and all 0 < P <= J < infinity, each realized by at most
+      two maps.
+    evidence:
+      - method: analytical-proof
+        reference: "paper.md Section 4.3 (Parts 1 and 2)"

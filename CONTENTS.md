@@ -4,10 +4,10 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 
 ## Summary
 
-- **Discoveries:** 66
-- **Total claims:** 187
-- **By category:** `research-result`: 66
-- **By status:** `active`: 66
+- **Discoveries:** 67
+- **Total claims:** 190
+- **By category:** `research-result`: 67
+- **By status:** `active`: 67
 
 ## By Field
 
@@ -56,6 +56,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `computational-geometry` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `control-theory` | [Undecidability of global asymptotic stability for three-state scalar-input horizon-one linear MPC](discoveries/scalar-input-three-state-linear-mpc-gas-undecidable/README.md) | `research-result` | 2026-12-28 | `active` | 2 |
 | `control-theory` | [Asymptotic Necessity of De Bruijn-Graph LMIs for Robust Feedback Stabilization of Switched Linear Systems](discoveries/switched-debruijn-lmi-necessity/README.md) | `research-result` | 2026-12-17 | `active` | 3 |
+| `convex-geometry` | [Extreme-ray dichotomy for the nonlinear Berger-Wang formula on cones](discoveries/berger-wang-extreme-rays-cones/README.md) | `research-result` | 2027-01-01 | `active` | 3 |
 | `cryo-em` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `research-result` | 2026-12-20 | `active` | 2 |
 | `data-management` | [Near-Total Projection Fan-In for Full Joins Under Local Degree Caps](discoveries/wcoj-near-total-projection-fan-in-lower-bound/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `data-structures` | [Sharp Error Dependence for One-Bit-Probe Set Membership](discoveries/one-bit-probe-membership-sharp-error-lower-bound/README.md) | `research-result` | 2026-12-24 | `active` | 2 |
@@ -96,6 +97,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `formal-verification` | [Exact Two-Round Color Reduction to Δ+1 Colors in Anonymous Port-Blind Networks](discoveries/two-round-color-reduction-delta-plus-one-exact-threshold/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `formal-verification` | [Linear Effective Distance for Union-Find on a Rotated Surface Code Memory Circuit](discoveries/union-find-surface-code-linear-effective-distance/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `formal-verification` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `research-result` | 2026-12-24 | `active` | 6 |
+| `functional-analysis` | [Extreme-ray dichotomy for the nonlinear Berger-Wang formula on cones](discoveries/berger-wang-extreme-rays-cones/README.md) | `research-result` | 2027-01-01 | `active` | 3 |
 | `functional-analysis` | [The sharp Hornich-Hlawka exponent in real finite-dimensional sequence spaces](discoveries/hornich-hlawka-lp-sharp-exponent-classification/README.md) | `research-result` | 2026-12-29 | `active` | 2 |
 | `gaussian-analysis` | [A Disk-Valued Borell Inequality and the Rank-Two MAX-CUT Threshold](discoveries/rank2-vector-borell-maxcut-correlation/README.md) | `research-result` | 2026-12-26 | `active` | 3 |
 | `graph-algorithms` | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `research-result` | 2027-01-01 | `active` | 2 |
@@ -133,6 +135,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `motion-planning` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `research-result` | 2026-12-20 | `active` | 3 |
 | `network-entanglement` | [Polylogarithmic-Degree Asymptotically GME Isotropic Quantum Networks via Chains of Cliques](discoveries/noisy-network-gme-clique-chain-polylog-degree-agme/README.md) | `research-result` | 2026-12-20 | `active` | 4 |
 | `neural-network-verification` | [Bit-Vector Reachability for Floating-Point Neural Networks Is NEXPTIME-Complete for Effective Arithmetic](discoveries/quantized-fnn-floating-point-bv-reach-nexptime-complete/README.md) | `research-result` | 2026-12-25 | `active` | 8 |
+| `nonlinear-spectral-theory` | [Extreme-ray dichotomy for the nonlinear Berger-Wang formula on cones](discoveries/berger-wang-extreme-rays-cones/README.md) | `research-result` | 2027-01-01 | `active` | 3 |
 | `numerical-analysis` | [The square minimizes magnetic Dirichlet ground state energy among rectangles of equal area](discoveries/magnetic-dirichlet-square-optimal-rectangle/README.md) | `research-result` | 2026-12-26 | `active` | 2 |
 | `numerical-analysis` | [The square uniquely minimizes the reverse Cheeger ratio among convex quadrilaterals](discoveries/parini-reverse-cheeger-square-convex-quadrilaterals/README.md) | `research-result` | 2026-12-26 | `active` | 1 |
 | `online-algorithms` | [An additive competitive ratio for nonclairvoyant dynamic vector bin packing](discoveries/deterministic-nonclairvoyant-vector-bin-packing-linear-ratio/README.md) | `research-result` | 2026-12-19 | `active` | 1 |
@@ -233,6 +236,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `lean-formalized` | [The Exact Variance Exponent of WSEPT on a Fixed Number of Machines](discoveries/wsept-fixed-machines-exact-variance-exponent/README.md) | `T1`, `T2`, `T3`, `T4`, `T5`, `T6` | 2026-12-24 |
 | `analytical-proof` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `T1` | 2026-12-17 |
 | `analytical-proof` | [Infinite Counterexample Family to Balla's Odd-Reciprocal Equiangular Lines Conjecture via Symplectic Generalized Quadrangles](discoveries/balla-odd-reciprocal-counterexample/README.md) | `T2` | 2026-12-17 |
+| `analytical-proof` | [Extreme-ray dichotomy for the nonlinear Berger-Wang formula on cones](discoveries/berger-wang-extreme-rays-cones/README.md) | `C1`, `C2`, `C3` | 2027-01-01 |
 | `analytical-proof` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `T1` | 2026-12-17 |
 | `analytical-proof` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `T1` | 2026-12-26 |
 | `analytical-proof` | [An unbounded completion-time coding gap for undirected broadcast](discoveries/broadcast-completion-time-coding-gap-unbounded/README.md) | `T1` | 2026-12-19 |
@@ -285,6 +289,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | `analytical-proof` | [Fixed-k unit-disk Min-Sum motion planning admits a deterministic unicriteria FPTAS under exact contact](discoveries/unit-disk-min-sum-mrmp-fptas-fixed-k/README.md) | `T1`, `T2` | 2026-12-20 |
 | `analytical-proof` | [Near-Total Projection Fan-In for Full Joins Under Local Degree Caps](discoveries/wcoj-near-total-projection-fan-in-lower-bound/README.md) | `T1` | 2026-12-26 |
 | `exact-computation` | [Authenticated Byzantine Agreement with predictions needs no resilience gap: O(min{f, B/n}+1) rounds at t = ⌊(n−1)/2⌋](discoveries/authenticated-ba-predictions-optimal-resilience/README.md) | `C1` | 2026-12-17 |
+| `exact-computation` | [Extreme-ray dichotomy for the nonlinear Berger-Wang formula on cones](discoveries/berger-wang-extreme-rays-cones/README.md) | `C1`, `C2` | 2027-01-01 |
 | `exact-computation` | [The binary locally dense code recognition problem (α-LDCP) is Π₂ᵖ-complete for every rational α in (1/2, 1)](discoveries/binary-locally-dense-code-pi2-complete/README.md) | `C1` | 2026-12-17 |
 | `exact-computation` | [The Bolza surface uniquely maximizes the spectral gap in genus two](discoveries/bolza-surface-maximizes-lambda1-genus-two-orbifolds/README.md) | `C1` | 2026-12-26 |
 | `exact-computation` | [Four equal shells suffice for generic cryo-EM identifiability](discoveries/cryoem-equal-shell-projected-third-moment-generic-identifiability/README.md) | `C1` | 2026-12-20 |
@@ -312,6 +317,7 @@ Catalog of published scidis discoveries. Generated deterministically by `python3
 | :--- | :--- | :--- | :--- | :--- |
 | 2027-01-01 | [Near-Tight Square-Root Round Lower Bound for Parallel Sampling via Exact Counting and Conditional-Marginal Oracles](discoveries/parallel-sampling-sqrt-n-round-lower-bound/README.md) | `theoretical-computer-science`, `probability-theory`, `algorithms`, `sampling` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2027-01-01 | [Deterministic Spanning-Forest Sketching Below n/2 Bits per Vertex](discoveries/deterministic-spanning-forest-sketching-below-half-n/README.md) | `distributed-computing`, `graph-algorithms`, `combinatorics` | `analytical-proof`, `exact-computation` | `1.0.0` |
+| 2027-01-01 | [Extreme-ray dichotomy for the nonlinear Berger-Wang formula on cones](discoveries/berger-wang-extreme-rays-cones/README.md) | `functional-analysis`, `nonlinear-spectral-theory`, `convex-geometry` | `analytical-proof`, `exact-computation` | `1.0.0` |
 | 2026-12-31 | [Equality of bulk and two-dimensional slab thresholds for the random-cluster model](discoveries/fk-random-cluster-slab-threshold-equality/README.md) | `probability`, `statistical-mechanics`, `formal-verification` | `analytical-proof`, `exact-computation` | `2.0.0` |
 | 2026-12-31 | [Energy and compactness bounds for the homogeneous frontier de Sitter potential](discoveries/dst-casimir-stationary-bounds/README.md) | `theoretical-physics`, `compactification` | `analytical-proof` | `2.0.0` |
 | 2026-12-30 | [Sharp Paz Length for Regular Doubled-Spectrum Matrix Pencils](discoveries/paz-sharp-length-regular-doubled-pencils/README.md) | `linear-algebra`, `algebra`, `mathematical-physics` | `analytical-proof` | `1.0.0` |

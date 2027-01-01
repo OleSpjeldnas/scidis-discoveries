@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Extreme-ray dichotomy for Berger–Wang on cones",
+  "topic": "Nonlinear spectral theory",
+  "field": "Functional analysis",
+  "lead": "For bounded equicontinuous order-preserving homogeneous families on a finite-dimensional closed pointed cone, the Berger–Wang formula holds universally if and only if the cone has at most countably many extreme rays.",
+  "metrics": [
+    {
+      "value": "J ≥ 2⁻¹²",
+      "label": "Joint radius vs. P ≤ 2⁻³⁹ on L_d (d ≥ 3)"
+    },
+    {
+      "value": "2 maps",
+      "label": "Suffice for failure on any uncountable-ray cone"
+    },
+    {
+      "value": "P = 0 ⇒ J = 0",
+      "label": "Zero-radius equivalence on every such cone"
+    }
+  ],
+  "result": "On every standard closed Lorentz cone L_d (d ≥ 3), two continuous, positively homogeneous, order-preserving self-maps of norm at most 1 satisfy J ≥ 2⁻¹² and P ≤ 2⁻³⁹ (and a parameterized family yields J → 1 with P → 0). More generally, on any nonzero finite-dimensional closed convex pointed cone K, J = P holds for all bounded equicontinuous such families iff K has at most countably many extreme rays; otherwise two maps achieve (1−η)e⁻³ᵗ ≤ J ≤ 1 and P ≤ 2η. On every cone, P = 0 forces J = 0, and in the uncountable case the attainable pairs (J, P) are exactly (0, 0) and all 0 < P ≤ J < ∞.",
+  "change": "Lins and Peperko (arXiv:2509.02787v1, 2025; Linear Algebra Appl. 753, 2027) proved equality on polyhedral cones (Theorem 2.1) and on solid cones under primitivity (Corollary 4.6), leaving the bounded equicontinuous nonpolyhedral case open in Question 2.10. Deidda, Guglielmi, and Tudisco (arXiv:2507.11314v1, 2025) proved equality under an interior-eigenvector condition (Corollary 5.22) and also left equicontinuity open. Lemmens and Nussbaum (arXiv:1107.4532v2, 2011; Proc. Amer. Math. Soc. 141(8), 2013, Theorem 2.5) already covered continuity of the cone spectral radius for maps with countable cone spectra, and Lu and Zhang (arXiv:2612.41643v1, 2026, Theorem A) covered continuity on all finite-dimensional closed cones (not Berger–Wang; statement inspected, proof not re-verified here); together these already cover the continuity step in Part A of Theorem C2. To our knowledge as of 2027-01-01, this resolves Question 2.10 negatively and replaces it with an exact geometric dividing line strictly separating countably infinite from uncountable extreme rays.",
+  "evidence": "Complete self-contained analytical proofs in paper.md, plus supplementary deterministic finite checks in verification/verify_berger_wang.py (C1 algebraic identities, symbolic witnesses, chunk counts, sampled order-preservation algebra with a 3-point surrogate for u, and the hV(p)-deletion cone-order check; for C2, supplementary only, covering selector inequality (1) and a 51-point sample of the countable-ray example, not Lemmas 1–2 or the Part B maps). No Lean formalization is included, and the paywalled August 2026 journal revision of Lins and Peperko (doi:10.1016/j.laa.2026.08.025) was not inspected.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}
