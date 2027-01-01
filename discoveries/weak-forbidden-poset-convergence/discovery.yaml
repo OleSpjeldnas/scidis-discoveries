@@ -1,0 +1,52 @@
+id: weak-forbidden-poset-convergence
+title: "Convergence of normalized extremal sizes for weak forbidden subposets of the Boolean lattice"
+version: "1.0.0"
+published: 2027-01-01
+status: active
+category: research-result
+fields:
+  - combinatorics
+  - extremal-set-theory
+review_status: internally-reviewed
+summary: "For every fixed nonempty finite list of nonempty finite posets (and in particular every fixed nonempty finite poset P), La(n, P) / C(n, floor(n/2)) converges as n tends to infinity. Formalized unconditionally in Lean 4.37.1 with standard axioms only."
+claims:
+  - id: T1
+    kind: theorem
+    statement: "For every fixed nonempty finite list Ps of nonempty finite posets (FinPoset), there exists a real number pi such that LaList n Ps / centralBinom n converges to pi as n -> infinity."
+    paper_anchor: "#t1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: PosetConvergence
+        declaration: PosetConvergence.weak_poset_convergence_list
+  - id: T2
+    kind: theorem
+    statement: "For every fixed nonempty finite partial order (alpha, <=) (and in FinPoset form P), there exists a real number pi such that LaOrder n alpha / centralBinom n (respectively La n P / centralBinom n) converges to pi as n -> infinity, answering the weak forbidden subposet limit-existence question of Griggs and Lu (2009)."
+    paper_anchor: "#t2"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: PosetConvergence
+        declaration: PosetConvergence.weak_poset_convergence_order
+      - method: lean-formalized
+        workspace: local
+        target: PosetConvergence
+        declaration: PosetConvergence.weak_poset_convergence
+  - id: L1
+    kind: theorem
+    statement: "Given any nonempty finite list Ps of nonempty finite posets, any sequence of Ps-free families at diverging distances from both rank ends whose Lubell mass converges to lam > 0, and any eps > 0, there exist s >= 1 marked-height systems with expected edge drop at most 1, transition forbidden lists from empty to non-full order ideals, and expected mark counts summing to at least lam - eps."
+    paper_anchor: "#l1"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: PosetConvergence
+        declaration: PosetConvergence.extraction_theorem
+  - id: L2
+    kind: theorem
+    statement: "For any MarkedSystem (expected edge drop at most 1, bounded marks per column, almost-sure avoidance of its finite nonempty forbidden list Qs), any sequence of consecutive rank intervals [a m, b m] in B_m of width bounded between c1*sqrt(m) and c2*sqrt(m) (0 < c1 <= c2), and any eps > 0, eventually maxLubellInInterval m sys.Qs (a m) (b m) >= sys.r - eps."
+    paper_anchor: "#l2"
+    evidence:
+      - method: lean-formalized
+        workspace: local
+        target: PosetConvergence
+        declaration: PosetConvergence.slicing_lemma

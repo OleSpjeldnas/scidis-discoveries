@@ -1,0 +1,56 @@
+id: figure-eight-unique-minimizer-homogeneous-potentials
+title: "Global Uniqueness of the Figure-Eight Action Minimizer for Homogeneous Potentials"
+version: "1.0.0"
+published: 2027-01-01
+status: active
+category: research-result
+fields: [dynamical-systems, celestial-mechanics, calculus-of-variations]
+review_status: unreviewed
+summary: >-
+  For every period $T > 0$ and every real exponent $\alpha > 0$ (in particular every $\alpha \in [1, 2]$), the planar equal-mass three-body action with potential $U_\alpha = \sum_{i<j} |q_i - q_j|^{-\alpha}$ restricted to $T$-periodic $H^1$ loops with the order-12 Chenciner-Montgomery ($D_6$) symmetry attains its minimum at exactly four loops: a collision-free figure-eight choreography $x_8^\alpha$ (whose lobe convexity follows as a corollary of Fujiwara-Montgomery, arXiv:math/0308252v2, Theorem 3, with an alternative Riccati proof in paper.md §7), its rotation by $\pi$, and their two axis reflections.
+claims:
+  - id: T1
+    kind: theorem
+    statement: >-
+      For every $T > 0$ and every real $\alpha > 0$ (in particular every $\alpha \in [1, 2]$), in the planar three-body problem with masses $1, 1, 1$ and potential $U_\alpha(q) = \sum_{1 \le i < j \le 3} |q_i - q_j|^{-\alpha}$, the action $A_\alpha(q) = \int_0^T (\frac12 \sum_{i=1}^3 |q_i'|^2 + U_\alpha(q))\,dt$ on the space $H$ of $T$-periodic $H^1$ loops invariant under the order-12 Chenciner-Montgomery ($D_6$) symmetry group (collisions, uncentered loops, and nonzero angular momentum all permitted) attains its minimum at exactly four loops: a collision-free figure-eight choreography $x_8^\alpha$ consisting of two simple lobes meeting transversely at the origin, its rotation by $\pi$, and their reflections in the horizontal and vertical axes. At $\alpha = 1$, $x_8^1$ coincides up to these four isometries with the certified Newtonian minimizer of Stavriianov (arXiv:2612.12537, Theorem 1).
+    paper_anchor: "#t1"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Self-contained analytical proof (paper.md §§2, 4, 6): symmetry reduction to a twelfth-period segment with endpoint spaces E and B, enlargement to R^4 with regularized minimization, planar collapse via the natural initial condition, orthogonal-copy virial inequality excluding all collisions (including endpoints), exact action-gap identity forcing unique squared distances, and ordering/polar-angle analysis identifying the figure-eight choreography. No computer-assisted inequalities are used. The auxiliary script checks exact D_6 group isomorphism with Stavriianov (2026, §2.2), endpoint/isometry preservation, Gram identities, and trial-path bounds.
+        command: ["python3", "verification/check_identities.py", "--group", "T1"]
+        expected:
+          stdout_regex: "^PASS T1:"
+  - id: T2
+    kind: theorem
+    statement: >-
+      For every $T > 0$ and every real $\alpha > 0$, a collision-free critical orbit of $A_\alpha$ in $H$ is globally minimizing in $H$ if and only if it has no collinear configuration in the open fundamental twelfth-period segment $(0, T/12)$ (established via an explicit time-dependent Riccati Hamilton-Jacobi calibration). Every minimizer has Morse index and nullity $0$ in $H$, and after normalizing the terminal isosceles signs ($p, z > 0$), the map $\alpha \mapsto x_8^\alpha$ is real analytic on $(0, \infty)$.
+    paper_anchor: "#t2"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Self-contained analytical proof (paper.md §§5, 8): Riccati calibration matrix M = (X|_D)^{-1} X' on D = 1^perp, symmetry from zero angular momentum, boundary cancellation at t = 0 and t = L, completed-square identity for Q_X(Y), second-variation coercivity/invertibility, and analytic implicit function theorem glued globally by uniqueness. The auxiliary script verifies the exact algebraic Riccati (2,3)-entry, trace, det(M|_D) and det(X X^T) = 3 Delta^2, angular-momentum-derivative/curvature numerator, and terminal cancellation identities on exact rational test data.
+        command: ["python3", "verification/check_identities.py", "--group", "T2"]
+        expected:
+          stdout_regex: "^PASS T2:"
+  - id: T3
+    kind: theorem
+    statement: >-
+      Corollary of Fujiwara-Montgomery (arXiv:math/0308252v2, Section 5, Theorem 3) applied to $x_8^\alpha$: for every $T > 0$ and every real $\alpha > 0$, each of the two simple lobes of the minimizing figure-eight choreography $x_8^\alpha$ is convex (in fact, has strictly signed curvature along its entire open arc $(0, T/2)$ and bounds a strictly convex compact region, as also proved directly without citing Fujiwara-Montgomery in paper.md §7).
+    paper_anchor: "#t3"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Not claimed as a new convexity theorem: follows directly as a corollary of Fujiwara-Montgomery (arXiv:math/0308252v2, Section 5, Theorem 3; Pacific J. Math. 219 (2005), 271-283), whose hypotheses (iv)-(v) hold for f(r) = -r^{-alpha} for every alpha > 0 and whose hypotheses (i)-(iii) hold for x_8^alpha by T1, noncollinearity (§5), and (13) (non-isoscelesness on (0, L), extending to every fundamental domain by D_6 symmetry). Their Corollary 1 listed only alpha > 2 and alpha near 1 because those were the exponents where existence was cited. For completeness, paper.md §7 also provides an alternative self-contained analytical proof from the off-diagonal signs of the Riccati matrix M, showing strictly negative curvature along (0, 6L) (including the join at 2L) and strict convexity with no straight boundary segments.
+  - id: T4
+    kind: theorem
+    statement: >-
+      For every $T > 0$ and every real $\alpha \in [1, 2]$, with $L = T/12$ and the explicit exponent-independent constants $C = 5/(4L) + 13L/4$, $\Omega = 25/(8L)$, $d = L/(100C)$, $b_0 = 5\sqrt{(C+1)L}$, $\rho = 2b_0^2$, $P = \sqrt{2C/L} + 2b_0\Omega$, $J = 2b_0 L / d^2$, $A_0 = \sqrt{2L}(1 + PJ)$, $A_1 = \sqrt{2/L}(2J/L)^2(\sqrt{4\rho^3/3} + (2b_0 + A_0)A_0\sqrt{L})$, and $\Lambda = \max\{\sqrt{2 + 2\Omega A_0^2} + \sqrt{2C}A_1, 2\sqrt{2(C+1)}\}$, every $Y \in H$ satisfies $A_\alpha(Y) - A_\alpha(x_8^\alpha) \ge \Lambda^{-2} \min_{O \in \{I, -I, R, -R\}} \int_0^T \sum_{i=1}^3 |Y_i' - O(x_8^\alpha)_i'|^2\,dt$. Moreover, whenever $A_\alpha(Y) - A_\alpha(x_8^\alpha) < 12 d^2 / (25 L \Lambda^2)$, the loop $Y$ is collision-free and equivariantly homotopic (via straight-line interpolation in $H$) to one of the four minimizers. These constants are explicit but far too weak for practical numerical use (e.g., at $L = 1$, $\Lambda \approx 1.0 \times 10^{32}$, $\Lambda^{-2} \approx 9.9 \times 10^{-65}$, and the action gap is $\approx 2.3 \times 10^{-70}$, vs. $A_\alpha(x_8^\alpha) \le 12C = 54$).
+    paper_anchor: "#t4"
+    evidence:
+      - method: analytical-proof
+        description: >-
+          Self-contained analytical proof (paper.md §9): uniform distance lower bound d from the orthogonal-copy virial bound, embedding bound ||W||_infty <= 5 sqrt(K(W) L), concavity of the oriented triangle area Delta yielding ||(X|_D)^{-1}||_op <= J/t, Taylor lower bound on the potential remainder, and diagonal terminal alignment. The auxiliary script checks exact rational values at L = 1 for the trial-path coefficients and d = 1/(32 C Omega), and checks positivity and consistency of the embedding inequality and explicit formulas in IEEE floating point (not interval arithmetic) across seven periods L in [0.01, 100].
+        command: ["python3", "verification/check_identities.py", "--group", "T4"]
+        expected:
+          stdout_regex: "^PASS T4:"

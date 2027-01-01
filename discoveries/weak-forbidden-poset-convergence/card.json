@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Convergence for weak forbidden subposets of the Boolean lattice",
+  "topic": "Forbidden subposets",
+  "field": "Combinatorics",
+  "lead": "For every fixed nonempty finite poset P—and every fixed nonempty finite list of such posets—the normalized extremal size La(n, P) / C(n, floor(n/2)) converges to a finite limit as n tends to infinity.",
+  "metrics": [
+    {
+      "value": "All finite P",
+      "label": "Arbitrary weak forbidden lists"
+    },
+    {
+      "value": "Lean 4.37.1",
+      "label": "13,167 lines, standard axioms"
+    },
+    {
+      "value": "0 sorry",
+      "label": "Unconditional formal proof"
+    }
+  ],
+  "result": "We prove unconditionally that for every fixed nonempty finite list Ps of nonempty finite posets, La(n, Ps) / C(n, floor(n/2)) converges as n -> infinity (T1), yielding convergence for every fixed nonempty finite partial order (T2). The proof combines two Lean-verified components: an extraction theorem (L1) that decomposes a sequence of Ps-free families at diverging rank margins and limiting Lubell mass lam > 0 into finitely many marked-height systems with expected edge drop at most 1 and transition forbidden lists, and a slicing lemma (L2) that transfers each system's expected mark count r into any sequence of consecutive rank intervals of width Theta(sqrt(m)) via medians of randomly shifted and permuted copies plus component pruning.",
+  "change": "Griggs and Lu (2009) asked whether lim La(n, P) / C(n, floor(n/2)) exists for all posets P and, if so, how it depends on P; subsequent work including Patkos and Tompkins (2026) continued to note that existence was open in general. Ai, Liu, and Song (2026, arXiv:2610.28413) proved convergence for fixed finite graded posets P of height h within the fixed window of h consecutive middle levels (along with enumeration, supersaturation, and random-family results), rather than arbitrary finite posets in the full Boolean lattice. Unlike fixed-window, graded, consecutive-level, or induced-poset settings, this result establishes unconditional existence for all finite weak forbidden lists in the full Boolean lattice without computing the value of the limit, determining integrality, or giving convergence rates. To our knowledge as of 2027-01-01, no prior proof establishes general convergence of La(n, P) / C(n, floor(n/2)) for all finite posets P.",
+  "evidence": "All four headline theorems (T1, T2 in both PartialOrder and FinPoset forms, L1, and L2) are formally verified in Lean 4.37.1 with Mathlib v4.37.1 across 15 library modules plus root and axiom-audit files (13,167 lines total), depending strictly on [propext, Classical.choice, Quot.sound] with zero sorry, admit, custom axioms, unsafe, or native_decide. The formal proof verifies mathematical correctness, not novelty; recent papers outside core quoted passages were checked by abstract. The separate full Lubell-mass limit (Griggs-Li Question 8.1) is not formalized or claimed here.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}

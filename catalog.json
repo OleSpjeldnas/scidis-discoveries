@@ -1,5 +1,5 @@
 {
-  "count": 67,
+  "count": 70,
   "discoveries": [
     {
       "category": "research-result",
@@ -866,6 +866,64 @@
       "status": "active",
       "summary": "A packet-size-independent positive gap below the adaptive benchmark for fixed-rate non-adaptive equal-burst relaying with nondivisible delay.",
       "title": "A strict rate ceiling for non-adaptive equal-burst relay streaming",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 4,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every $T > 0$ and every real $\\alpha > 0$ (in particular every $\\alpha \\in [1, 2]$), in the planar three-body problem with masses $1, 1, 1$ and potential $U_\\alpha(q) = \\sum_{1 \\le i < j \\le 3} |q_i - q_j|^{-\\alpha}$, the action $A_\\alpha(q) = \\int_0^T (\\frac12 \\sum_{i=1}^3 |q_i'|^2 + U_\\alpha(q))\\,dt$ on the space $H$ of $T$-periodic $H^1$ loops invariant under the order-12 Chenciner-Montgomery ($D_6$) symmetry group (collisions, uncentered loops, and nonzero angular momentum all permitted) attains its minimum at exactly four loops: a collision-free figure-eight choreography $x_8^\\alpha$ consisting of two simple lobes meeting transversely at the origin, its rotation by $\\pi$, and their reflections in the horizontal and vertical axes. At $\\alpha = 1$, $x_8^1$ coincides up to these four isometries with the certified Newtonian minimizer of Stavriianov (arXiv:2612.12537, Theorem 1)."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For every $T > 0$ and every real $\\alpha > 0$, a collision-free critical orbit of $A_\\alpha$ in $H$ is globally minimizing in $H$ if and only if it has no collinear configuration in the open fundamental twelfth-period segment $(0, T/12)$ (established via an explicit time-dependent Riccati Hamilton-Jacobi calibration). Every minimizer has Morse index and nullity $0$ in $H$, and after normalizing the terminal isosceles signs ($p, z > 0$), the map $\\alpha \\mapsto x_8^\\alpha$ is real analytic on $(0, \\infty)$."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "Corollary of Fujiwara-Montgomery (arXiv:math/0308252v2, Section 5, Theorem 3) applied to $x_8^\\alpha$: for every $T > 0$ and every real $\\alpha > 0$, each of the two simple lobes of the minimizing figure-eight choreography $x_8^\\alpha$ is convex (in fact, has strictly signed curvature along its entire open arc $(0, T/2)$ and bounds a strictly convex compact region, as also proved directly without citing Fujiwara-Montgomery in paper.md \u00a77)."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "For every $T > 0$ and every real $\\alpha \\in [1, 2]$, with $L = T/12$ and the explicit exponent-independent constants $C = 5/(4L) + 13L/4$, $\\Omega = 25/(8L)$, $d = L/(100C)$, $b_0 = 5\\sqrt{(C+1)L}$, $\\rho = 2b_0^2$, $P = \\sqrt{2C/L} + 2b_0\\Omega$, $J = 2b_0 L / d^2$, $A_0 = \\sqrt{2L}(1 + PJ)$, $A_1 = \\sqrt{2/L}(2J/L)^2(\\sqrt{4\\rho^3/3} + (2b_0 + A_0)A_0\\sqrt{L})$, and $\\Lambda = \\max\\{\\sqrt{2 + 2\\Omega A_0^2} + \\sqrt{2C}A_1, 2\\sqrt{2(C+1)}\\}$, every $Y \\in H$ satisfies $A_\\alpha(Y) - A_\\alpha(x_8^\\alpha) \\ge \\Lambda^{-2} \\min_{O \\in \\{I, -I, R, -R\\}} \\int_0^T \\sum_{i=1}^3 |Y_i' - O(x_8^\\alpha)_i'|^2\\,dt$. Moreover, whenever $A_\\alpha(Y) - A_\\alpha(x_8^\\alpha) < 12 d^2 / (25 L \\Lambda^2)$, the loop $Y$ is collision-free and equivariantly homotopic (via straight-line interpolation in $H$) to one of the four minimizers. These constants are explicit but far too weak for practical numerical use (e.g., at $L = 1$, $\\Lambda \\approx 1.0 \\times 10^{32}$, $\\Lambda^{-2} \\approx 9.9 \\times 10^{-65}$, and the action gap is $\\approx 2.3 \\times 10^{-70}$, vs. $A_\\alpha(x_8^\\alpha) \\le 12C = 54$)."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "dynamical-systems",
+        "celestial-mechanics",
+        "calculus-of-variations"
+      ],
+      "id": "figure-eight-unique-minimizer-homogeneous-potentials",
+      "path": "discoveries/figure-eight-unique-minimizer-homogeneous-potentials",
+      "published": "2027-01-01",
+      "review_status": "unreviewed",
+      "status": "active",
+      "summary": "For every period $T > 0$ and every real exponent $\\alpha > 0$ (in particular every $\\alpha \\in [1, 2]$), the planar equal-mass three-body action with potential $U_\\alpha = \\sum_{i<j} |q_i - q_j|^{-\\alpha}$ restricted to $T$-periodic $H^1$ loops with the order-12 Chenciner-Montgomery ($D_6$) symmetry attains its minimum at exactly four loops: a collision-free figure-eight choreography $x_8^\\alpha$ (whose lobe convexity follows as a corollary of Fujiwara-Montgomery, arXiv:math/0308252v2, Theorem 3, with an alternative Riccati proof in paper.md \u00a77), its rotation by $\\pi$, and their two axis reflections.",
+      "title": "Global Uniqueness of the Figure-Eight Action Minimizer for Homogeneous Potentials",
       "version": "1.0.0"
     },
     {
@@ -2190,6 +2248,46 @@
     },
     {
       "category": "research-result",
+      "claim_count": 2,
+      "claims": [
+        {
+          "id": "C1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "Fix K > 1 and R > 0. For the full regional, condition-budget planar quadratic class F_{2,2,R,K}(chi) of Zhao, Zhao, and Gan (2026) (real polynomial vector fields f: R^2 -> R^2 of total degree at most 2 with f(0) = 0 whose forward trajectories from the closed Euclidean ball B_R exist for all t >= 0 and satisfy ||phi_t(z)|| <= K exp(-lambda t) ||z|| for some lambda > 0 with L/lambda <= chi, where L = max_{B_R} ||Df||, without assuming global exponential stability or forward invariance of B_R), the worst-case minimum total degree D*_{2,2,R,K}(chi) of a strict polynomial Lyapunov function on B_R satisfies log D*_{2,2,R,K}(chi) = o(chi) as chi -> infty. Equivalently, for every c > 0 and all sufficiently large chi (depending only on K, R, and c), every f in F_{2,2,R,K}(chi) admits a real polynomial V with deg(V) < exp(c chi), V(0) = 0, V(z) > 0, and grad V(z) . f(z) < 0 for all z in B_R \\ {0}. No coefficient bound, conditioning requirement, or template restriction is imposed on V. The proof is non-effective in the threshold for chi and establishes no polynomial rate."
+        },
+        {
+          "id": "C2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#c2",
+          "statement": "Under the hypotheses of C1, for every fixed K > 1, R > 0, and c > 0, for all sufficiently large chi (depending only on K, R, and c), every f in F_{2,2,R,K}(chi) admits a real polynomial V with deg(V) < exp(c chi) that is globally positive definite and radially unbounded on R^2 (V(0) = 0, V(z) > 0 for all z in R^2 \\ {0}, and V(z) -> +infty as ||z|| -> +infty) while retaining strict decay grad V(z) . f(z) < 0 for all z in B_R \\ {0}."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof"
+      ],
+      "fields": [
+        "systems-and-control",
+        "dynamical-systems",
+        "optimization"
+      ],
+      "id": "planar-quadratic-lyapunov-subexponential-degree",
+      "path": "discoveries/planar-quadratic-lyapunov-subexponential-degree",
+      "published": "2027-01-01",
+      "review_status": "unreviewed",
+      "status": "active",
+      "summary": "Proves log D*_{2,2,R,K}(chi) = o(chi) for the full regional planar quadratic class of Zhao, Zhao, and Gan (2026), with an extension to globally positive definite, radially unbounded certificates.",
+      "title": "Subexponential degree bounds for regional planar quadratic Lyapunov certificates",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
       "claim_count": 3,
       "claims": [
         {
@@ -3170,6 +3268,64 @@
       "status": "active",
       "summary": "For every m >= 12, one input per witness size forces adaptive typed explicit plans of projection fan-in at most m-10 to exceed the input-plus-maximum-output budget by a polynomial factor. An analytical proof uses an exact two-block rank census and entropy identity.",
       "title": "Near-Total Projection Fan-In for Full Joins Under Local Degree Caps",
+      "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 4,
+      "claims": [
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every fixed nonempty finite list Ps of nonempty finite posets (FinPoset), there exists a real number pi such that LaList n Ps / centralBinom n converges to pi as n -> infinity."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized",
+            "lean-formalized"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "For every fixed nonempty finite partial order (alpha, <=) (and in FinPoset form P), there exists a real number pi such that LaOrder n alpha / centralBinom n (respectively La n P / centralBinom n) converges to pi as n -> infinity, answering the weak forbidden subposet limit-existence question of Griggs and Lu (2009)."
+        },
+        {
+          "id": "L1",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#l1",
+          "statement": "Given any nonempty finite list Ps of nonempty finite posets, any sequence of Ps-free families at diverging distances from both rank ends whose Lubell mass converges to lam > 0, and any eps > 0, there exist s >= 1 marked-height systems with expected edge drop at most 1, transition forbidden lists from empty to non-full order ideals, and expected mark counts summing to at least lam - eps."
+        },
+        {
+          "id": "L2",
+          "kind": "theorem",
+          "methods": [
+            "lean-formalized"
+          ],
+          "paper_anchor": "#l2",
+          "statement": "For any MarkedSystem (expected edge drop at most 1, bounded marks per column, almost-sure avoidance of its finite nonempty forbidden list Qs), any sequence of consecutive rank intervals [a m, b m] in B_m of width bounded between c1*sqrt(m) and c2*sqrt(m) (0 < c1 <= c2), and any eps > 0, eventually maxLubellInInterval m sys.Qs (a m) (b m) >= sys.r - eps."
+        }
+      ],
+      "evidence_methods": [
+        "lean-formalized"
+      ],
+      "fields": [
+        "combinatorics",
+        "extremal-set-theory"
+      ],
+      "id": "weak-forbidden-poset-convergence",
+      "path": "discoveries/weak-forbidden-poset-convergence",
+      "published": "2027-01-01",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "For every fixed nonempty finite list of nonempty finite posets (and in particular every fixed nonempty finite poset P), La(n, P) / C(n, floor(n/2)) converges as n tends to infinity. Formalized unconditionally in Lean 4.37.1 with standard axioms only.",
+      "title": "Convergence of normalized extremal sizes for weak forbidden subposets of the Boolean lattice",
       "version": "1.0.0"
     },
     {

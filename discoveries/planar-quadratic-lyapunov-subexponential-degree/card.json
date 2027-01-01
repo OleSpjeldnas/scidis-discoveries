@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Subexponential Lyapunov degree for planar quadratic systems",
+  "topic": "Polynomial Lyapunov degree complexity",
+  "field": "Systems and control",
+  "lead": "For every exponentially stable planar quadratic vector field on a fixed disk with overshoot K > 1, strict polynomial Lyapunov certificates exist with total degree exp(o(chi)) in the condition budget chi = L/lambda.",
+  "metrics": [
+    {
+      "value": "exp(O(chi))",
+      "label": "Prior general upper bound"
+    },
+    {
+      "value": "exp(o(chi))",
+      "label": "New planar quadratic upper bound"
+    },
+    {
+      "value": "n = 2, d = 2",
+      "label": "Full regional class (no invariance assumed)"
+    }
+  ],
+  "result": "Over the full regional, condition-budget planar quadratic class F_{2,2,R,K}(chi) of Zhao, Zhao, and Gan (2026), without requiring global stability or forward invariance of the disk, the worst-case minimum total degree satisfies log D*_{2,2,R,K}(chi) = o(chi). The polynomial can also be taken globally positive definite and radially unbounded while keeping strict decay on the disk.",
+  "change": "Peet and Papachristodoulou (2012) established a single-exponential upper-bound order in a Lipschitz-to-decay ratio on an enlarged ball, and Zhao, Zhao, and Gan (2026) proved a general single-exponential upper bound exp(C_{n,d,K}(1+chi)) for all (n,d) alongside sharp exp(Theta(chi)) regional degree complexity for (n >= 8, d >= 103) and (n >= 102, d >= 9), leaving low-dimensional low-degree classes such as (n = 2, d = 2) open. To our knowledge as of 2027-01-01, no subexponential upper bound for F_{2,2,R,K}(chi) has previously appeared in the literature.",
+  "evidence": "Self-contained analytic proof combining a quantitative interior speed bound, boundary-interpolating Bernstein approximation, signed spatially attenuated flow integrals, planar recurrence, and classification of boundary singularities and equilibrium lines. Auxiliary Python checks verify algebraic identities and concrete witnesses. No Lean 4 formalization exists, and the threshold in chi is non-effective with no polynomial rate.",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}

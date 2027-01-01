@@ -1,0 +1,27 @@
+{
+  "schema": "scidis-card-v1",
+  "title": "Uniqueness of the figure-eight orbit for all homogeneous potentials",
+  "topic": "Three-body problem",
+  "field": "Dynamical systems",
+  "lead": "For every force exponent α > 0 (including all α ∈ [1, 2]), the equal-mass planar three-body action on loops with the order-12 figure-eight symmetry attains its minimum at exactly four collision-free loops: the figure eight, its half-turn, and their mirror images.",
+  "metrics": [
+    {
+      "value": "4",
+      "label": "Global minimizers in H (for all α > 0)"
+    },
+    {
+      "value": "α ∈ (0, ∞)",
+      "label": "Covers α ∈ [1, 2] with zero numerics"
+    },
+    {
+      "value": "0",
+      "label": "Morse index and nullity in H"
+    }
+  ],
+  "result": "We give a purely analytical proof—using no interval arithmetic or numerical inequalities—that for every period T > 0 and every real α > 0, the action A_α on all H^1 loops with the Chenciner–Montgomery D_6 symmetry (allowing collisions, nonzero angular momentum, and uncentered motion) has exactly four minimizers: a collision-free figure-eight choreography x_8^α, its rotation by π, and their two axis reflections. As a corollary of Fujiwara–Montgomery (arXiv:math/0308252v2, Section 5, Theorem 3) applied to x_8^α (and also via an alternative self-contained Riccati proof in paper.md §7), each lobe of x_8^α is strictly convex. We also prove a converse via a time-dependent Riccati Hamilton–Jacobi calibration (a collision-free critical orbit in H minimizes iff it has no collinearity inside the open twelfth-period segment), zero Morse index and nullity, real-analytic continuation in α > 0, and an explicit uniform H^1 stability bound and action gap across α ∈ [1, 2] (explicit but far too weak for numerical use: at L = 1, Λ ≈ 1.0 × 10^32 and the action gap is ≈ 2.3 × 10^-70).",
+  "change": "Stavriianov (arXiv:2612.12537, 2026-12-08) proved uniqueness for the single Newtonian exponent α = 1 using a computer-assisted Hamilton–Jacobi calibration (13,248 cells, ~1.3×10^9 sub-boxes) and asked as Open Question (3) whether uniqueness holds for all α ∈ [1, 2]. Montgomery (arXiv:math/0405014, 2005) proved uniqueness for α = 2 only within a fixed free homotopy class at zero angular momentum modulo rotation and scaling. Fujiwara–Montgomery (arXiv:math/0308252v2, Section 5, Theorem 3; Pacific J. Math. 219, 2005) already proved lobe convexity for potentials Σ f(r_ij) with f' > 0 and r^{-1}f'(r) strictly decreasing (including -r^{-α} for all α > 0), so lobe convexity (T3) is presented here as a corollary of their theorem rather than a new claim (with an alternative Riccati proof in §7). To our knowledge as of 2027-01-01, no prior proof establishes uniqueness in H for all α ∈ [1, 2] (or α > 0), and no purely analytical proof covers α = 1.",
+  "evidence": "All claims are proved analytically in paper.md without computer-assisted steps; T1 is derived directly from a regularized R^4 lift, natural initial conditions forcing planarity, and an orthogonal-copy virial inequality; T3 is a corollary of Fujiwara–Montgomery Theorem 3 with an alternative Riccati proof in §7. A pure-Python auxiliary script checks the exact D_6 group isomorphism with Stavriianov (2026, §2.2), isometry commutation, selected exact rational algebraic identities (Gram reconstruction, trial path at 21 sample points, Riccati (2,3)-entry, trace, det(M|_D), det(XX^T) = 3Δ^2, angular-momentum-derivative and curvature-numerator identities, terminal trace cancellation, and L = 1 constants), and IEEE floating-point positivity/consistency of the explicit §9 constants across seven periods L ∈ [0.01, 100] (not interval arithmetic; does not verify symmetry of M or the completed-square identity). Remaining limits: uniqueness is proved for global minimizers in H (not among non-minimizing critical orbits or under strictly smaller symmetry groups such as choreography alone), the T4 constants are far too weak for numerical use, and the proof has not yet been formally checked in a proof assistant (e.g., Lean).",
+  "importance": {
+    "scientific": "Question-level advance"
+  }
+}

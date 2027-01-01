@@ -4,6 +4,12 @@ All repository releases, newly published discoveries, corrections, retractions, 
 
 ## 2027-01-01
 
+- Published `planar-quadratic-lyapunov-subexponential-degree` (question / none). The worst-case degree of regional polynomial Lyapunov certificates for planar quadratic systems grows subexponentially in the condition budget.
+
+- Published `figure-eight-unique-minimizer-homogeneous-potentials` (question / none). The equal-mass figure-eight action minimizer is unique up to symmetry in the order-12 symmetry class for every positive homogeneous potential exponent.
+
+- Published `weak-forbidden-poset-convergence` (question / none). A Lean proof establishes convergence of the normalized maximum family size for every fixed nonempty finite weakly forbidden poset.
+
 - Published `berger-wang-extreme-rays-cones` (question / none). The Berger–Wang formula holds for every bounded equicontinuous family of order-preserving homogeneous maps on a finite-dimensional closed pointed cone exactly when the cone has at most countably many extreme rays.
 - Published `parallel-sampling-sqrt-n-round-lower-bound` (question / none). Worst-case approximate sampling requires Ω(√n / log³ n) rounds with polynomially many exact counting queries per round.
 - Published `deterministic-spanning-forest-sketching-below-half-n` (question / none). A deterministic protocol uses at most 0.489n bits per vertex for n ≥ 12,700.

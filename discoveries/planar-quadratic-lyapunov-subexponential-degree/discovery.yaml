@@ -1,0 +1,31 @@
+id: planar-quadratic-lyapunov-subexponential-degree
+title: "Subexponential degree bounds for regional planar quadratic Lyapunov certificates"
+version: "1.0.0"
+published: 2027-01-01
+status: active
+category: research-result
+fields: [systems-and-control, dynamical-systems, optimization]
+review_status: unreviewed
+summary: "Proves log D*_{2,2,R,K}(chi) = o(chi) for the full regional planar quadratic class of Zhao, Zhao, and Gan (2026), with an extension to globally positive definite, radially unbounded certificates."
+claims:
+  - id: C1
+    kind: theorem
+    statement: "Fix K > 1 and R > 0. For the full regional, condition-budget planar quadratic class F_{2,2,R,K}(chi) of Zhao, Zhao, and Gan (2026) (real polynomial vector fields f: R^2 -> R^2 of total degree at most 2 with f(0) = 0 whose forward trajectories from the closed Euclidean ball B_R exist for all t >= 0 and satisfy ||phi_t(z)|| <= K exp(-lambda t) ||z|| for some lambda > 0 with L/lambda <= chi, where L = max_{B_R} ||Df||, without assuming global exponential stability or forward invariance of B_R), the worst-case minimum total degree D*_{2,2,R,K}(chi) of a strict polynomial Lyapunov function on B_R satisfies log D*_{2,2,R,K}(chi) = o(chi) as chi -> infty. Equivalently, for every c > 0 and all sufficiently large chi (depending only on K, R, and c), every f in F_{2,2,R,K}(chi) admits a real polynomial V with deg(V) < exp(c chi), V(0) = 0, V(z) > 0, and grad V(z) . f(z) < 0 for all z in B_R \\ {0}. No coefficient bound, conditioning requirement, or template restriction is imposed on V. The proof is non-effective in the threshold for chi and establishes no polynomial rate."
+    paper_anchor: "#c1"
+    evidence:
+      - method: analytical-proof
+        description: "Self-contained proof by contradiction via normalization, a quantitative interior speed bound and boundary-interpolating approximation lemma (Section 4), signed spatially attenuated finite-time flow integrals and reverse terminal control (Section 5), local center/saddle/line patches and phase-portrait classification (Sections 6-8), and diagonal assembly (Section 9). This command checks algebraic identities and concrete witnesses cited in the paper; it does not prove the theorem."
+        command: ["python3", "verification/check_witnesses.py"]
+        expected:
+          json_assertions:
+            - key: "status"
+              equals: "PASS"
+            - key: "all_checks_passed"
+              equals: true
+  - id: C2
+    kind: theorem
+    statement: "Under the hypotheses of C1, for every fixed K > 1, R > 0, and c > 0, for all sufficiently large chi (depending only on K, R, and c), every f in F_{2,2,R,K}(chi) admits a real polynomial V with deg(V) < exp(c chi) that is globally positive definite and radially unbounded on R^2 (V(0) = 0, V(z) > 0 for all z in R^2 \\ {0}, and V(z) -> +infty as ||z|| -> +infty) while retaining strict decay grad V(z) . f(z) < 0 for all z in B_R \\ {0}."
+    paper_anchor: "#c2"
+    evidence:
+      - method: analytical-proof
+        description: "Section 10 adds an exponentially small high-degree radial term exp(-5 T_hor) ||z||^{2N} to the regional certificate from C1, using the all-zero-initial-data speed bound of Section 4.1 on B_1 and Lagrange ray-growth bounds outside a positive collar around S^1."
