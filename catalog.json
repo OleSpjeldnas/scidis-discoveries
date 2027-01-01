@@ -1,5 +1,5 @@
 {
-  "count": 74,
+  "count": 75,
   "discoveries": [
     {
       "category": "research-result",
@@ -597,6 +597,74 @@
       "summary": "One random mask collection gives exact calibrated PhaseLift uniqueness for every unit complex signal simultaneously. Lean verifies the logarithmic mask bound and a law satisfying the hypotheses in every dimension.",
       "title": "Uniform calibrated PhaseLift from logarithmically many coded diffraction masks",
       "version": "1.0.0"
+    },
+    {
+      "category": "research-result",
+      "claim_count": 5,
+      "claims": [
+        {
+          "id": "C1",
+          "kind": "construction",
+          "methods": [
+            "exact-computation"
+          ],
+          "paper_anchor": "#c1",
+          "statement": "Under the standard unit-slot convention (t-1, t] with zero release dates (r_j = 0), horizon T = 2*Delta(E), strictly positive integer weights, and simple bipartite graphs: (i) Instance U (4 coflows, 8 edges, weights (100, 10, 1, 1), Delta = 3, T = 6) has a unique optimal (LP D) solution (LP_D = 124, sum w_j = 112, certified by an exact complementary-slackness dual proof) with E[sum w_j C_j(theta)/theta] = 275/2 = 137.5 > 136 = 2*LP_D - sum w_j, E[C_j(theta)/theta] = 15/4 > 3 = 2*c_j - 1 and int_0^1 C_j = 15/8 > 3/2 = max_e int_0^1 C_e (directly refuting Schnaars 2026 Lemma 2.9), and E[ceil(C_j(theta)/theta)] = 11/4 + pi^2/6 (about 4.394934) > 4 = 2*c_j for coflows 3 and 4; moreover, any coupled-LP solution on Instance U has objective strictly greater than LP_D = 124 (reaching 124 forces x*, where c_3 = c_4 = 5/2 > 2 and coupled objective is 125); (ii) Instance W (3 coflows, 9 edges, weights (101, 100, 1), Delta = 6, T = 12) has an optimal (non-unique) (LP D) solution (LP_D = 609/2, sum w_j = 202, exact exhaustive integer OPT = 307) with E[C_1(theta)/theta] = 471/100 = 4.71 > 4 = 2*c_1, exact unrounded ordering 407 = 2*LP_D - sum w_j < 412 = 2*OPT - sum w_j < E[sum w_j C_j(theta)/theta] = 578 < 609 = 2*LP_D < 614 = 2*OPT (equivalently E[sum w_j(C_j(theta)/theta + 1)] = 780 > 614 = 2*OPT), and rounded sum E[sum w_j ceil(C_j(theta)/theta)] = 478 + (50/3)*pi^2 (about 642.493407; purely rational lower bound > 637) > 614 = 2*OPT > 609 = 2*LP_D, while the alternative optimal tie choice x_{2,A} = 1 passes (407 = 2*LP_D - sum w_j). No claim that all optimal (LP D) solutions fail."
+        },
+        {
+          "id": "T1",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t1",
+          "statement": "For every (real-valued) feasible solution (x, c) of (LP D) with nonempty coflows, arbitrary nonnegative integer release dates r_j >= 0, and finite horizon T (simple graph or multigraph), spreading x_{t,e} uniformly on (t-1, t] to form f_e(s) and defining y_e(r) = (2/r^2) * int_0^r s*f_e(s) ds for 0 < r <= b_e := 2*mu_e - 1 (and 0 for r > b_e) gives a feasible continuous fractional schedule with unit port capacity, vanishing on (0, r_j] for every e in E_j, and mass M_e = int_0^{b_e} y_e(r) dr in [1, b_e] on (r_j, b_e]. Rescaling each edge by 1/M_e <= 1 yields (a) feasible (real-valued) solutions to (LP I) (for r_j = 0; Rohwedder- Schnaars 2025 Sec. 3.1, identical to (LP CF) in Schnaars 2026 Sec. 2.2.1) and (LP R) (for integer r_j >= 0; Rohwedder-Schnaars 2025 Sec. 6.3) with deadlines C_j = 2*c_j - 1 satisfying sum_j w_j (C_j + 1) = 2 * sum_j w_j c_j deterministically (rational-feasible with encoding size polynomial in that of (x, c) whenever (x, c) is rational, accounting for breakpoint numerators p_i arising from 1/r_0 - 1/r_1; and <= 2*OPT when (x, c) is optimal for (LP D) on a horizon T containing an optimal schedule, in particular T >= max_j r_j + min(|E|, 2*Delta(E) - 1) for w_j >= 0 and nonempty E), and (b) a discrete-time fractional schedule (rational when (x, c) is rational) respecting release dates in which every coflow j completes by ceil(2*c_j - 1) < 2*c_j."
+        },
+        {
+          "id": "T2",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t2",
+          "statement": "Complete (LP D)-relative proof repair of Fukunaga (APPROX/RANDOM 2022, LIPIcs.APPROX/RANDOM.2022.36) Theorems 5 and 9. Dropping empty coflows (completing at r_i; F = empty is trivial), solving (LP D) on a finite horizon T >= max_i r_i + min(|F|, 2*Delta(F) - 1) (with w_i >= 0), tightening c_i := max_{e in F_i} mu_e in [r_i + 1, T], and substituting T1(b)'s (x_bar, C_bar) for Fukunaga's false Lemma 3 yields: (1) Theorem 5 repaired (existential, bipartite multigraphs, w_i >= 0, arbitrary integer r_i >= 0, summed parallel-edge weights in H'_X, Aharoni-Haxell Theorem 1.1, sum_i w_i C_i^int <= 4*LP_D <= 4*OPT, strictly < 4*LP_D when sum_{F_i != empty} w_i > 0, IG(LP_D) <= 4); and (2) Theorem 9 repaired (polynomial-time Algorithm 2 for r_i = 0, and time-shifted equal integer r_i = r > 0 on T_0 = min(|F|, 2*Delta(F) - 1), runtime polynomial in |F| and |X|+|Y|, C_i^int <= r + 2*ceil(2*(c_i - r) - 1) < 4*c_i - 3*r <= 4*c_i). Coupled LPs do not supply this step (Instance U coupled opt > 124 = LP_D; 125 on x*). No claim of ratio improvement or necessity of T1; T4 constructively supersedes the (LP D) upper bound 4 without falsifying T2."
+        },
+        {
+          "id": "T3",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t3",
+          "statement": "Complete (LP D)-relative proof repair of Rohwedder and Schnaars (2025, arXiv:2502.21197v1, Sec. 6.5, Lemma 20; Schnaars 2026 Lemma 2.31), restoring the existential integrality-gap bound OPT <= (109/28)*LP_D (ratio coefficient 109/28 < 3.893; strict < 3.893*LP_D whenever LP_D > 0) for finite bipartite multigraphs with explicit edge multiplicities, w_j >= 0, integer r_j >= 0, and horizon T >= max_{E_j != empty} r_j + min(|E|, 2*Delta(E) - 1). Under the empty-coflow convention c_j >= r_j (S = sum_{E_j = empty} w_j r_j >= 0), strictness OPT < (109/28)*LP_D holds whenever sum_{E_j != empty} w_j > 0 or S > 0; equality 0 = 0 holds when LP_D = 0. Closes two gaps in arXiv v1: (1) T1(a) supplies the missing (LP R) input; and (2) arXiv v1's '<= 1/2' integer-endpoint wording bug in Lemma 21 (3 disjoint 2-edge stars, |X| = 6, nu = 9 < 10), already fixed in Schnaars (2026) Lemma 2.33 to fractional part in (0, 1/2). Spells out half-slot canonical discretization for f in (0, 1/2], Lemma 8 citation clarification (credited to Schnaars 2026 Lemma 2.30/2.20), release-date- safe Konig block placement, all 5 averaging cases, and Schnaars's printed t < r_j typo. T4 constructively supersedes the (LP D) upper bound 109/28 without falsifying T3."
+        },
+        {
+          "id": "T4",
+          "kind": "theorem",
+          "methods": [
+            "analytical-proof"
+          ],
+          "paper_anchor": "#t4",
+          "statement": "Main constructive result: composing T1(a) with Cherniavskii et al. (arXiv:2610.16068v1, 2026; full 1,714-line LaTeX source audited with no error breaking Theorems 1-2 or Claims 4.1/5.3) yields deterministic polynomial-time (LP D)-relative bounds in the explicit-multiset bipartite multigraph model with rational weights w_j >= 0 and binary-encoded integer release dates r_j >= 0 (empty coflows allowed under c_j >= r_j; E = empty returns the empty schedule in O(n) time with OPT = LP_D = S = sum_{E_j = empty} w_j r_j; binary-encoded multiplicities excluded as pseudopolynomial): (1) for r_j = 0, deterministic polynomial time in (n, |V|, |E|, size(w)) producing a valid integer schedule with OPT <= cost(sigma) <= (58/21)*LP_D (ratio coefficient 58/21 = 2.761904... < 2.77); (2) for r_j in Z_+, deterministic polynomial time in (n, |V|, |E|, size(w), size(r)) via greedy local cluster decoupling (exact for both LP D and OPT: restriction + local compression gives >=, combining compressed optima gives <=), local compression of every edge and fractional mass later than a cluster's local r_max + w into an endpoints-free slot (need not be globally empty) in {r_max + 1, ..., r_max + w} where w = min(|E_m|, 2*Delta(E_m) - 1), and BFS pivoting inside Theorem 4 iterated rounding (polynomial bit-length by Hadamard's inequality), producing a valid integer schedule with OPT <= cost(sigma) <= (1821/575)*LP_D (ratio coefficient 1821/575 = 3.166956... < 3.17). Strict decimal comparisons apply only to the ratio coefficients (equality 0 = 0 holds when LP_D = 0). LP-relative inequalities also hold for real w_j >= 0. All algorithms, rounding theorems, schedules, and ratio constants belong entirely to Cherniavskii et al. (arXiv:2610.16068v1); no new OPT-relative approximation ratio and no priority claim is made."
+        }
+      ],
+      "evidence_methods": [
+        "analytical-proof",
+        "exact-computation"
+      ],
+      "fields": [
+        "scheduling",
+        "combinatorial-optimization",
+        "approximation-algorithms"
+      ],
+      "id": "coflow-deadline-conversion-proof-gap-and-repair",
+      "path": "discoveries/coflow-deadline-conversion-proof-gap-and-repair",
+      "published": "2027-01-01",
+      "review_status": "internally-reviewed",
+      "status": "active",
+      "summary": "Three written coflow-scheduling derivations apply random-stretching deadline bounds proved for coupled completion-indicator LPs directly to Fukunaga's weaker mean-time LP (LP D), which has no job-level prefix-coupling constraints: Fukunaga (2022, LIPIcs 245:36, Sec. 4.1 Lemma 3; all 13 pages audited), Rohwedder and Schnaars (2025, arXiv:2502.21197v1, Sec. 6.2; omitted in ICALP 2025 proceedings), and Schnaars (2026, TUM dissertation, accepted 2026-07-13, Sec. 2.2.3 Lemma 2.9). Im et al. (ICALP 2019), Chowdhury et al. (SPAA 2019), and Lindermayr-Liu-Megow (2025/2026) use stronger coupled LPs and are unaffected. Exact rational counterexamples at optimal (LP D) solutions (C1: simple bipartite graphs, r_j=0, T=2*Delta(E), standard (t-1,t] slots) refute the written inequalities even at a unique optimum (Instance U: 275/2 > 136, Schnaars Lemma 2.9 refuted via 15/4 vs. 3 and 15/8 vs. 3/2, 11/4 + pi^2/6 > 4 rounded) and on Instance W (LP_D = 609/2, OPT = 307, sum w_j = 202) give 407 < 412 < 578 < 609 < 614 (780 > 614) and rounded sum 478 + (50/3)*pi^2 > 614 (tie choice x_{2,A}=1 passes). Coupled LPs do not yield (LP D)-relative bounds (Instance U coupled optimum > 124 = LP_D; 125 on x*). The deterministic edgewise conversion y_e(r) = (2/r^2) int_0^r s f_e(s) ds truncated at b_e = 2*mu_e - 1 <= C_j = 2*c_j - 1 and rescaled by 1/M_e <= 1 holds for every real feasible (LP D) solution with integer r_j >= 0 (T1), producing real-feasible (LP I)/(LP CF) and (LP R) solutions (polynomial-size rational when (x, c) is rational) with sum w_j(C_j + 1) = 2*sum w_j c_j (<= 2*OPT when optimal on a horizon containing an optimal schedule) and a discrete-time fractional schedule completing by ceil(2*c_j - 1) < 2*c_j. Substituting T1 restores Fukunaga Theorems 5 and 9 (T2, IG(LP D) <= 4) and Rohwedder-Schnaars Lemma 20 (T3, existential IG(LP D) <= 109/28, with 109/28 < 3.893, also fixing arXiv v1's <= 1/2 wording bug in Lemma 21). Main constructive result (T4): auditing the full 1,714-line LaTeX source of Cherniavskii et al. (arXiv:2610.16068v1, 2026) and composing T1(a) with its deadline-to-schedule algorithms in the explicit-multiset bipartite multigraph model (rational w_j >= 0, binary-encoded integer r_j >= 0, empty coflows allowed under c_j >= r_j, E = empty trivial in O(n) time) computes in deterministic polynomial time a valid integer schedule with OPT <= cost <= (58/21)*LP_D (58/21 < 2.77) for r_j = 0, and\u2014via exact (LP D) cluster decoupling, local r_max + w compression into endpoints-free slots, and BFS pivoting inside Theorem 4 iterated rounding\u2014OPT <= cost <= (1821/575)*LP_D (1821/575 < 3.17) for r_j in Z_+. Strict decimal comparisons apply only to ratio coefficients (equality 0 = 0 holds when LP_D = 0). All algorithms and ratios in T4 belong to Cherniavskii et al.; no new OPT-relative ratio or priority claim is made.",
+      "title": "LP-Coupling Mismatch in Random-Stretching Coflow Deadline Derivations, (LP D)-Relative Repairs, and Constructive 58/21 and 1821/575 Bounds",
+      "version": "1.1.0"
     },
     {
       "category": "research-result",
